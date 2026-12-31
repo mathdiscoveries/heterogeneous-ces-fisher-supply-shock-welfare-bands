@@ -1,0 +1,127 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "03720fbe190b702ea35bba555e5c843669476051b817ef618ba034f1dd074128",
+    "lake-manifest.json": "71e8de3c5f6855f778c46b7d84f51622b830821b42491113305711a28659ae47",
+    "lakefile.toml": "d2239839614e303f7203434ddd4ed946c4c7433c80290e64fef9165854279bc4",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "785ee12b63c361bc37404e279ab92eb17ce21362384bacdf1ac45b3a3dfb7d04",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "CESFisher.cascadeSum",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "CESFisher.demand",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CESFisher.market_foundations",
+        "details": [
+          "Real.log"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "CESFisher.price",
+        "details": [
+          "Classical.epsilon"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "CESFisher.ratio",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CESFisher.shockRatio",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CESFisher.shock_family_bands",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CESFisher.shock_family_bands",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "kind": "nat_truncating_sub"
+      },
+      {
+        "declaration": "CESFisher.utility",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "CESFisher.welfareElasticityRow",
+        "details": [
+          "Real.log",
+          "deriv"
+        ],
+        "kind": "junk_value_api"
+      }
+    ],
+    "nonvacuity": {
+      "CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability": "∃ (n : ℕ) (m : ℕ) (_ : 2 ≤ n) (_ : 2 ≤ m) (σ : Fin n → ℝ) (_ : ∀ (u : Fin n), 0 < σ u ∧ σ u < 1), True",
+      "CESFisher.joint_sharpness": "∃ (n : ℕ) (m : ℕ) (_ : 2 ≤ n) (_ : 2 ≤ m) (σ : Fin n → ℝ) (_ : ∀ (u : Fin n), 0 < σ u ∧ σ u < 1) (i : Fin n) (g : Fin m → ℝ) (_ : ∀ (j : Fin m), 0 < g j) (z : ℝ) (_ : z = ∏ t : Fin m, g ((Tuple.sort g) t) ^ CESFisher.cascadeVector n m σ i t ∨ z = ∏ t : Fin m, CESFisher.descending g t ^ CESFisher.cascadeVector n m σ i t), True",
+      "CESFisher.market_foundations": "∃ (n : ℕ) (m : ℕ) (_ : 2 ≤ n) (_ : 2 ≤ m) (σ : Fin n → ℝ) (_ : ∀ (u : Fin n), 0 < σ u ∧ σ u < 1) (B : Fin n → ℝ) (s : Fin m → ℝ) (a : Fin n → Fin m → ℝ) (_ : CESFisher.PositiveMarket B s a), True",
+      "CESFisher.row_norm_and_attainment": "∃ (n : ℕ) (m : ℕ) (_ : 2 ≤ n) (_ : 2 ≤ m) (σ : Fin n → ℝ) (_ : ∀ (u : Fin n), 0 < σ u ∧ σ u < 1) (i : Fin n), True",
+      "CESFisher.shock_family_bands": "∃ (n : ℕ) (m : ℕ) (_ : 2 ≤ n) (_ : 2 ≤ m) (σ : Fin n → ℝ) (_ : ∀ (u : Fin n), 0 < σ u ∧ σ u < 1) (i : Fin n), True",
+      "CESFisher.uniform_scaling": "∃ (n : ℕ) (m : ℕ) (_ : 2 ≤ n) (_ : 2 ≤ m) (σ : Fin n → ℝ) (_ : ∀ (u : Fin n), 0 < σ u ∧ σ u < 1) (i : Fin n) (B : Fin n → ℝ) (s : Fin m → ℝ) (a : Fin n → Fin m → ℝ) (_ : CESFisher.PositiveMarket B s a) (c : ℝ) (_ : 0 < c), True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability": "f29740fc24b7169de3b360a33f14aefc38f0e881ef60a951d90fc071b739c833",
+      "CESFisher.joint_sharpness": "41c67d0777e42a935065fe30a0d6903b0b379d58710ee30aa3531bf1af5f8d60",
+      "CESFisher.market_foundations": "53fe6e273ecfce5674077ee4cd47734714e049c1065944f37298fa7b597ec165",
+      "CESFisher.row_norm_and_attainment": "f441464b231b5f3352244fe1b34c0120fd3f7ec62f52358f5b03868cbec06e48",
+      "CESFisher.shock_family_bands": "cdae4d1d8721958ac6cff85ee027107e6cc0a66cd3c2c69b3b0899ed4e01cc47",
+      "CESFisher.uniform_scaling": "25fbfff39298ddebe5a1dd589b3747344f5b599d3676fc1dfde56555cc12d980"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "HeterogeneousMajorizationSupplyShockWelfareBands"
+}

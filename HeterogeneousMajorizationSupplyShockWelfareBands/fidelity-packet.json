@@ -1,0 +1,292 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "CESFisher.Clears",
+      "type": "{n m : ℕ} → (Fin n → ℝ) → (Fin m → ℝ) → (Fin n → Fin m → ℝ) → (Fin n → ℝ) → (Fin m → ℝ) → Prop",
+      "value": "fun {n m : ℕ} (B : Fin n → ℝ) (s : Fin m → ℝ) (a : Fin n → Fin m → ℝ) (σ : Fin n → ℝ) (p : Fin m → ℝ) =>\n  (∀ (j : Fin m), 0 < p j) ∧ ∀ (j : Fin m), ∑ u : Fin n, CESFisher.demand (B u) (σ u) (a u) p j = s j"
+    },
+    {
+      "kind": "def",
+      "name": "CESFisher.NonUniformPos",
+      "type": "{m : ℕ} → (Fin m → ℝ) → Prop",
+      "value": "fun {m : ℕ} (g : Fin m → ℝ) => (∀ (j : Fin m), 0 < g j) ∧ ∃ (j : Fin m) (l : Fin m), g j < g l"
+    },
+    {
+      "kind": "def",
+      "name": "CESFisher.PositiveMarket",
+      "type": "{n m : ℕ} → (Fin n → ℝ) → (Fin m → ℝ) → (Fin n → Fin m → ℝ) → Prop",
+      "value": "fun {n m : ℕ} (B : Fin n → ℝ) (s : Fin m → ℝ) (a : Fin n → Fin m → ℝ) =>\n  (∀ (u : Fin n), 0 < B u) ∧ (∀ (j : Fin m), 0 < s j) ∧ ∀ (u : Fin n) (j : Fin m), 0 < a u j"
+    },
+    {
+      "kind": "def",
+      "name": "CESFisher.Stable",
+      "type": "Set ℝ → Prop",
+      "value": "fun (R : Set ℝ) => ∃ (L : ℝ) (U : ℝ), 0 < L ∧ L ≤ U ∧ ∀ x ∈ R, L ≤ x ∧ x ≤ U"
+    },
+    {
+      "kind": "def",
+      "name": "CESFisher.StrictBand",
+      "type": "Set ℝ → ℝ → ℝ → Prop",
+      "value": "fun (R : Set ℝ) (lo hi : ℝ) => (∀ x ∈ R, lo < x ∧ x < hi) ∧ IsGLB R lo ∧ IsLUB R hi"
+    },
+    {
+      "kind": "def",
+      "name": "CESFisher.StrictHLPMajorized",
+      "type": "{m : ℕ} → (Fin m → ℝ) → (Fin m → ℝ) → Prop",
+      "value": "fun {m : ℕ} (x w : Fin m → ℝ) =>\n  ∑ j : Fin m, x j = 1 ∧\n    ∑ j : Fin m, w j = 1 ∧\n      ∀ (q : ℕ),\n        1 ≤ q →\n          q < m → ∑ j : Fin m with ↑j < q, CESFisher.descending x j < ∑ j : Fin m with ↑j < q, CESFisher.descending w j",
+      "value_typed": "fun {m : ℕ} (x w : Fin m → ℝ) =>\n  ∑ j : Fin m, x j = 1 ∧\n    ∑ j : Fin m, w j = 1 ∧\n      ∀ (q : ℕ),\n        1 ≤ q →\n          q < m →\n            ∑ j : Fin m with (↑j : ℕ) < q, CESFisher.descending x j <\n              ∑ j : Fin m with (↑j : ℕ) < q, CESFisher.descending w j"
+    },
+    {
+      "kind": "def",
+      "name": "CESFisher.boxShock",
+      "type": "ℝ → ℝ → (m : ℕ) → Set (Fin m → ℝ)",
+      "value": "fun (lo hi : ℝ) (m : ℕ) => {h : Fin m → ℝ | ∀ (j : Fin m), lo ≤ h j ∧ h j ≤ hi}"
+    },
+    {
+      "kind": "def",
+      "name": "CESFisher.cascadeSum",
+      "type": "{n : ℕ} → ℕ → (Fin n → ℝ) → Fin n → ℝ",
+      "value": "fun {n : ℕ} (m : ℕ) (σ : Fin n → ℝ) (i : Fin n) =>\n  ∑ d ∈ Finset.range (min n m - 1), CESFisher.topProduct (CESFisher.otherRatios σ i) (d + 1)"
+    },
+    {
+      "kind": "def",
+      "name": "CESFisher.cascadeVector",
+      "type": "(n m : ℕ) → (Fin n → ℝ) → Fin n → Fin m → ℝ",
+      "value": "fun (n m : ℕ) (σ : Fin n → ℝ) (i : Fin n) =>\n  have k := min n m;\n  have P := CESFisher.topProduct (CESFisher.otherRatios σ i);\n  CESFisher.descending fun (d : Fin m) =>\n    if ↑d < k then (-1) ^ ↑d * (P ↑d + if ↑d + 1 < k then P (↑d + 1) else 0) else 0",
+      "value_typed": "fun (n m : ℕ) (σ : Fin n → ℝ) (i : Fin n) =>\n  have k := min n m;\n  have P := CESFisher.topProduct (CESFisher.otherRatios σ i);\n  CESFisher.descending fun (d : Fin m) =>\n    if (↑d : ℕ) < k then (-1) ^ (↑d : ℕ) * (P (↑d : ℕ) + if (↑d : ℕ) + 1 < k then P ((↑d : ℕ) + 1) else 0) else 0"
+    },
+    {
+      "kind": "def",
+      "name": "CESFisher.demand",
+      "type": "{m : ℕ} → ℝ → ℝ → (Fin m → ℝ) → (Fin m → ℝ) → Fin m → ℝ",
+      "value": "fun {m : ℕ} (B σ : ℝ) (a p : Fin m → ℝ) (j : Fin m) =>\n  B * (a j ^ σ * p j ^ (1 - σ) / ∑ l : Fin m, a l ^ σ * p l ^ (1 - σ)) / p j"
+    },
+    {
+      "kind": "def",
+      "name": "CESFisher.descending",
+      "type": "{n : ℕ} → (Fin n → ℝ) → Fin n → ℝ",
+      "value": "fun {n : ℕ} (v : Fin n → ℝ) (j : Fin n) => v ((Tuple.sort v) j.rev)",
+      "value_typed": "fun {n : ℕ} (v : Fin n → ℝ) (j : Fin n) => v ((Tuple.sort v : Fin n → Fin n) j.rev)"
+    },
+    {
+      "kind": "def",
+      "name": "CESFisher.fixedShock",
+      "type": "ℕ → ℝ → (m : ℕ) → Set (Fin m → ℝ)",
+      "value": "fun (q : ℕ) (g : ℝ) (m : ℕ) =>\n  {h : Fin m → ℝ | q < m ∧ ∃ (S : Finset (Fin m)), S.card = q ∧ h = fun (j : Fin m) => if j ∈ S then g else 1}"
+    },
+    {
+      "kind": "def",
+      "name": "CESFisher.otherRatios",
+      "type": "{n : ℕ} → (Fin n → ℝ) → Fin n → Fin n → ℝ",
+      "value": "fun {n : ℕ} (σ : Fin n → ℝ) (i u : Fin n) => if u = i then 0 else CESFisher.ratio (σ u)"
+    },
+    {
+      "kind": "def",
+      "name": "CESFisher.outcomes",
+      "type": "((m : ℕ) → Set (Fin m → ℝ)) → ((m : ℕ) → Set (Fin m → ℝ)) → Set ℝ",
+      "value": "fun (profiles shocks : (m : ℕ) → Set (Fin m → ℝ)) =>\n  {x : ℝ |\n    ∃ (n : ℕ) (m : ℕ) (σ : Fin n → ℝ) (i : Fin n), 2 ≤ n ∧ 2 ≤ m ∧ σ ∈ profiles n ∧ x ∈ CESFisher.ratios σ i (shocks m)}"
+    },
+    {
+      "kind": "def",
+      "name": "CESFisher.prefixProduct",
+      "type": "(ℕ → ℝ) → ℕ → ℕ → ℝ",
+      "value": "fun (σ : ℕ → ℝ) (n t : ℕ) => CESFisher.topProduct (fun (u : Fin n) => CESFisher.ratio (σ ↑u)) t",
+      "value_typed": "fun (σ : ℕ → ℝ) (n t : ℕ) => CESFisher.topProduct (fun (u : Fin n) => CESFisher.ratio (σ (↑u : ℕ))) t"
+    },
+    {
+      "equations": [
+        {
+          "name": "CESFisher.price.eq_1",
+          "statement": "∀ {n m : ℕ} (B : Fin n → ℝ) (s : Fin m → ℝ) (a : Fin n → Fin m → ℝ) (σ : Fin n → ℝ), CESFisher.price B s a σ = Classical.epsilon (CESFisher.Clears B s a σ)"
+        }
+      ],
+      "kind": "def",
+      "name": "CESFisher.price",
+      "type": "{n m : ℕ} → (Fin n → ℝ) → (Fin m → ℝ) → (Fin n → Fin m → ℝ) → (Fin n → ℝ) → Fin m → ℝ",
+      "value": "fun {n m : ℕ} (B : Fin n → ℝ) (s : Fin m → ℝ) (a : Fin n → Fin m → ℝ) (σ : Fin n → ℝ) =>\n  Classical.epsilon (CESFisher.Clears B s a σ)"
+    },
+    {
+      "kind": "def",
+      "name": "CESFisher.ratio",
+      "type": "ℝ → ℝ",
+      "value": "fun (σ : ℝ) => (1 - σ) / σ"
+    },
+    {
+      "kind": "def",
+      "name": "CESFisher.ratios",
+      "type": "{n m : ℕ} → (Fin n → ℝ) → Fin n → Set (Fin m → ℝ) → Set ℝ",
+      "value": "fun {n m : ℕ} (σ : Fin n → ℝ) (i : Fin n) (G : Set (Fin m → ℝ)) =>\n  {x : ℝ |\n    ∃ (B : Fin n → ℝ) (s : Fin m → ℝ) (a : Fin n → Fin m → ℝ) (g : Fin m → ℝ),\n      CESFisher.PositiveMarket B s a ∧ g ∈ G ∧ x = CESFisher.shockRatio B s a σ i g}"
+    },
+    {
+      "kind": "def",
+      "name": "CESFisher.shockRatio",
+      "type": "{n m : ℕ} → (Fin n → ℝ) → (Fin m → ℝ) → (Fin n → Fin m → ℝ) → (Fin n → ℝ) → Fin n → (Fin m → ℝ) → ℝ",
+      "value": "fun {n m : ℕ} (B : Fin n → ℝ) (s : Fin m → ℝ) (a : Fin n → Fin m → ℝ) (σ : Fin n → ℝ) (i : Fin n) (g : Fin m → ℝ) =>\n  CESFisher.welfare B (g * s) a σ i / CESFisher.welfare B s a σ i"
+    },
+    {
+      "kind": "def",
+      "name": "CESFisher.subsetShock",
+      "type": "ℝ → (m : ℕ) → Set (Fin m → ℝ)",
+      "value": "fun (g : ℝ) (m : ℕ) => {h : Fin m → ℝ | ∃ (q : ℕ), 1 ≤ q ∧ h ∈ CESFisher.fixedShock q g m}"
+    },
+    {
+      "kind": "def",
+      "name": "CESFisher.topProduct",
+      "type": "{n : ℕ} → (Fin n → ℝ) → ℕ → ℝ",
+      "value": "fun {n : ℕ} (v : Fin n → ℝ) (t : ℕ) => ∏ j : Fin n with ↑j < t, CESFisher.descending v j",
+      "value_typed": "fun {n : ℕ} (v : Fin n → ℝ) (t : ℕ) => ∏ j : Fin n with (↑j : ℕ) < t, CESFisher.descending v j"
+    },
+    {
+      "kind": "def",
+      "name": "CESFisher.utility",
+      "type": "{m : ℕ} → ℝ → (Fin m → ℝ) → (Fin m → ℝ) → ℝ",
+      "value": "fun {m : ℕ} (σ : ℝ) (a x : Fin m → ℝ) =>\n  if ∀ (j : Fin m), 0 < x j then (∑ j : Fin m, a j * x j ^ (1 - 1 / σ)) ^ (1 / (1 - 1 / σ)) else 0"
+    },
+    {
+      "kind": "def",
+      "name": "CESFisher.welfare",
+      "type": "{n m : ℕ} → (Fin n → ℝ) → (Fin m → ℝ) → (Fin n → Fin m → ℝ) → (Fin n → ℝ) → Fin n → ℝ",
+      "value": "fun {n m : ℕ} (B : Fin n → ℝ) (s : Fin m → ℝ) (a : Fin n → Fin m → ℝ) (σ : Fin n → ℝ) (i : Fin n) =>\n  CESFisher.utility (σ i) (a i) (CESFisher.demand (B i) (σ i) (a i) (CESFisher.price B s a σ))"
+    },
+    {
+      "kind": "def",
+      "name": "CESFisher.welfareElasticityRow",
+      "type": "{n m : ℕ} → (Fin n → ℝ) → (Fin m → ℝ) → (Fin n → Fin m → ℝ) → (Fin n → ℝ) → Fin n → Fin m → ℝ",
+      "value": "fun {n m : ℕ} (B : Fin n → ℝ) (s : Fin m → ℝ) (a : Fin n → Fin m → ℝ) (σ : Fin n → ℝ) (i : Fin n) (j : Fin m) =>\n  deriv\n    (fun (t : ℝ) => Real.log (CESFisher.welfare B (fun (l : Fin m) => if l = j then s l * Real.exp t else s l) a σ i)) 0"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "CESFisher.cascadeSum",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "CESFisher.demand",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "CESFisher.market_foundations",
+      "details": [
+        "Real.log"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "CESFisher.price",
+      "details": [
+        "Classical.epsilon"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "CESFisher.ratio",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "CESFisher.shockRatio",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "CESFisher.shock_family_bands",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "CESFisher.shock_family_bands",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "kind": "nat_truncating_sub"
+    },
+    {
+      "declaration": "CESFisher.utility",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "CESFisher.welfareElasticityRow",
+      "details": [
+        "Real.log",
+        "deriv"
+      ],
+      "kind": "junk_value_api"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability",
+      "statement": "∀ (n m : ℕ),\n  2 ≤ n →\n    2 ≤ m →\n      ∀ (σ : Fin n → ℝ),\n        (∀ (u : Fin n), 0 < σ u ∧ σ u < 1) →\n          (∀ (B : Fin n → ℝ) (s : Fin m → ℝ) (a : Fin n → Fin m → ℝ) (i : Fin n), (∀ (u : Fin n), 0 < B u) → (∀ (j : Fin m), 0 < s j) → (∀ (u : Fin n) (j : Fin m), 0 < a u j) → CESFisher.StrictHLPMajorized (CESFisher.welfareElasticityRow B s a σ i) (CESFisher.cascadeVector n m σ i)) ∧\n            (∀ (i : Fin n) (τ : Fin n → ℝ), (∀ (u : Fin n), u ≠ i → τ u = σ u) → CESFisher.cascadeVector n m τ i = CESFisher.cascadeVector n m σ i) ∧\n              (∀ (g : Fin m → ℝ) (i : Fin n), CESFisher.NonUniformPos g → CESFisher.StrictBand (CESFisher.ratios σ i {g}) (∏ t : Fin m, g ((Tuple.sort g) t) ^ CESFisher.cascadeVector n m σ i t) (∏ t : Fin m, CESFisher.descending g t ^ CESFisher.cascadeVector n m σ i t)) ∧\n                (∀ (lo hi : ℝ),\n                    0 < lo →\n                      lo ≤ hi →\n                        hi < 1 →\n                          have profiles := fun (d : ℕ) => {τ : Fin d → ℝ | ∀ (u : Fin d), lo ≤ τ u ∧ τ u ≤ hi};\n                          (∀ (q : ℕ) (g : ℝ), 1 ≤ q → 1 < g → (CESFisher.Stable (CESFisher.outcomes profiles (CESFisher.fixedShock q g)) ↔ 1 / 2 ≤ lo)) ∧ (∀ (g : ℝ), 1 < g → (CESFisher.Stable (CESFisher.outcomes profiles (CESFisher.subsetShock g)) ↔ 1 / 2 < lo)) ∧ ∀ (a b : ℝ), 0 < a → a < b → (CESFisher.Stable (CESFisher.outcomes profiles (CESFisher.boxShock a b)) ↔ 1 / 2 < lo)) ∧\n                  ∀ (τ : ℕ → ℝ),\n                    (∀ (u : ℕ), 0 < τ u ∧ τ u < 1) →\n                      have profiles := fun (d : ℕ) => {fun (u : Fin d) => τ ↑u};\n                      have productsBounded := ∃ (K : ℝ), ∀ (d : ℕ), 2 ≤ d → ∀ (t : ℕ), 1 ≤ t → t < d → CESFisher.prefixProduct τ d t ≤ K;\n                      have sumsBounded := ∃ (K : ℝ), ∀ (d : ℕ), 2 ≤ d → ∑ t ∈ Finset.range (d - 1), CESFisher.prefixProduct τ d (t + 1) ≤ K;\n                      (∀ (q : ℕ) (g : ℝ), 1 ≤ q → 1 < g → (CESFisher.Stable (CESFisher.outcomes profiles (CESFisher.fixedShock q g)) ↔ productsBounded)) ∧ (productsBounded ↔ (∃ (R : ℝ), ∀ (u : ℕ), CESFisher.ratio (τ u) ≤ R) ∧ ∃ (K : ℝ), ∀ (F : Finset ℕ), (∀ u ∈ F, τ u < 1 / 2) → ∏ u ∈ F, CESFisher.ratio (τ u) ≤ K) ∧ (∀ (g : ℝ), 1 < g → (CESFisher.Stable (CESFisher.outcomes profiles (CESFisher.subsetShock g)) ↔ sumsBounded)) ∧ (∀ (a b : ℝ), 0 < a → a < b → (CESFisher.Stable (CESFisher.outcomes profiles (CESFisher.boxShock a b)) ↔ sumsBounded)) ∧ ((∃ θ < 1, ∀ᶠ (u : ℕ) in Filter.atTop, CESFisher.ratio (τ u) ≤ θ) → sumsBounded)",
+      "statement_sha256": "f29740fc24b7169de3b360a33f14aefc38f0e881ef60a951d90fc071b739c833",
+      "statement_typed": "∀ (n m : ℕ),\n  2 ≤ n →\n    2 ≤ m →\n      ∀ (σ : Fin n → ℝ),\n        (∀ (u : Fin n), 0 < σ u ∧ σ u < 1) →\n          (∀ (B : Fin n → ℝ) (s : Fin m → ℝ) (a : Fin n → Fin m → ℝ) (i : Fin n), (∀ (u : Fin n), 0 < B u) → (∀ (j : Fin m), 0 < s j) → (∀ (u : Fin n) (j : Fin m), 0 < a u j) → CESFisher.StrictHLPMajorized (CESFisher.welfareElasticityRow B s a σ i) (CESFisher.cascadeVector n m σ i)) ∧\n            (∀ (i : Fin n) (τ : Fin n → ℝ), (∀ (u : Fin n), u ≠ i → τ u = σ u) → CESFisher.cascadeVector n m τ i = CESFisher.cascadeVector n m σ i) ∧\n              (∀ (g : Fin m → ℝ) (i : Fin n), CESFisher.NonUniformPos g → CESFisher.StrictBand (CESFisher.ratios σ i {g}) (∏ t : Fin m, g ((Tuple.sort g : Fin m → Fin m) t) ^ CESFisher.cascadeVector n m σ i t) (∏ t : Fin m, CESFisher.descending g t ^ CESFisher.cascadeVector n m σ i t)) ∧\n                (∀ (lo hi : ℝ),\n                    0 < lo →\n                      lo ≤ hi →\n                        hi < 1 →\n                          have profiles := fun (d : ℕ) => {τ : Fin d → ℝ | ∀ (u : Fin d), lo ≤ τ u ∧ τ u ≤ hi};\n                          (∀ (q : ℕ) (g : ℝ), 1 ≤ q → 1 < g → (CESFisher.Stable (CESFisher.outcomes profiles (CESFisher.fixedShock q g)) ↔ 1 / 2 ≤ lo)) ∧ (∀ (g : ℝ), 1 < g → (CESFisher.Stable (CESFisher.outcomes profiles (CESFisher.subsetShock g)) ↔ 1 / 2 < lo)) ∧ ∀ (a b : ℝ), 0 < a → a < b → (CESFisher.Stable (CESFisher.outcomes profiles (CESFisher.boxShock a b)) ↔ 1 / 2 < lo)) ∧\n                  ∀ (τ : ℕ → ℝ),\n                    (∀ (u : ℕ), 0 < τ u ∧ τ u < 1) →\n                      have profiles := fun (d : ℕ) => {fun (u : Fin d) => τ (↑u : ℕ)};\n                      have productsBounded := ∃ (K : ℝ), ∀ (d : ℕ), 2 ≤ d → ∀ (t : ℕ), 1 ≤ t → t < d → CESFisher.prefixProduct τ d t ≤ K;\n                      have sumsBounded := ∃ (K : ℝ), ∀ (d : ℕ), 2 ≤ d → ∑ t ∈ Finset.range (d - 1), CESFisher.prefixProduct τ d (t + 1) ≤ K;\n                      (∀ (q : ℕ) (g : ℝ), 1 ≤ q → 1 < g → (CESFisher.Stable (CESFisher.outcomes profiles (CESFisher.fixedShock q g)) ↔ productsBounded)) ∧ (productsBounded ↔ (∃ (R : ℝ), ∀ (u : ℕ), CESFisher.ratio (τ u) ≤ R) ∧ ∃ (K : ℝ), ∀ (F : Finset ℕ), (∀ u ∈ F, τ u < 1 / 2) → ∏ u ∈ F, CESFisher.ratio (τ u) ≤ K) ∧ (∀ (g : ℝ), 1 < g → (CESFisher.Stable (CESFisher.outcomes profiles (CESFisher.subsetShock g)) ↔ sumsBounded)) ∧ (∀ (a b : ℝ), 0 < a → a < b → (CESFisher.Stable (CESFisher.outcomes profiles (CESFisher.boxShock a b)) ↔ sumsBounded)) ∧ ((∃ θ < 1, ∀ᶠ (u : ℕ) in Filter.atTop, CESFisher.ratio (τ u) ≤ θ) → sumsBounded)"
+    },
+    {
+      "name": "CESFisher.joint_sharpness",
+      "statement": "∀ (n m : ℕ), 2 ≤ n → 2 ≤ m → ∀ (σ : Fin n → ℝ), (∀ (u : Fin n), 0 < σ u ∧ σ u < 1) → ∀ (i : Fin n) (g : Fin m → ℝ), (∀ (j : Fin m), 0 < g j) → ∀ (z : ℝ), z = ∏ t : Fin m, g ((Tuple.sort g) t) ^ CESFisher.cascadeVector n m σ i t ∨ z = ∏ t : Fin m, CESFisher.descending g t ^ CESFisher.cascadeVector n m σ i t → ∃ (B : ℕ → Fin n → ℝ) (s : ℕ → Fin m → ℝ) (a : ℕ → Fin n → Fin m → ℝ), (∀ (v : ℕ), CESFisher.PositiveMarket (B v) (s v) (a v)) ∧ Filter.Tendsto (fun (v : ℕ) => CESFisher.descending (CESFisher.welfareElasticityRow (B v) (s v) (a v) σ i)) Filter.atTop (nhds (CESFisher.cascadeVector n m σ i)) ∧ Filter.Tendsto (fun (v : ℕ) => CESFisher.shockRatio (B v) (s v) (a v) σ i g) Filter.atTop (nhds z)",
+      "statement_sha256": "41c67d0777e42a935065fe30a0d6903b0b379d58710ee30aa3531bf1af5f8d60",
+      "statement_typed": "∀ (n m : ℕ), 2 ≤ n → 2 ≤ m → ∀ (σ : Fin n → ℝ), (∀ (u : Fin n), 0 < σ u ∧ σ u < 1) → ∀ (i : Fin n) (g : Fin m → ℝ), (∀ (j : Fin m), 0 < g j) → ∀ (z : ℝ), z = ∏ t : Fin m, g ((Tuple.sort g : Fin m → Fin m) t) ^ CESFisher.cascadeVector n m σ i t ∨ z = ∏ t : Fin m, CESFisher.descending g t ^ CESFisher.cascadeVector n m σ i t → ∃ (B : ℕ → Fin n → ℝ) (s : ℕ → Fin m → ℝ) (a : ℕ → Fin n → Fin m → ℝ), (∀ (v : ℕ), CESFisher.PositiveMarket (B v) (s v) (a v)) ∧ Filter.Tendsto (fun (v : ℕ) => CESFisher.descending (CESFisher.welfareElasticityRow (B v) (s v) (a v) σ i)) Filter.atTop (nhds (CESFisher.cascadeVector n m σ i)) ∧ Filter.Tendsto (fun (v : ℕ) => CESFisher.shockRatio (B v) (s v) (a v) σ i g) Filter.atTop (nhds z)"
+    },
+    {
+      "name": "CESFisher.market_foundations",
+      "statement": "∀ (n m : ℕ),\n  2 ≤ n →\n    2 ≤ m →\n      ∀ (σ : Fin n → ℝ),\n        (∀ (u : Fin n), 0 < σ u ∧ σ u < 1) →\n          ∀ (B : Fin n → ℝ) (s : Fin m → ℝ) (a : Fin n → Fin m → ℝ),\n            CESFisher.PositiveMarket B s a →\n              (∀ (p : Fin m → ℝ),\n                  (∀ (j : Fin m), 0 < p j) →\n                    ∀ (i : Fin n),\n                      have x := CESFisher.demand (B i) (σ i) (a i) p;\n                      (∀ (j : Fin m), 0 < x j) ∧ ∑ j : Fin m, p j * x j = B i ∧ ∀ (y : Fin m → ℝ), (∀ (j : Fin m), 0 ≤ y j) → ∑ j : Fin m, p j * y j ≤ B i → y ≠ x → CESFisher.utility (σ i) (a i) y < CESFisher.utility (σ i) (a i) x) ∧\n                CESFisher.Clears B s a σ (CESFisher.price B s a σ) ∧ (∀ (p : Fin m → ℝ), CESFisher.Clears B s a σ p → p = CESFisher.price B s a σ) ∧ ContDiffAt ℝ (↑⊤) (fun (z : Fin m → ℝ) => CESFisher.price B z a σ) s ∧ ∀ (i : Fin n), 0 < CESFisher.welfare B s a σ i ∧ ∀ (j : Fin m), HasDerivAt (fun (t : ℝ) => Real.log (CESFisher.welfare B (fun (l : Fin m) => if l = j then s l * Real.exp t else s l) a σ i)) (CESFisher.welfareElasticityRow B s a σ i j) 0",
+      "statement_sha256": "53fe6e273ecfce5674077ee4cd47734714e049c1065944f37298fa7b597ec165",
+      "statement_typed": "∀ (n m : ℕ),\n  2 ≤ n →\n    2 ≤ m →\n      ∀ (σ : Fin n → ℝ),\n        (∀ (u : Fin n), 0 < σ u ∧ σ u < 1) →\n          ∀ (B : Fin n → ℝ) (s : Fin m → ℝ) (a : Fin n → Fin m → ℝ),\n            CESFisher.PositiveMarket B s a →\n              (∀ (p : Fin m → ℝ),\n                  (∀ (j : Fin m), 0 < p j) →\n                    ∀ (i : Fin n),\n                      have x := CESFisher.demand (B i) (σ i) (a i) p;\n                      (∀ (j : Fin m), 0 < x j) ∧ ∑ j : Fin m, p j * x j = B i ∧ ∀ (y : Fin m → ℝ), (∀ (j : Fin m), 0 ≤ y j) → ∑ j : Fin m, p j * y j ≤ B i → y ≠ x → CESFisher.utility (σ i) (a i) y < CESFisher.utility (σ i) (a i) x) ∧\n                CESFisher.Clears B s a σ (CESFisher.price B s a σ) ∧ (∀ (p : Fin m → ℝ), CESFisher.Clears B s a σ p → p = CESFisher.price B s a σ) ∧ ContDiffAt ℝ (↑⊤ : WithTop ℕ∞) (fun (z : Fin m → ℝ) => CESFisher.price B z a σ) s ∧ ∀ (i : Fin n), 0 < CESFisher.welfare B s a σ i ∧ ∀ (j : Fin m), HasDerivAt (fun (t : ℝ) => Real.log (CESFisher.welfare B (fun (l : Fin m) => if l = j then s l * Real.exp t else s l) a σ i)) (CESFisher.welfareElasticityRow B s a σ i j) 0"
+    },
+    {
+      "name": "CESFisher.row_norm_and_attainment",
+      "statement": "∀ (n m : ℕ), 2 ≤ n → 2 ≤ m → ∀ (σ : Fin n → ℝ), (∀ (u : Fin n), 0 < σ u ∧ σ u < 1) → ∀ (i : Fin n), (∀ (B : Fin n → ℝ) (s : Fin m → ℝ) (a : Fin n → Fin m → ℝ), CESFisher.PositiveMarket B s a → ∑ j : Fin m, |CESFisher.welfareElasticityRow B s a σ i j| < 1 + 2 * CESFisher.cascadeSum m σ i) ∧ IsLUB {x : ℝ | ∃ (B : Fin n → ℝ) (s : Fin m → ℝ) (a : Fin n → Fin m → ℝ), CESFisher.PositiveMarket B s a ∧ x = ∑ j : Fin m, |CESFisher.welfareElasticityRow B s a σ i j|} (1 + 2 * CESFisher.cascadeSum m σ i) ∧ ∃ (B : ℕ → Fin n → ℝ) (s : ℕ → Fin m → ℝ) (a : ℕ → Fin n → Fin m → ℝ), (∀ (v : ℕ), CESFisher.PositiveMarket (B v) (s v) (a v)) ∧ Filter.Tendsto (fun (v : ℕ) => CESFisher.descending (CESFisher.welfareElasticityRow (B v) (s v) (a v) σ i)) Filter.atTop (nhds (CESFisher.cascadeVector n m σ i))",
+      "statement_sha256": "f441464b231b5f3352244fe1b34c0120fd3f7ec62f52358f5b03868cbec06e48"
+    },
+    {
+      "name": "CESFisher.shock_family_bands",
+      "statement": "∀ (n m : ℕ), 2 ≤ n → 2 ≤ m → ∀ (σ : Fin n → ℝ), (∀ (u : Fin n), 0 < σ u ∧ σ u < 1) → ∀ (i : Fin n), (∀ (q : ℕ) (g : ℝ), 1 ≤ q → q < m → 1 < g → CESFisher.StrictBand (CESFisher.ratios σ i (CESFisher.fixedShock q g m)) (g ^ ∑ j : Fin m with m - q ≤ ↑j, CESFisher.cascadeVector n m σ i j) (g ^ ∑ j : Fin m with ↑j < q, CESFisher.cascadeVector n m σ i j)) ∧ (∀ (g : ℝ), 1 < g → CESFisher.StrictBand (CESFisher.ratios σ i (CESFisher.subsetShock g m)) (g ^ (-CESFisher.cascadeSum m σ i)) (g ^ (1 + CESFisher.cascadeSum m σ i))) ∧ ∀ (a b : ℝ), 0 < a → a < b → CESFisher.StrictBand (CESFisher.ratios σ i (CESFisher.boxShock a b m)) (a * (b / a) ^ (-CESFisher.cascadeSum m σ i)) (b * (b / a) ^ CESFisher.cascadeSum m σ i)",
+      "statement_sha256": "cdae4d1d8721958ac6cff85ee027107e6cc0a66cd3c2c69b3b0899ed4e01cc47",
+      "statement_typed": "∀ (n m : ℕ), 2 ≤ n → 2 ≤ m → ∀ (σ : Fin n → ℝ), (∀ (u : Fin n), 0 < σ u ∧ σ u < 1) → ∀ (i : Fin n), (∀ (q : ℕ) (g : ℝ), 1 ≤ q → q < m → 1 < g → CESFisher.StrictBand (CESFisher.ratios σ i (CESFisher.fixedShock q g m)) (g ^ ∑ j : Fin m with m - q ≤ (↑j : ℕ), CESFisher.cascadeVector n m σ i j) (g ^ ∑ j : Fin m with (↑j : ℕ) < q, CESFisher.cascadeVector n m σ i j)) ∧ (∀ (g : ℝ), 1 < g → CESFisher.StrictBand (CESFisher.ratios σ i (CESFisher.subsetShock g m)) (g ^ (-CESFisher.cascadeSum m σ i)) (g ^ (1 + CESFisher.cascadeSum m σ i))) ∧ ∀ (a b : ℝ), 0 < a → a < b → CESFisher.StrictBand (CESFisher.ratios σ i (CESFisher.boxShock a b m)) (a * (b / a) ^ (-CESFisher.cascadeSum m σ i)) (b * (b / a) ^ CESFisher.cascadeSum m σ i)"
+    },
+    {
+      "name": "CESFisher.uniform_scaling",
+      "statement": "∀ (n m : ℕ),\n  2 ≤ n →\n    2 ≤ m →\n      ∀ (σ : Fin n → ℝ),\n        (∀ (u : Fin n), 0 < σ u ∧ σ u < 1) →\n          ∀ (i : Fin n) (B : Fin n → ℝ) (s : Fin m → ℝ) (a : Fin n → Fin m → ℝ),\n            CESFisher.PositiveMarket B s a →\n              ∀ (c : ℝ),\n                0 < c →\n                  have g := fun (x : Fin m) => c;\n                  CESFisher.shockRatio B s a σ i g = c ∧ ∏ t : Fin m, g ((Tuple.sort g) t) ^ CESFisher.cascadeVector n m σ i t = c ∧ ∏ t : Fin m, CESFisher.descending g t ^ CESFisher.cascadeVector n m σ i t = c",
+      "statement_sha256": "25fbfff39298ddebe5a1dd589b3747344f5b599d3676fc1dfde56555cc12d980",
+      "statement_typed": "∀ (n m : ℕ),\n  2 ≤ n →\n    2 ≤ m →\n      ∀ (σ : Fin n → ℝ),\n        (∀ (u : Fin n), 0 < σ u ∧ σ u < 1) →\n          ∀ (i : Fin n) (B : Fin n → ℝ) (s : Fin m → ℝ) (a : Fin n → Fin m → ℝ),\n            CESFisher.PositiveMarket B s a →\n              ∀ (c : ℝ),\n                0 < c →\n                  have g := fun (x : Fin m) => c;\n                  CESFisher.shockRatio B s a σ i g = c ∧ ∏ t : Fin m, g ((Tuple.sort g : Fin m → Fin m) t) ^ CESFisher.cascadeVector n m σ i t = c ∧ ∏ t : Fin m, CESFisher.descending g t ^ CESFisher.cascadeVector n m σ i t = c"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "CESFisher.market_foundations",
+    "CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability",
+    "CESFisher.row_norm_and_attainment",
+    "CESFisher.uniform_scaling",
+    "CESFisher.joint_sharpness",
+    "CESFisher.shock_family_bands"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

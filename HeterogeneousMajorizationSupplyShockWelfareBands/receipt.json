@@ -1,0 +1,2889 @@
+{
+  "status": "PASS",
+  "verify_file": "HeterogeneousMajorizationSupplyShockWelfareBands/Verify.lean",
+  "print_axioms_statements": 278,
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 101,
+      "kind": "nat_truncating_sub",
+      "declaration": "CESFisher.cascadeSum",
+      "snippet": "∑ d ∈ Finset.range (min n m - 1), topProduct (otherRatios σ i) (d + 1)",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 190,
+      "kind": "division_operator",
+      "declaration": "CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability",
+      "snippet": "(Stable (outcomes profiles (fixedShock q g)) ↔ 1 / 2 ≤ lo)) ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 200,
+      "kind": "nat_truncating_sub",
+      "declaration": "CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability",
+      "snippet": "(∑ t ∈ Finset.range (d - 1), prefixProduct τ d (t + 1)) ≤ K",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 46,
+      "kind": "division_operator",
+      "declaration": "CESFisher.demand",
+      "snippet": "B * (a j ^ σ * p j ^ (1 - σ) / (∑ l, a l ^ σ * p l ^ (1 - σ))) / p j",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 46,
+      "kind": "nat_truncating_sub",
+      "declaration": "CESFisher.demand",
+      "snippet": "B * (a j ^ σ * p j ^ (1 - σ) / (∑ l, a l ^ σ * p l ^ (1 - σ))) / p j",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 167,
+      "kind": "junk_value_api",
+      "declaration": "CESFisher.market_foundations",
+      "api": "Real.log",
+      "snippet": "Real.log (welfare B (fun l => if l = j then s l * Real.exp t else s l) a σ i))",
+      "details": [
+        "Real.log"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 56,
+      "kind": "junk_value_api",
+      "declaration": "CESFisher.price",
+      "api": "Classical.epsilon",
+      "snippet": "Classical.epsilon (Clears B s a σ)",
+      "details": [
+        "Classical.epsilon"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 79,
+      "kind": "division_operator",
+      "declaration": "CESFisher.ratio",
+      "snippet": "def ratio (σ : ℝ) : ℝ := (1 - σ) / σ",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 72,
+      "kind": "division_operator",
+      "declaration": "CESFisher.shockRatio",
+      "snippet": "welfare B (g * s) a σ i / welfare B s a σ i",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 266,
+      "kind": "division_operator",
+      "declaration": "CESFisher.shock_family_bands",
+      "snippet": "(a * (b / a) ^ (-cascadeSum m σ i)) (b * (b / a) ^ cascadeSum m σ i))",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 259,
+      "kind": "nat_truncating_sub",
+      "declaration": "CESFisher.shock_family_bands",
+      "snippet": "(g ^ (∑ j : Fin m with m - q ≤ j.val, cascadeVector n m σ i j))",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 41,
+      "kind": "division_operator",
+      "declaration": "CESFisher.utility",
+      "snippet": "(∑ j, a j * x j ^ (1 - 1 / σ)) ^ (1 / (1 - 1 / σ))",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 41,
+      "kind": "nat_truncating_sub",
+      "declaration": "CESFisher.utility",
+      "snippet": "(∑ j, a j * x j ^ (1 - 1 / σ)) ^ (1 / (1 - 1 / σ))",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 66,
+      "kind": "junk_value_api",
+      "declaration": "CESFisher.welfareElasticityRow",
+      "api": "deriv",
+      "snippet": "deriv (fun t : ℝ =>",
+      "details": [
+        "deriv",
+        "Real.log"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 10,
+    "exact_lean_claims": 10,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 10,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "HeterogeneousMajorizationSupplyShockWelfareBands",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "HeterogeneousMajorizationSupplyShockWelfareBands/Sanity.lean",
+  "source_files": 40,
+  "sources_sha256": "645411201252747372a5ae0e4dd09d8e9d5a71b3dc6c4b7950d128092de96eb7",
+  "per_file_sha256": {
+    "HeterogeneousMajorizationSupplyShockWelfareBands.lean": "a0837bda0a32e11820b36280cff4ab9918e0dc01e1e30c399ce43d3792b53996",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Active.lean": "c00e8ee3b50bf707a711835d68cc3504788ada12ae82f4abf4282610d7c30845",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Attainment.lean": "7c66f03230ad75071fbb5160846c213c77359e4f5b192cdfe07befc953b0fb90",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Balance.lean": "ae923060c0619c03f63adc22d1d459990f53a73b0dab8aca6ffab8e02750b749",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Bounds.lean": "b49e3b205a54e216aa14ff73760372e141cb4723050b961a7f8099140223024f",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Cascade.lean": "6e04f053a6299171f078654242314778a95f0bc739d98007fd75cd9f16f57348",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Chain.lean": "e5ccc424ce639e347985266955185df9da72c66d66c10ce06cea85a12e6a3dfc",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Clearing.lean": "c9f4670079caebe5a4de47ba3a49914955e998ec9debe544f133113026adbaa9",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Compact.lean": "af502e72b36b7385d53b561b29e77c38434a65fe34b1dceaf21beb7f88ed4260",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Coupling.lean": "edcb125e70e8dd7a0566c69ccca557e4a5953521c00671f8eda07a465cd24b23",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Defs.lean": "89ce20162e4c7e3a35c53fd3b68be8e24e05362e967539d836f29310cda1926c",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Deletion.lean": "0e0bfd1ea634da29376234687e7f06824f516d896838adfc65a8daa7fffe671c",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Demand.lean": "9e655598ff4c4c5d73574a59f3525ea966a0f86612b0b65ac690e83bea06293e",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Energy.lean": "532e85430c5c9c17531ea5647335a696ee8fe0dfba1e80a3ea098e4fc5c6be5e",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Envelope.lean": "943a969859ab3f2c7b3183ef3aa09df579753fd387af5383dc6bc0459e5c9c2f",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Families.lean": "67febd3147f74ea7834973cb4d47ada5a047f2060980c6b2f9e5f6de4738854d",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Flows.lean": "e7b02aaa91f5310f042e6edec8de1042f94c769804075bb7323a3cc63c379c7c",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Foundations.lean": "fbe09b43f2da5ce143d91ea325aefa17190ded6009460a4184f6d31f01c6c322",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Interval.lean": "8b832018687999b62537c40f42b3c049c5c9a2619e54cab737a01b0073042c88",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Main.lean": "c5b17554313b3e7a3221692e40a52720cf923c9c0b0f97370095e1df947f139a",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Majorization.lean": "8712936f79266beafccac562fcb2843a11de4fc1bf4e674ba1d4247b4eb6988c",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Partial.lean": "c1121f0d951c2d8ab4dac59a39de4ff581336e90bd6192688c2274ab6c7988c5",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Paths.lean": "e457e48eb255a2dd1773b68404bd9ce7687829e0f9d9730e5f16854929d3a3ca",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Price.lean": "e145a7d90a289eb47c9b929f71eb98f19104a228fce2a7eed1f2800c18280126",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Profiles.lean": "fd3c43adb954f2ef021f7f56942802da90ba459bf694837e00d35f39e997f806",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Rank.lean": "239f6dbf73c9cd4df795d7b3dfda775f2a15775064dfc34023d81453e64f57c2",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/RankedBounds.lean": "61e765f20a47a79009e7b53f63d0a917cb0ab5cbe3391714ea89f2ba0041c9e1",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Realization.lean": "6e1806eb9e42fe58234d2f107032d0386fd15490e07daff9ac989fc313a92691",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Response.lean": "0dc013227d21888bd805529421302e066d0b517eff10b31d090a2b9389e4d9e8",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Sanity.lean": "279827441215ca530341b4978fe028604d9f34059e70392f9a6dc126798fb829",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Scaling.lean": "a247caee64243689942ff2c032be6530354414a0643fdfc518ce96f230975695",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Sequence.lean": "72aa8c045b2f6b1390fcb1ee9c2e78b19df6efbb1fe24814f26e553fa817692b",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Sharp.lean": "87ccf946b929a7fac90688540993bd12c60ea93a2123fe1250384452c5e5ebf8",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Sorting.lean": "fe784b222cb1ba68605aaabf9ef9d3eec47df9a543c63aaf2899d4008fa3e235",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Subset.lean": "7c2036892e2324ef069137a3b8db4b46a420d98855135e77f597820a85965414",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Telescope.lean": "0f9ad555540ff35fba1c81fe56a910f41ac7edf9edf9f98f2187caf233bb49e0",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/TwoLevel.lean": "bf446655f9f1cb969d4ef19c8c8da8e4dfdb9e8681abea6e8e77ce0051a81b6a",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Uniform.lean": "cddc2658b872607dd1bc32d7ce3667fef2621c13787bee71c799a70e1df88fad",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Variation.lean": "9d7321c11491a3b5f437beba576359d2d3388c043c77a0e89cf1d819b1f68d7a",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Verify.lean": "54c48be4c694f4194c86900b6634d233244d5bd6d15d3ff2c1db15712b7c554e"
+  },
+  "inputs_sha256": {
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Verify.lean": "54c48be4c694f4194c86900b6634d233244d5bd6d15d3ff2c1db15712b7c554e",
+    "HeterogeneousMajorizationSupplyShockWelfareBands.lean": "a0837bda0a32e11820b36280cff4ab9918e0dc01e1e30c399ce43d3792b53996",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Active.lean": "c00e8ee3b50bf707a711835d68cc3504788ada12ae82f4abf4282610d7c30845",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Attainment.lean": "7c66f03230ad75071fbb5160846c213c77359e4f5b192cdfe07befc953b0fb90",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Balance.lean": "ae923060c0619c03f63adc22d1d459990f53a73b0dab8aca6ffab8e02750b749",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Bounds.lean": "b49e3b205a54e216aa14ff73760372e141cb4723050b961a7f8099140223024f",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Cascade.lean": "6e04f053a6299171f078654242314778a95f0bc739d98007fd75cd9f16f57348",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Chain.lean": "e5ccc424ce639e347985266955185df9da72c66d66c10ce06cea85a12e6a3dfc",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Clearing.lean": "c9f4670079caebe5a4de47ba3a49914955e998ec9debe544f133113026adbaa9",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Compact.lean": "af502e72b36b7385d53b561b29e77c38434a65fe34b1dceaf21beb7f88ed4260",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Coupling.lean": "edcb125e70e8dd7a0566c69ccca557e4a5953521c00671f8eda07a465cd24b23",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Defs.lean": "89ce20162e4c7e3a35c53fd3b68be8e24e05362e967539d836f29310cda1926c",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Deletion.lean": "0e0bfd1ea634da29376234687e7f06824f516d896838adfc65a8daa7fffe671c",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Demand.lean": "9e655598ff4c4c5d73574a59f3525ea966a0f86612b0b65ac690e83bea06293e",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Energy.lean": "532e85430c5c9c17531ea5647335a696ee8fe0dfba1e80a3ea098e4fc5c6be5e",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Envelope.lean": "943a969859ab3f2c7b3183ef3aa09df579753fd387af5383dc6bc0459e5c9c2f",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Families.lean": "67febd3147f74ea7834973cb4d47ada5a047f2060980c6b2f9e5f6de4738854d",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Flows.lean": "e7b02aaa91f5310f042e6edec8de1042f94c769804075bb7323a3cc63c379c7c",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Foundations.lean": "fbe09b43f2da5ce143d91ea325aefa17190ded6009460a4184f6d31f01c6c322",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Interval.lean": "8b832018687999b62537c40f42b3c049c5c9a2619e54cab737a01b0073042c88",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Main.lean": "c5b17554313b3e7a3221692e40a52720cf923c9c0b0f97370095e1df947f139a",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Majorization.lean": "8712936f79266beafccac562fcb2843a11de4fc1bf4e674ba1d4247b4eb6988c",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Partial.lean": "c1121f0d951c2d8ab4dac59a39de4ff581336e90bd6192688c2274ab6c7988c5",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Paths.lean": "e457e48eb255a2dd1773b68404bd9ce7687829e0f9d9730e5f16854929d3a3ca",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Price.lean": "e145a7d90a289eb47c9b929f71eb98f19104a228fce2a7eed1f2800c18280126",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Profiles.lean": "fd3c43adb954f2ef021f7f56942802da90ba459bf694837e00d35f39e997f806",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Rank.lean": "239f6dbf73c9cd4df795d7b3dfda775f2a15775064dfc34023d81453e64f57c2",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/RankedBounds.lean": "61e765f20a47a79009e7b53f63d0a917cb0ab5cbe3391714ea89f2ba0041c9e1",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Realization.lean": "6e1806eb9e42fe58234d2f107032d0386fd15490e07daff9ac989fc313a92691",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Response.lean": "0dc013227d21888bd805529421302e066d0b517eff10b31d090a2b9389e4d9e8",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Sanity.lean": "279827441215ca530341b4978fe028604d9f34059e70392f9a6dc126798fb829",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Scaling.lean": "a247caee64243689942ff2c032be6530354414a0643fdfc518ce96f230975695",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Sequence.lean": "72aa8c045b2f6b1390fcb1ee9c2e78b19df6efbb1fe24814f26e553fa817692b",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Sharp.lean": "87ccf946b929a7fac90688540993bd12c60ea93a2123fe1250384452c5e5ebf8",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Sorting.lean": "fe784b222cb1ba68605aaabf9ef9d3eec47df9a543c63aaf2899d4008fa3e235",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Subset.lean": "7c2036892e2324ef069137a3b8db4b46a420d98855135e77f597820a85965414",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Telescope.lean": "0f9ad555540ff35fba1c81fe56a910f41ac7edf9edf9f98f2187caf233bb49e0",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/TwoLevel.lean": "bf446655f9f1cb969d4ef19c8c8da8e4dfdb9e8681abea6e8e77ce0051a81b6a",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Uniform.lean": "cddc2658b872607dd1bc32d7ce3667fef2621c13787bee71c799a70e1df88fad",
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Variation.lean": "9d7321c11491a3b5f437beba576359d2d3388c043c77a0e89cf1d819b1f68d7a",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "71e8de3c5f6855f778c46b7d84f51622b830821b42491113305711a28659ae47"
+  },
+  "per_file_code_signatures": {
+    "HeterogeneousMajorizationSupplyShockWelfareBands.lean": {
+      "code_sha256": "464903fa6bf8a3de2734dda4f030d77bccb2ce01405ebf1ddec6a69f2a41bf36",
+      "code_lines": 3,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Active.lean": {
+      "code_sha256": "c2b81d5d59dde91fc8aaa05fd1b650e81d4ec7b121141089f17a4e486e06c0bf",
+      "code_lines": 61,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Attainment.lean": {
+      "code_sha256": "44a86a060dbf03d60192d456aef4d59816abfb828d68ab115b540c676f45fc82",
+      "code_lines": 70,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Balance.lean": {
+      "code_sha256": "3d7f3bab86e21e0764f5df1078e1c03441bf9187a0132c2d3026dea27bea3fe1",
+      "code_lines": 87,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Bounds.lean": {
+      "code_sha256": "e32f6b2daeed11d8e46f688435b1414259116fa5426d43be995258b8a8f2cb0a",
+      "code_lines": 114,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          68,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Cascade.lean": {
+      "code_sha256": "0675344c9187b5aa901e9d4dff031a06e30468a89f51f955785fe26148a71e8b",
+      "code_lines": 44,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Chain.lean": {
+      "code_sha256": "a476efb0815956b6ee71384f9a79b875927f823f8812ec329c158247e456877e",
+      "code_lines": 83,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Clearing.lean": {
+      "code_sha256": "f01a1967e34d0dafce9319ee17646be7ab147272dd8a4bfd1be71297c8ab7f60",
+      "code_lines": 144,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Compact.lean": {
+      "code_sha256": "dab379bf46425a2beedab89ac43b3fbdc4c0fb646da059378f8814a2d4842e8c",
+      "code_lines": 114,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          68,
+          false,
+          "decl_doc"
+        ],
+        [
+          72,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Coupling.lean": {
+      "code_sha256": "92f6c0bdbe5e32aea83f78909dda0af46dc570d56b282d2d8e644e5fa84ca2b0",
+      "code_lines": 111,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          94,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Defs.lean": {
+      "code_sha256": "43b005cf8b33a02026c8f3ea884ea26fc19a6c9640b52bca7f05231517ed22ab",
+      "code_lines": 80,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          68,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          74,
+          false,
+          "decl_doc"
+        ],
+        [
+          76,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Deletion.lean": {
+      "code_sha256": "2569e5458beb9d683bd8ba1c3b9ad1a358f19d2d29de7a48a4f0c7c5ccf2d343",
+      "code_lines": 125,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Demand.lean": {
+      "code_sha256": "04a673def5ef837e0b81d967bfcdb65425bad8446251236c1b6024429e9ac351",
+      "code_lines": 124,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Energy.lean": {
+      "code_sha256": "523cfec6d1a78e096cdb9197fcc8bbcda11555654fef66d97fe322582d9412f8",
+      "code_lines": 115,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          76,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Envelope.lean": {
+      "code_sha256": "47fefc4b9453c4b5b46031536593b1c61b8b9295edf6b4a35a2facbe273138f2",
+      "code_lines": 129,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          74,
+          false,
+          "decl_doc"
+        ],
+        [
+          101,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Families.lean": {
+      "code_sha256": "ac1f407311a327febd47f47087c58cdd3ce90bf28583872829b1e76f27bde4a0",
+      "code_lines": 102,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Flows.lean": {
+      "code_sha256": "34fe98abd318cda5b6a85802bc515d90bf1066a81042193907723214bed000bb",
+      "code_lines": 88,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Foundations.lean": {
+      "code_sha256": "8c5bf4d328c03b967513677dd252e50ae94aba62810c3d87e6ea7b08188270b3",
+      "code_lines": 72,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Interval.lean": {
+      "code_sha256": "4f0f5eb1f68e18249fb95c30e0451d23c6f7344e2693bcfc079002795df2ea7a",
+      "code_lines": 81,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Main.lean": {
+      "code_sha256": "f0626e93801e6c9f2265404c06a6b43bd310203a5448f39cc092b44a6c0ab2e7",
+      "code_lines": 67,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Majorization.lean": {
+      "code_sha256": "1afcea826888fbe292327787054e6e25845dd812a4b430c5f7dc2a6b26e3baba",
+      "code_lines": 97,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Partial.lean": {
+      "code_sha256": "fc6ed975edac3b1c2411db9ad2bbcc7f067d40ec38bf18224d31b6b7f8f8c64d",
+      "code_lines": 107,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Paths.lean": {
+      "code_sha256": "6d63806f8eabddeda9e2937b5b4e2e6e102e1c138044142b0b77f2a2734e0ebd",
+      "code_lines": 75,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Price.lean": {
+      "code_sha256": "e67a992e718dcbc2eb95a431f85d96eefd9c0c743ef7730c236b96ff280a2a06",
+      "code_lines": 44,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Profiles.lean": {
+      "code_sha256": "f112a8f902471b5955310fa66ac6d0a7f2d0e68a46e7d5170d494553798802e4",
+      "code_lines": 92,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          72,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Rank.lean": {
+      "code_sha256": "0547c33e22ad281d6552294f2048dd869af6ecd851d91d869c26e23dc6f8e8e0",
+      "code_lines": 87,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HeterogeneousMajorizationSupplyShockWelfareBands/RankedBounds.lean": {
+      "code_sha256": "f8fef78591a1f368518ebb8ce6e38306ac098d3c1278210bdfca69f37ccef4bb",
+      "code_lines": 111,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Realization.lean": {
+      "code_sha256": "ffd4bb8af1c7242749e9f9c64e02eaad397400b7f59ab12227a1d3431b67e5fd",
+      "code_lines": 71,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Response.lean": {
+      "code_sha256": "7223932b9ff5a3f9295db682ad75c69a621da847a15d8dc887e44aefb7a7e756",
+      "code_lines": 155,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          80,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Sanity.lean": {
+      "code_sha256": "41f4b9b1c201ced4e692a245186310c35f82c71a31d65ac71a4031a7b33f0174",
+      "code_lines": 263,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          64,
+          false,
+          "mod_doc"
+        ],
+        [
+          148,
+          false,
+          "mod_doc"
+        ],
+        [
+          182,
+          false,
+          "decl_doc"
+        ],
+        [
+          215,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Scaling.lean": {
+      "code_sha256": "da983a7cee415235f262ecb68c10958003084bb972f2032ec0a9db64b178096b",
+      "code_lines": 65,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Sequence.lean": {
+      "code_sha256": "6129b6ba782615b62af16065553cc5c488ac07240a786ac775e50d36a72a55cb",
+      "code_lines": 121,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Sharp.lean": {
+      "code_sha256": "c04e551d82e30795b74a69b4a11554664416c0664be486c6142452b8568c9854",
+      "code_lines": 94,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          76,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Sorting.lean": {
+      "code_sha256": "4dbfefad0dbcc6f5b39b30a7fdca7a42d883419209f5d3af961fdc7a1525efc4",
+      "code_lines": 40,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Subset.lean": {
+      "code_sha256": "7cf85636063af338ff83d022efa9aefa7bba50bdc08c4d735e83cb324a4cae77",
+      "code_lines": 98,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Telescope.lean": {
+      "code_sha256": "fb4335ca590f821173fd59c76de89d80cc05b710f311732552308134e5a3b3f3",
+      "code_lines": 75,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HeterogeneousMajorizationSupplyShockWelfareBands/TwoLevel.lean": {
+      "code_sha256": "af7a39e4a0caac4daf7b10f740dd5492a5807353be61306f899142a9f06d4b5f",
+      "code_lines": 93,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Uniform.lean": {
+      "code_sha256": "3c01878c94fd339ea56d719b2046d81a2fd9f3d0bf0823c93df27a3e04209936",
+      "code_lines": 129,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Variation.lean": {
+      "code_sha256": "9a5460c128a0a25f5b4d48bfaac68f1b168871786c3b4f124da727b23384efaa",
+      "code_lines": 118,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "HeterogeneousMajorizationSupplyShockWelfareBands/Verify.lean": {
+      "code_sha256": "94519ea10561c28be9904b0eeaec6218e68a819ba6f0a61c4063b12b937c0172",
+      "code_lines": 280,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "71e8de3c5f6855f778c46b7d84f51622b830821b42491113305711a28659ae47",
+    "lakefile.toml": "d2239839614e303f7203434ddd4ed946c4c7433c80290e64fef9165854279bc4"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "CESFisher.Sanity.market_foundations_nonvacuous",
+      "CESFisher.Sanity.clears_yes",
+      "CESFisher.Sanity.subset_shock_no",
+      "CESFisher.Sanity.positive_market_yes",
+      "CESFisher.Sanity.strict_hlp_yes",
+      "CESFisher.Sanity.uniform_scaling_nonvacuous",
+      "CESFisher.Sanity.ratio_no",
+      "CESFisher.Sanity.cascade_no",
+      "CESFisher.Sanity.elasticity_yes",
+      "CESFisher.Sanity.fixed_shock_no",
+      "CESFisher.Sanity.demand_no",
+      "CESFisher.Sanity.shock_family_bands_nonvacuous",
+      "CESFisher.Sanity.other_ratios_no",
+      "CESFisher.Sanity.box_shock_yes",
+      "CESFisher.Sanity.outcomes_no",
+      "CESFisher.Sanity.top_product_no",
+      "CESFisher.Sanity.ratios_yes",
+      "CESFisher.Sanity.utility_yes",
+      "CESFisher.Sanity.shock_ratio_no",
+      "CESFisher.Sanity.subset_shock_yes",
+      "CESFisher.Sanity.welfare_yes",
+      "CESFisher.Sanity.fixed_shock_yes",
+      "CESFisher.Sanity.cascade_yes",
+      "CESFisher.Sanity.band_yes",
+      "CESFisher.Sanity.price_no",
+      "CESFisher.Sanity.prefix_product_no",
+      "CESFisher.Sanity.ratios_no",
+      "CESFisher.Sanity.positive_market_no",
+      "CESFisher.Sanity.band_no",
+      "CESFisher.Sanity.top_product_yes",
+      "CESFisher.Sanity.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability_nonvacuous",
+      "CESFisher.Sanity.descending_no",
+      "CESFisher.Sanity.shock_parameters_nonvacuous",
+      "CESFisher.Sanity.shock_ratio_yes",
+      "CESFisher.Sanity.stable_yes",
+      "CESFisher.Sanity.nonuniform_yes",
+      "CESFisher.Sanity.other_ratios_yes",
+      "CESFisher.Sanity.outcomes_yes",
+      "CESFisher.Sanity.joint_sharpness_nonvacuous",
+      "CESFisher.Sanity.ratio_yes",
+      "CESFisher.Sanity.prefix_product_yes",
+      "CESFisher.Sanity.row_norm_and_attainment_nonvacuous",
+      "CESFisher.Sanity.cascade_sum_yes",
+      "CESFisher.Sanity.clears_no",
+      "CESFisher.Sanity.stable_no",
+      "CESFisher.Sanity.price_yes",
+      "CESFisher.Sanity.box_shock_no",
+      "CESFisher.Sanity.demand_yes",
+      "CESFisher.Sanity.cascade_sum_no",
+      "CESFisher.Sanity.descending_yes",
+      "CESFisher.Sanity.strict_hlp_no",
+      "CESFisher.Sanity.welfare_no",
+      "CESFisher.Sanity.utility_no",
+      "CESFisher.Sanity.descending_first",
+      "CESFisher.Sanity.nonuniform_no",
+      "CESFisher.Sanity.elasticity_no"
+    ],
+    "nonvacuous_witnesses": 6,
+    "positive_tests": 26,
+    "negative_tests": 24,
+    "errors": []
+  },
+  "declarations_verified": 278,
+  "axioms_stdout_sha256": "a72d304c2ea5d619e365df4d0473cc9e353f8a4565dc938155e31baf64146b26",
+  "kernel_audit": {
+    "custom_definition_count": 71,
+    "ok": true,
+    "spec_comparator_checked": 31,
+    "spec_comparator_definitions_checked": 25,
+    "spec_comparator_theorems_checked": 6,
+    "spec_helpers_compared": [],
+    "spec_mismatches": [],
+    "theorem_types": {
+      "CESFisher.Active.average": "∀ {n m : Nat} {d x : Fin m → Real} {R : Fin n → Real} {C : Fin n → Fin m → Real} {z : Fin m → Real} {S : Finset (Fin m)}   {a b : Real},   CESFisher.Active C S →     CESFisher.Admissible d C R →       CESFisher.Mixed S z →         Ne a 0 →           (∀ (j : Fin m),               SetLike.instMembership.mem S j →                 And (Real.instLE.le (instHMul.hMul a (x j)) b)                   (Real.instLT.lt (instHMul.hMul a (z j)) b → Real.instLT.lt (instHMul.hMul a (x j)) b)) →             And (Real.instLE.le 0 b) (Real.instLE.le a b) →               ∀ (i : Fin n),                 Real.instLT.lt (instHMul.hMul a (CESFisher.bill (C i) x)) (instHMul.hMul b (CESFisher.mass (C i)))",
+      "CESFisher.Active.constant": "∀ {n m : Nat} {d x : Fin m → Real} {R : Fin n → Real} {C : Fin n → Fin m → Real} {z : Fin m → Real}   {S : Finset (Fin m)},   CESFisher.Active C S →     CESFisher.Admissible d C R →       CESFisher.Responds d C R z x →         ∀ {t : Real},           (∀ (j : Fin m), SetLike.instMembership.mem S j → Eq (z j) t) →             ∀ (u : Fin n), Eq (CESFisher.bill (C u) x) (instHMul.hMul (CESFisher.mass (C u)) t)",
+      "CESFisher.Active.erase": "∀ {n m : Nat} {C : Fin n → Fin m → Real} {S : Finset (Fin m)},   CESFisher.Active C S → ∀ (j : Fin m), CESFisher.Active (CESFisher.dropGood j C) (S.erase j)",
+      "CESFisher.Active.pos": "∀ {n m : Nat} {d : Fin m → Real} {R : Fin n → Real} {C : Fin n → Fin m → Real} {S : Finset (Fin m)},   CESFisher.Active C S →     CESFisher.Admissible d C R → instLTNat.lt 0 S.card → ∀ (u : Fin n), Real.instLT.lt 0 (CESFisher.mass (C u))",
+      "CESFisher.Admissible.control": "∀ {n m : Nat} {d : Fin m → Real} {R : Fin n → Real} {C : Fin n → Fin m → Real},   CESFisher.Admissible d C R →     ∀ {r : Real},       Real.instLE.le 0 r →         (∀ (i : Fin n), Real.instLE.le (instHMul.hMul (R i) (CESFisher.mass (C i))) r) →           ∀ (y : Fin m → Real),             Real.instLE.le (CESFisher.energy R fun i => CESFisher.bill (C i) y) (instHMul.hMul r (CESFisher.energy d y))",
+      "CESFisher.Admissible.cut": "∀ {n m : Nat} {d : Fin m → Real} {R : Fin n → Real} {C : Fin n → Fin m → Real},   CESFisher.Admissible d C R → ∀ (i : Fin n), CESFisher.Admissible d C (CESFisher.cut i R)",
+      "CESFisher.Admissible.drop": "∀ {n m : Nat} {d : Fin m → Real} {R : Fin n → Real} {C : Fin n → Fin m → Real},   CESFisher.Admissible d C R → ∀ (j : Fin m), CESFisher.Admissible d (CESFisher.dropGood j C) R",
+      "CESFisher.Admissible.inj": "∀ {n m : Nat} {d : Fin m → Real} {R : Fin n → Real} {C : Fin n → Fin m → Real},   CESFisher.Admissible d C R → Function.Injective (CESFisher.act d C R)",
+      "CESFisher.Admissible.mask": "∀ {n m : Nat} {d : Fin m → Real} {R : Fin n → Real} {C : Fin n → Fin m → Real},   CESFisher.Admissible d C R →     ∀ {r : Real},       Real.instLE.le 0 r →         (∀ (i : Fin n), Real.instLE.le (instHMul.hMul (R i) (CESFisher.mass (C i))) r) →           ∀ {z : Fin m → Real},             (∀ (j : Fin m), Real.instLE.le (abs (z j)) 1) →               ∀ (x : Fin m → Real),                 Real.instLE.le (CESFisher.bill (CESFisher.act d C R x) (instHMul.hMul z x))                   (instHMul.hMul (instHAdd.hAdd 1 r) (CESFisher.bill (CESFisher.act d C R x) x))",
+      "CESFisher.Admissible.pos": "∀ {n m : Nat} {d x : Fin m → Real} {R : Fin n → Real} {C : Fin n → Fin m → Real},   CESFisher.Admissible d C R → Ne x 0 → Real.instLT.lt 0 (CESFisher.bill (CESFisher.act d C R x) x)",
+      "CESFisher.Admissible.schur": "∀ {n m : Nat} {d y : Fin m → Real} {R : Fin n → Real} {C : Fin n → Fin m → Real},   CESFisher.Admissible d C R →     ∀ {r : Real},       Real.instLE.le 0 r →         (∀ (i : Fin n), Real.instLE.le (instHMul.hMul (R i) (CESFisher.mass (C i))) r) →           ∀ {z : Fin m → Real},             (∀ (j : Fin m), Real.instLE.le (abs (z j)) 1) →               ∀ {b : Fin n → Real},                 Eq (CESFisher.act d C R y) (CESFisher.link C R b) →                   And                     (Real.instLE.le 0 (instHSub.hSub (CESFisher.energy R b) (CESFisher.bill (CESFisher.link C R b) y)))                     (Real.instLE.le (CESFisher.bill (CESFisher.link C R b) (instHMul.hMul z y))                       (instHMul.hMul r                         (instHSub.hSub (CESFisher.energy R b) (CESFisher.bill (CESFisher.link C R b) y))))",
+      "CESFisher.Admissible.solve": "∀ {n m : Nat} {d : Fin m → Real} {R : Fin n → Real} {C : Fin n → Fin m → Real},   CESFisher.Admissible d C R → ∀ (b : Fin m → Real), Exists fun x => Eq (CESFisher.act d C R x) b",
+      "CESFisher.Cap.nonneg": "∀ {k q : Nat} {w : Nat → Real} {b : Real}, CESFisher.Cap w k q b → Real.instLE.le 0 b",
+      "CESFisher.Cap.one": "∀ {k q : Nat} {w : Nat → Real} {b : Real},   CESFisher.Cap w k q b →     instLTNat.lt 0 q → ∀ {t : Nat}, instLTNat.lt t k → Real.instLE.le (instHSub.hSub (w t) (w (instHAdd.hAdd t 1))) b",
+      "CESFisher.Cap.tail": "∀ {n m : Nat} {R : Fin n → Real} {C : Fin n → Fin m → Real} {k q : Nat} {w : Nat → Real} {a b : Real},   CESFisher.Cap w k q b →     instLTNat.lt 1 k →       ∀ {q' : Nat} {z : Real},         Or (And (Eq z 0) (instLENat.le q' q)) (And (Eq z 1) (instLENat.le (instHAdd.hAdd q' 1) q)) →           CESFisher.Envelope a k C R w →             ∀ {r : Real},               Real.instLE.le 0 r →                 Real.instLE.le (instHMul.hMul (abs a) r) (abs (w 1)) →                   CESFisher.Cap (fun t => w (instHAdd.hAdd t 1)) (instHSub.hSub k 1) q'                     (instHSub.hSub b (instHMul.hMul (instHMul.hMul a z) (instHAdd.hAdd 1 r)))",
+      "CESFisher.Dominant.comp": "∀ {m : Nat} {w : Nat → Fin m → Real} {k : Fin m},   CESFisher.Dominant w k →     ∀ {f : Nat → Nat}, Filter.Tendsto f Filter.atTop Filter.atTop → CESFisher.Dominant (Function.comp w f) k",
+      "CESFisher.Dominant.limit": "∀ {m : Nat} {w u : Nat → Fin m → Real} {a : Fin m → Real} {k : Fin m},   CESFisher.Dominant w k →     ∀ {b : Bool},       (∀ (v : Nat), Eq (Finset.univ.sum fun j => instHMul.hMul (w v j) (CESFisher.residual b (u v j))) 0) →         (∀ (j : Fin m), Filter.Tendsto (fun v => u v j) Filter.atTop (nhds (a j))) → Eq (a k) 0",
+      "CESFisher.Envelope.charge": "∀ {n m : Nat} {R : Fin n → Real} {C : Fin n → Fin m → Real} {k : Nat} {w : Nat → Real} {a : Real},   CESFisher.Envelope a k C R w →     instLTNat.lt 1 k →       Real.instLT.lt 0 a →         ∀ {r : Real},           Real.instLE.le (instHMul.hMul (abs a) r) (abs (w 1)) →             Real.instLE.le (instHMul.hMul a (instHAdd.hAdd 1 r)) (instHSub.hSub (w 0) (w 1))",
+      "CESFisher.Envelope.first": "∀ {n m : Nat} {R : Fin n → Real} {C : Fin n → Fin m → Real} {k : Nat} {w : Nat → Real} {a : Real},   CESFisher.Envelope a k C R w → instLTNat.lt 0 k → Real.instLT.lt 0 a → Real.instLE.le a (instHSub.hSub (w 0) (w 1))",
+      "CESFisher.Envelope.neg": "∀ {n m : Nat} {R : Fin n → Real} {C : Fin n → Fin m → Real} {w : Nat → Real},   CESFisher.Envelope 1 m C R w → CESFisher.Envelope (-1) m C R (Pi.instNeg.neg w)",
+      "CESFisher.Envelope.single": "∀ {n m : Nat} {R : Fin n → Real} {C : Fin n → Fin m → Real} {k q : Nat} {w : Nat → Real} {a b : Real},   CESFisher.Envelope a k C R w →     instLTNat.lt 1 k →       Ne a 0 →         CESFisher.Cap w k q b →           instLTNat.lt 0 q →             ∀ {r : Real},               Real.instLE.le 0 r →                 Real.instLE.le (instHMul.hMul (abs a) r) (abs (w 1)) →                   ∀ {z : Real},                     Or (Eq z 0) (Eq z 1) →                       Real.instLE.le (instHAdd.hAdd (instHMul.hMul a z) (instHMul.hMul (abs a) r)) b",
+      "CESFisher.Envelope.tail": "∀ {n m : Nat} {d : Fin m → Real} {R : Fin n → Real} {C : Fin n → Fin m → Real} {k : Nat} {w : Nat → Real} {a : Real},   CESFisher.Envelope a k C R w →     instLTNat.lt 0 k →       CESFisher.Admissible d C R →         ∀ (j : Fin m) (u : Fin n),           CESFisher.Envelope             (instHMul.hMul (Real.instNeg.neg a) (instHMul.hMul (R u) (CESFisher.mass (CESFisher.dropGood j C u))))             (instHSub.hSub k 1) (CESFisher.dropGood j C) (CESFisher.cut u R) fun t => w (instHAdd.hAdd t 1)",
+      "CESFisher.Flow.balance": "∀ {n m : Nat} {E : Fin n → Fin m → Real} {σ : Fin n → Real} {z x : Fin m → Real} {y : Fin n → Real},   CESFisher.Flow E σ z x y → CESFisher.Balance Bool.false E σ z x y",
+      "CESFisher.Flow.represent": "∀ {n m : Nat} [Nonempty (Fin n)] [Nonempty (Fin m)] {σ : Fin n → Real} {E : Fin n → Fin m → Real} {z x : Fin m → Real}   {y : Fin n → Real},   CESFisher.Flow E σ z x y →     (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLE.le (σ i) 1)) →       (∀ (i : Fin n) (j : Fin m), Real.instLT.lt 0 (E i j)) →         Exists fun d =>           Exists fun C =>             Exists fun R =>               And (CESFisher.Admissible d C R)                 (And (CESFisher.Active C Finset.univ)                   (And (CESFisher.Responds d C R z x)                     (And (∀ (i : Fin n), Eq (instHMul.hMul (R i) (CESFisher.mass (C i))) (CESFisher.ratio (σ i)))                       (∀ (i : Fin n), Eq (CESFisher.bill (C i) x) (instHMul.hMul (CESFisher.mass (C i)) (y i))))))",
+      "CESFisher.Gate.buyer": "∀ {n m : Nat} {d y : Fin m → Real} {R : Fin n → Real} {C : Fin n → Fin m → Real} {z : Fin m → Real} {r a b : Real}   {i : Fin n},   CESFisher.Gate a r b →     CESFisher.Admissible d C R →       Real.instLE.le 0 r →         (∀ (u : Fin n), Real.instLE.le (instHMul.hMul (R u) (CESFisher.mass (C u))) r) →           (∀ (j : Fin m), Or (Eq (z j) 0) (Eq (z j) 1)) →             Eq (CESFisher.act d C R y) (C i) →               Real.instLE.le (instHMul.hMul a (CESFisher.bill (C i) (instHMul.hMul z y)))                 (instHMul.hMul b (CESFisher.bill (C i) y))",
+      "CESFisher.Gate.correction": "∀ {n m : Nat} {d y : Fin m → Real} {R : Fin n → Real} {C : Fin n → Fin m → Real} {z : Fin m → Real} {r a b : Real},   CESFisher.Gate a r b →     CESFisher.Admissible d C R →       Real.instLE.le 0 r →         (∀ (u : Fin n), Real.instLE.le (instHMul.hMul (R u) (CESFisher.mass (C u))) r) →           (∀ (j : Fin m), Or (Eq (z j) 0) (Eq (z j) 1)) →             ∀ {c : Fin n → Real},               Eq (CESFisher.act d C R y) (CESFisher.link C R c) →                 ∀ (j : Fin m),                   have γ := instHSub.hSub (CESFisher.energy R c) (CESFisher.bill (CESFisher.link C R c) y);                   And (Real.instLE.le 0 γ)                     (Real.instLE.le                       (instHMul.hMul a                         (CESFisher.bill (CESFisher.link C R c) (instHMul.hMul (fun l => instHSub.hSub (z j) (z l)) y)))                       (instHMul.hMul (instHSub.hSub b (instHMul.hMul a (z j))) γ))",
+      "CESFisher.Gate.good": "∀ {n m : Nat} {d x : Fin m → Real} {R : Fin n → Real} {C : Fin n → Fin m → Real} {z v : Fin m → Real} {r a b : Real}   {i : Fin n} {j : Fin m},   CESFisher.Gate a r b →     CESFisher.Admissible d C R →       Real.instLE.le 0 r →         (∀ (u : Fin n), Real.instLE.le (instHMul.hMul (R u) (CESFisher.mass (C u))) r) →           (∀ (j : Fin m), Or (Eq (z j) 0) (Eq (z j) 1)) →             CESFisher.Responds d C R z x →               CESFisher.Responds d (CESFisher.dropGood j C) R z v →                 Eq (R i) 0 →                   Real.instLT.lt 0 (C i j) →                     (∀ (u : Fin n),                         Real.instLE.le                           (instHMul.hMul                             (instHMul.hMul (Real.instNeg.neg a)                               (instHMul.hMul (R u) (CESFisher.mass (CESFisher.dropGood j C u))))                             (CESFisher.bill (CESFisher.dropGood j C u) v))                           (instHMul.hMul                             (instHSub.hSub b                               (instHMul.hMul (instHMul.hMul a (z j))                                 (instHAdd.hAdd 1 (instHMul.hMul (R u) (CESFisher.mass (CESFisher.dropGood j C u))))))                             (CESFisher.mass (CESFisher.dropGood j C u)))) →                       (∀ (u : Fin n), Real.instLT.lt 0 (CESFisher.mass (CESFisher.dropGood j C u))) →                         And (Real.instLE.le (instHMul.hMul a (x j)) b)                           (Real.instLT.lt (instHMul.hMul a (z j)) b → Real.instLT.lt (instHMul.hMul a (x j)) b)",
+      "CESFisher.Gate.restore": "∀ {n m : Nat} {d x : Fin m → Real} {R : Fin n → Real} {C : Fin n → Fin m → Real} {z v : Fin m → Real} {r a b : Real}   {i : Fin n},   CESFisher.Gate a r b →     CESFisher.Admissible d C R →       Real.instLE.le 0 r →         (∀ (u : Fin n), Real.instLE.le (instHMul.hMul (CESFisher.cut i R u) (CESFisher.mass (C u))) r) →           (∀ (j : Fin m), Or (Eq (z j) 0) (Eq (z j) 1)) →             CESFisher.Responds d C R z x →               CESFisher.Responds d C (CESFisher.cut i R) z v →                 Real.instLT.lt (instHMul.hMul a (CESFisher.bill (C i) v)) (instHMul.hMul b (CESFisher.mass (C i))) →                   Real.instLT.lt (instHMul.hMul a (CESFisher.bill (C i) x)) (instHMul.hMul b (CESFisher.mass (C i)))",
+      "CESFisher.Limiting.chain_col": "∀ {n m : Nat} {σ : Fin n → Real} {i : Fin n} {e : Equiv.Perm (Fin m)} {z X : Fin m → Real} {Y : Fin n → Real},   CESFisher.Limiting (CESFisher.chain σ i e) σ z X Y →     ∀ (j : Fin m) (u : Fin n),       instLTNat.lt j.val (instMinNat.min n m) →         Eq (CESFisher.depth σ i u) (instMinNat.min (instHAdd.hAdd j.val 1) (instHSub.hSub (instMinNat.min n m) 1)) →           Eq             (instHAdd.hAdd (instHMul.hMul (σ u) (X (EquivLike.toFunLike.coe e j)))               (instHMul.hMul (instHSub.hSub 1 (σ u)) (Y u)))             (z (EquivLike.toFunLike.coe e j))",
+      "CESFisher.Limiting.chain_row": "∀ {n m : Nat} {σ : Fin n → Real} {i : Fin n} {e : Equiv.Perm (Fin m)} {z X : Fin m → Real} {Y : Fin n → Real},   CESFisher.Limiting (CESFisher.chain σ i e) σ z X Y →     ∀ (j : Fin m) (u : Fin n),       instLTNat.lt j.val (instMinNat.min n m) →         Eq (CESFisher.depth σ i u) j.val → Eq (Y u) (X (EquivLike.toFunLike.coe e j))",
+      "CESFisher.Limiting.evaluate": "∀ {n m : Nat} {σ : Fin n → Real} {i : Fin n} {e : Equiv.Perm (Fin m)} {z X : Fin m → Real} {Y : Fin n → Real},   CESFisher.Limiting (CESFisher.chain σ i e) σ z X Y →     (∀ (u : Fin n), And (Real.instLT.lt 0 (σ u)) (Real.instLT.lt (σ u) 1)) →       instLTNat.lt 0 m → Eq (Y i) (CESFisher.bill (CESFisher.raw m σ i) (Function.comp z (EquivLike.toFunLike.coe e)))",
+      "CESFisher.Mixed.size": "∀ {m : Nat} {z : Fin m → Real} {S : Finset (Fin m)},   CESFisher.Mixed S z → And (instLTNat.lt 1 S.card) (instLTNat.lt 0 (CESFisher.countOn S z))",
+      "CESFisher.Responds.compl": "∀ {n m : Nat} {d x : Fin m → Real} {R : Fin n → Real} {C : Fin n → Fin m → Real} {S : Finset (Fin m)},   CESFisher.Responds d C R (CESFisher.flag S) x →     CESFisher.Responds d C R (CESFisher.flag (Finset.booleanAlgebra.compl S)) (instHSub.hSub 1 x)",
+      "CESFisher.Sanity.band_no": "Not (CESFisher.StrictBand (Set.Icc 1 2) 1 2)",
+      "CESFisher.Sanity.band_yes": "CESFisher.StrictBand (Set.Ioo 1 2) 1 2",
+      "CESFisher.Sanity.box_shock_no": "Not (Set.instMembership.mem (CESFisher.boxShock 1 2 2) fun x => 0)",
+      "CESFisher.Sanity.box_shock_yes": "Set.instMembership.mem (CESFisher.boxShock 1 2 2) fun x => 2",
+      "CESFisher.Sanity.cascade_no": "Ne (CESFisher.cascadeVector 2 2 (fun x => 1 / 4) 0 0) 1",
+      "CESFisher.Sanity.cascade_sum_no": "Ne (CESFisher.cascadeSum 2 (fun x => 1 / 4) 0) 0",
+      "CESFisher.Sanity.cascade_sum_yes": "Eq (CESFisher.cascadeSum 2 (fun x => 1 / 4) 0) 3",
+      "CESFisher.Sanity.cascade_yes": "Eq (CESFisher.cascadeVector 2 2 (fun x => 1 / 4) 0 0) 4",
+      "CESFisher.Sanity.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability_nonvacuous": "Exists fun n => Exists fun m => Exists fun x => Exists fun x => Exists fun σ => Exists fun x => True",
+      "CESFisher.Sanity.clears_no": "Not (CESFisher.Clears (fun x => 1) (fun x => 2) (fun x x_1 => 1) (fun x => 1 / 2) fun x => 1)",
+      "CESFisher.Sanity.clears_yes": "∀ (s : Real),   Real.instLT.lt 0 s →     CESFisher.Clears (fun x => 1) (fun x => s) (fun x x_1 => 1) (fun x => 1 / 2) fun x => Real.instInv.inv s",
+      "CESFisher.Sanity.demand_no": "Ne (CESFisher.demand 1 (1 / 2) (fun x => 1) (fun x => 1) 0) 0",
+      "CESFisher.Sanity.demand_yes": "∀ (p : Fin 1 → Real), Real.instLT.lt 0 (p 0) → Eq (CESFisher.demand 1 (1 / 2) (fun x => 1) p 0) (Real.instInv.inv (p 0))",
+      "CESFisher.Sanity.descending_first": "∀ (v : Fin 2 → Real), Real.instLE.le (v 1) (v 0) → Eq (CESFisher.descending v 0) (v 0)",
+      "CESFisher.Sanity.descending_no": "Ne (CESFisher.descending (fun j => ite (Eq j 0) 0 1) 0) 0",
+      "CESFisher.Sanity.descending_yes": "∀ (v : Fin 2 → Real), Real.instLE.le (v 0) (v 1) → Eq (CESFisher.descending v 0) (v 1)",
+      "CESFisher.Sanity.elasticity_no": "Ne (CESFisher.welfareElasticityRow (fun x => 1) (fun x => 1) (fun x x_1 => 1) (fun x => 1 / 2) 0 0) 0",
+      "CESFisher.Sanity.elasticity_yes": "Eq (CESFisher.welfareElasticityRow (fun x => 1) (fun x => 1) (fun x x_1 => 1) (fun x => 1 / 2) 0 0) 1",
+      "CESFisher.Sanity.fixed_shock_no": "Not (Set.instMembership.mem (CESFisher.fixedShock 2 2 2) fun x => 2)",
+      "CESFisher.Sanity.fixed_shock_yes": "Set.instMembership.mem (CESFisher.fixedShock 1 2 2) fun j => ite (Eq j 0) 2 1",
+      "CESFisher.Sanity.joint_sharpness_nonvacuous": "Exists fun n =>   Exists fun m =>     Exists fun x =>       Exists fun x =>         Exists fun σ =>           Exists fun x => Exists fun i => Exists fun g => Exists fun x => Exists fun z => Exists fun x => True",
+      "CESFisher.Sanity.market_foundations_nonvacuous": "Exists fun n =>   Exists fun m =>     Exists fun x =>       Exists fun x =>         Exists fun σ => Exists fun x => Exists fun B => Exists fun s => Exists fun a => Exists fun x => True",
+      "CESFisher.Sanity.nonuniform_no": "Not (CESFisher.NonUniformPos fun x => 1)",
+      "CESFisher.Sanity.nonuniform_yes": "CESFisher.NonUniformPos fun j => ite (Eq j 0) 2 1",
+      "CESFisher.Sanity.other_ratios_no": "Ne (CESFisher.otherRatios (fun x => 1 / 4) 0 0) 3",
+      "CESFisher.Sanity.other_ratios_yes": "Eq (CESFisher.otherRatios (fun x => 1 / 4) 0 1) 3",
+      "CESFisher.Sanity.outcomes_no": "Not   (Set.instMembership.mem     (CESFisher.outcomes (fun x => Set.instEmptyCollection.emptyCollection) (CESFisher.fixedShock 1 2)) 1)",
+      "CESFisher.Sanity.outcomes_yes": "Set.instMembership.mem   (CESFisher.outcomes (fun x => Set.instSingletonSet.singleton fun x => 1 / 2) (CESFisher.fixedShock 1 2))   (CESFisher.shockRatio (fun x => 1) (fun x => 1) (fun x x_1 => 1) (fun x => 1 / 2) 0 fun j => ite (Eq j 0) 2 1)",
+      "CESFisher.Sanity.positive_market_no": "Not (CESFisher.PositiveMarket (fun x => 1) (fun x => 0) fun x x_1 => 1)",
+      "CESFisher.Sanity.positive_market_yes": "CESFisher.PositiveMarket (fun x => 1) (fun x => 1) fun x x_1 => 1",
+      "CESFisher.Sanity.prefix_product_no": "Ne (CESFisher.prefixProduct (fun x => 1 / 4) 2 2) 3",
+      "CESFisher.Sanity.prefix_product_yes": "Eq (CESFisher.prefixProduct (fun x => 1 / 4) 2 2) 9",
+      "CESFisher.Sanity.price_no": "Ne (CESFisher.price (fun x => 1) (fun x => 1) (fun x x_1 => 1) (fun x => 1 / 2) 0) 0",
+      "CESFisher.Sanity.price_yes": "∀ (s : Real),   Real.instLT.lt 0 s →     Eq (CESFisher.price (fun x => 1) (fun x => s) (fun x x_1 => 1) fun x => 1 / 2) fun x => Real.instInv.inv s",
+      "CESFisher.Sanity.ratio_no": "Ne (CESFisher.ratio (1 / 4)) 1",
+      "CESFisher.Sanity.ratio_yes": "Eq (CESFisher.ratio (1 / 4)) 3",
+      "CESFisher.Sanity.ratios_no": "Not (Set.instMembership.mem (CESFisher.ratios (fun x => 1 / 2) 0 Set.instEmptyCollection.emptyCollection) 2)",
+      "CESFisher.Sanity.ratios_yes": "Set.instMembership.mem (CESFisher.ratios (fun x => 1 / 2) 0 (Set.instSingletonSet.singleton fun x => 2)) 2",
+      "CESFisher.Sanity.row_norm_and_attainment_nonvacuous": "Exists fun n => Exists fun m => Exists fun x => Exists fun x => Exists fun σ => Exists fun x => Exists fun i => True",
+      "CESFisher.Sanity.shock_family_bands_nonvacuous": "Exists fun n => Exists fun m => Exists fun x => Exists fun x => Exists fun σ => Exists fun x => Exists fun i => True",
+      "CESFisher.Sanity.shock_parameters_nonvacuous": "Exists fun q =>   Exists fun g =>     Exists fun lo =>       Exists fun hi =>         Exists fun a =>           Exists fun b =>             Exists fun τ =>               And (instLENat.le 1 q)                 (And (instLTNat.lt q 2)                   (And (Real.instLT.lt 1 g)                     (And (Real.instLT.lt 0 lo)                       (And (Real.instLE.le lo hi)                         (And (Real.instLT.lt hi 1)                           (And (Real.instLT.lt 0 a)                             (And (Real.instLT.lt a b)                               (∀ (u : Nat),                                 And (Real.instLT.lt 0 (τ u))                                   (And (Real.instLT.lt (τ u) 1) (Real.instLT.lt (CESFisher.ratio (τ u)) 1))))))))))",
+      "CESFisher.Sanity.shock_ratio_no": "Ne (CESFisher.shockRatio (fun x => 1) (fun x => 1) (fun x x_1 => 1) (fun x => 1 / 2) 0 fun x => 2) 1",
+      "CESFisher.Sanity.shock_ratio_yes": "Eq (CESFisher.shockRatio (fun x => 1) (fun x => 1) (fun x x_1 => 1) (fun x => 1 / 2) 0 fun x => 2) 2",
+      "CESFisher.Sanity.stable_no": "Not (CESFisher.Stable (Set.Ioc 0 1))",
+      "CESFisher.Sanity.stable_yes": "CESFisher.Stable (Set.Icc 1 2)",
+      "CESFisher.Sanity.strict_hlp_no": "Not (CESFisher.StrictHLPMajorized (fun x => 1 / 2) fun x => 1 / 2)",
+      "CESFisher.Sanity.strict_hlp_yes": "CESFisher.StrictHLPMajorized (fun j => ite (Eq j 0) 0 1) fun j => ite (Eq j 0) (-1) 2",
+      "CESFisher.Sanity.subset_shock_no": "Not (Set.instMembership.mem (CESFisher.subsetShock 2 1) fun x => 2)",
+      "CESFisher.Sanity.subset_shock_yes": "Set.instMembership.mem (CESFisher.subsetShock 2 2) fun j => ite (Eq j 0) 2 1",
+      "CESFisher.Sanity.top_product_no": "Ne (CESFisher.topProduct (CESFisher.otherRatios (fun x => 1 / 4) 0) 1) 1",
+      "CESFisher.Sanity.top_product_yes": "Eq (CESFisher.topProduct (CESFisher.otherRatios (fun x => 1 / 4) 0) 1) 3",
+      "CESFisher.Sanity.uniform_scaling_nonvacuous": "Exists fun n =>   Exists fun m =>     Exists fun x =>       Exists fun x =>         Exists fun σ =>           Exists fun x =>             Exists fun i =>               Exists fun B => Exists fun s => Exists fun a => Exists fun x => Exists fun c => Exists fun x => True",
+      "CESFisher.Sanity.utility_no": "Ne (CESFisher.utility (1 / 2) (fun x => 1) fun x => 0) 1",
+      "CESFisher.Sanity.utility_yes": "∀ (s : Real), Real.instLT.lt 0 s → Eq (CESFisher.utility (1 / 2) (fun x => 1) fun x => s) s",
+      "CESFisher.Sanity.welfare_no": "Ne (CESFisher.welfare (fun x => 1) (fun x => 1) (fun x x_1 => 1) (fun x => 1 / 2) 0) 0",
+      "CESFisher.Sanity.welfare_yes": "∀ (s : Real),   Real.instLT.lt 0 s → Eq (CESFisher.welfare (fun x => 1) (fun x => s) (fun x x_1 => 1) (fun x => 1 / 2) 0) s",
+      "CESFisher.abs_desc": "∀ {m : Nat} (v : Fin m → Real),   Eq (Finset.univ.sum fun j => abs (CESFisher.descending v j)) (Finset.univ.sum fun j => abs (v j))",
+      "CESFisher.abs_jump": "∀ {n : Nat} {v : Fin n → Real},   (∀ (u : Fin n), Real.instLE.le 0 (v u)) →     ∀ (k t : Nat),       Eq (abs (instHSub.hSub (CESFisher.level v k t) (CESFisher.level v k (instHAdd.hAdd t 1))))         (instHAdd.hAdd (abs (CESFisher.level v k t)) (abs (CESFisher.level v k (instHAdd.hAdd t 1))))",
+      "CESFisher.act_at": "∀ {n m : Nat} (j : Fin m) (d : Fin m → Real) (C : Fin n → Fin m → Real) (R : Fin n → Real) (x : Fin m → Real),   Eq (CESFisher.act d C R x j)     (instHAdd.hAdd (instHMul.hMul (instHAdd.hAdd (d j) (CESFisher.energy R fun i => C i j)) (x j))       (CESFisher.bill (CESFisher.link (CESFisher.dropGood j C) R fun u => C u j) x))",
+      "CESFisher.act_cross": "∀ {n m : Nat} (d : Fin m → Real) (C : Fin n → Fin m → Real) (R : Fin n → Real) (x y : Fin m → Real),   Eq (CESFisher.bill (CESFisher.act d C R x) y)     (instHAdd.hAdd (CESFisher.cross d x y)       (CESFisher.cross R (fun i => CESFisher.bill (C i) x) fun i => CESFisher.bill (C i) y))",
+      "CESFisher.act_cut": "∀ {n m : Nat} (d : Fin m → Real) (C : Fin n → Fin m → Real) (R : Fin n → Real) (i : Fin n) (x : Fin m → Real),   Eq (CESFisher.act d C R x)     (instHAdd.hAdd (CESFisher.act d C (CESFisher.cut i R) x)       (instHSMul.hSMul (instHMul.hMul (R i) (CESFisher.bill (C i) x)) (C i)))",
+      "CESFisher.act_drop": "∀ {n m : Nat} {j l : Fin m},   Ne l j →     ∀ (d : Fin m → Real) (C : Fin n → Fin m → Real) (R : Fin n → Real) (x : Fin m → Real),       Eq (CESFisher.act d C R x l)         (instHAdd.hAdd (CESFisher.act d (CESFisher.dropGood j C) R x l)           (instHMul.hMul (CESFisher.link (CESFisher.dropGood j C) R (fun u => C u j) l) (x j)))",
+      "CESFisher.act_energy": "∀ {n m : Nat} (d : Fin m → Real) (C : Fin n → Fin m → Real) (R : Fin n → Real) (x : Fin m → Real),   Eq (CESFisher.bill (CESFisher.act d C R x) x)     (instHAdd.hAdd (CESFisher.energy d x) (CESFisher.energy R fun i => CESFisher.bill (C i) x))",
+      "CESFisher.act_form": "∀ {n m : Nat} (d : Fin m → Real) (C : Fin n → Fin m → Real) (R : Fin n → Real) (x y : Fin m → Real),   Eq (CESFisher.bill (CESFisher.act d C R x) y)     (instHAdd.hAdd (Finset.univ.sum fun j => instHMul.hMul (instHMul.hMul (d j) (x j)) (y j))       (Finset.univ.sum fun i => instHMul.hMul (instHMul.hMul (R i) (CESFisher.bill (C i) x)) (CESFisher.bill (C i) y)))",
+      "CESFisher.act_symm": "∀ {n m : Nat} (d : Fin m → Real) (C : Fin n → Fin m → Real) (R : Fin n → Real) (x y : Fin m → Real),   Eq (CESFisher.bill (CESFisher.act d C R x) y) (CESFisher.bill (CESFisher.act d C R y) x)",
+      "CESFisher.aggregate_deriv": "∀ {n m : Nat} [Nonempty (Fin m)] {v : Fin m → Real} {P : Real → Fin m → Real} {t : Real} {B : Fin n → Real}   {a : Fin n → Fin m → Real} (σ : Fin n → Real),   (∀ (i : Fin n), Real.instLT.lt 0 (B i)) →     (∀ (i : Fin n) (j : Fin m), Real.instLT.lt 0 (a i j)) →       (∀ (j : Fin m), Real.instLT.lt 0 (P t j)) →         HasDerivAt P v t → HasDerivAt (fun z => CESFisher.aggregate B σ a (P z)) (CESFisher.changeQty B σ a (P t) v) t",
+      "CESFisher.aggregate_injective": "∀ {n m : Nat} [Nonempty (Fin n)] [Nonempty (Fin m)] {p : Fin m → Real} {B σ : Fin n → Real} {a : Fin n → Fin m → Real},   (∀ (i : Fin n), Real.instLT.lt 0 (B i)) →     (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →       (∀ (i : Fin n) (j : Fin m), Real.instLT.lt 0 (a i j)) →         ∀ {q : Fin m → Real},           (∀ (j : Fin m), Real.instLT.lt 0 (p j)) →             (∀ (j : Fin m), Real.instLT.lt 0 (q j)) →               Eq (CESFisher.aggregate B σ a p) (CESFisher.aggregate B σ a q) → Eq p q",
+      "CESFisher.aggregate_smooth": "∀ {n m : Nat} [Nonempty (Fin m)] {p : Fin m → Real} {a : Fin n → Fin m → Real} (B σ : Fin n → Real),   (∀ (i : Fin n) (j : Fin m), Real.instLT.lt 0 (a i j)) →     (∀ (j : Fin m), Real.instLT.lt 0 (p j)) →       ContDiffAt Real (WithTop.some instTopENat.top) (CESFisher.aggregate B σ a) p",
+      "CESFisher.balance_bound": "∀ {n m : Nat} [Nonempty (Fin n)] {σ : Fin n → Real},   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     ∀ (z : Fin m → Real) (K : Fin n → Real),       Exists fun U =>         ∀ {b : Bool} {E : Fin n → Fin m → Real} {x : Fin m → Real} {y : Fin n → Real},           CESFisher.Balance b E σ z x y →             (∀ (i : Fin n) (j : Fin m), Real.instLT.lt 0 (E i j)) →               (∀ (i : Fin n), Real.instLE.le (abs (y i)) (K i)) → ∀ (j : Fin m), Real.instLE.le (abs (x j)) (U j)",
+      "CESFisher.balance_limit": "∀ {n m : Nat} [Nonempty (Fin n)] {σ : Fin n → Real},   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     ∀ {z : Fin m → Real} {E : Nat → Fin n → Fin m → Real} {b : Bool} {x : Nat → Fin m → Real} {y : Nat → Fin n → Real},       (∀ (v : Nat), CESFisher.Balance b (E v) σ z (x v) (y v)) →         (∀ (v : Nat) (i : Fin n) (j : Fin m), Real.instLT.lt 0 (E v i j)) →           (∀ (i : Fin n), Exists fun K => ∀ (v : Nat), Real.instLE.le (abs (y v i)) K) →             ∀ (i : Fin n) (r : Real),               (∀ (X : Fin m → Real) (Y : Fin n → Real), CESFisher.Limiting E σ z X Y → Eq (Y i) r) →                 Filter.Tendsto (fun v => y v i) Filter.atTop (nhds r)",
+      "CESFisher.band_of_limits": "∀ {R : Set Real} {a b : Real},   (∀ (x : Real), Set.instMembership.mem R x → And (Real.instLT.lt a x) (Real.instLT.lt x b)) →     (Exists fun f => And (∀ (v : Nat), Set.instMembership.mem R (f v)) (Filter.Tendsto f Filter.atTop (nhds a))) →       (Exists fun f => And (∀ (v : Nat), Set.instMembership.mem R (f v)) (Filter.Tendsto f Filter.atTop (nhds b))) →         CESFisher.StrictBand R a b",
+      "CESFisher.bill_add": "∀ {m : Nat} (x y z : Fin m → Real),   Eq (CESFisher.bill x (instHAdd.hAdd y z)) (instHAdd.hAdd (CESFisher.bill x y) (CESFisher.bill x z))",
+      "CESFisher.bill_comm": "∀ {m : Nat} (x y : Fin m → Real), Eq (CESFisher.bill x y) (CESFisher.bill y x)",
+      "CESFisher.bill_flag": "∀ {m : Nat} (v : Fin m → Real) (S : Finset (Fin m)), Eq (CESFisher.bill v (CESFisher.flag S)) (S.sum fun j => v j)",
+      "CESFisher.bill_mul": "∀ {m : Nat} (x y z : Fin m → Real), Eq (CESFisher.bill (instHMul.hMul z x) y) (CESFisher.bill x (instHMul.hMul z y))",
+      "CESFisher.bill_one": "∀ {m : Nat} (x : Fin m → Real), Eq (CESFisher.bill x 1) (CESFisher.mass x)",
+      "CESFisher.bill_smul": "∀ {m : Nat} (x y : Fin m → Real) (r : Real),   Eq (CESFisher.bill x (instHSMul.hSMul r y)) (instHMul.hMul r (CESFisher.bill x y))",
+      "CESFisher.bill_sq": "∀ {m : Nat} {x : Fin m → Real},   (∀ (j : Fin m), Real.instLE.le 0 (x j)) →     ∀ (y : Fin m → Real),       Real.instLE.le (instHPow.hPow (CESFisher.bill x y) 2) (instHMul.hMul (CESFisher.mass x) (CESFisher.energy x y))",
+      "CESFisher.bill_sub": "∀ {m : Nat} (x y z : Fin m → Real),   Eq (CESFisher.bill x (instHSub.hSub y z)) (instHSub.hSub (CESFisher.bill x y) (CESFisher.bill x z))",
+      "CESFisher.box_linear": "∀ {m : Nat} {v z : Fin m → Real} {a b L : Real},   Eq (Finset.univ.sum fun j => v j) 1 →     Real.instLT.lt ((CESFisher.positiveSet v).sum fun j => v j) (instHAdd.hAdd 1 L) →       (∀ (j : Fin m), And (Real.instLE.le a (z j)) (Real.instLE.le (z j) b)) →         Real.instLT.lt a b →           And (Real.instLT.lt (instHSub.hSub a (instHMul.hMul L (instHSub.hSub b a))) (CESFisher.bill v z))             (Real.instLT.lt (CESFisher.bill v z) (instHAdd.hAdd b (instHMul.hMul L (instHSub.hSub b a))))",
+      "CESFisher.box_sign": "∀ {m : Nat} {p L U : Fin m → Real} {f : (Fin m → Real) → Real} {d : Real} {k : Fin m},   Set.instMembership.mem (Set.Icc L U) p →     IsMinOn f (Set.Icc L U) p →       HasDerivAt (fun t => f (instHAdd.hAdd p (instHSMul.hSMul t fun j => ite (Eq j k) 1 0))) d 0 →         And (Real.instLT.lt (p k) (U k) → Real.instLE.le 0 d) (Real.instLT.lt (L k) (p k) → Real.instLE.le d 0)",
+      "CESFisher.box_stable": "∀ {P : (d : Nat) → Set (Fin d → Real)},   CESFisher.Valid P →     ∀ {a b : Real},       Real.instLT.lt 0 a →         Real.instLT.lt a b → Iff (CESFisher.Stable (CESFisher.outcomes P (CESFisher.boxShock a b))) (CESFisher.Sums P)",
+      "CESFisher.budget_eq": "∀ {m : Nat} {a p : Fin m → Real} [Nonempty (Fin m)] (B σ : Real),   (∀ (j : Fin m), Real.instLT.lt 0 (a j)) →     (∀ (j : Fin m), Real.instLT.lt 0 (p j)) →       Eq (Finset.univ.sum fun j => instHMul.hMul (p j) (CESFisher.demand B σ a p j)) B",
+      "CESFisher.buyer_identity": "∀ {n m : Nat} {d x y : Fin m → Real} {R : Fin n → Real} {C : Fin n → Fin m → Real} {z : Fin m → Real} {i : Fin n}   {v : Fin m → Real},   CESFisher.Responds d C R z x →     CESFisher.Responds d C (CESFisher.cut i R) z v →       Eq (CESFisher.act d C (CESFisher.cut i R) y) (C i) →         Eq (instHMul.hMul (CESFisher.bill (C i) x) (instHAdd.hAdd 1 (instHMul.hMul (R i) (CESFisher.bill (C i) y))))           (instHAdd.hAdd (CESFisher.bill (C i) v)             (instHMul.hMul (instHMul.hMul (R i) (CESFisher.mass (C i))) (CESFisher.bill (C i) (instHMul.hMul z y))))",
+      "CESFisher.cap_of_selection": "∀ {m : Nat} {w : Nat → Real} {q : Nat} {b : Real},   (∀ (F : Finset (Fin m)), instLENat.le F.card q → Real.instLE.le (F.sum fun j => CESFisher.jumps m w j) b) →     CESFisher.Cap w m q b",
+      "CESFisher.card_first": "∀ {m q : Nat}, instLENat.le q m → Eq (CESFisher.first m q).card q",
+      "CESFisher.card_leaders": "∀ {m : Nat} (v : Fin m → Real) {q : Nat}, instLENat.le q m → Eq (CESFisher.leaders v q).card q",
+      "CESFisher.cascade_anti": "∀ {n m : Nat} (σ : Fin n → Real) (i : Fin n), Antitone (CESFisher.cascadeVector n m σ i)",
+      "CESFisher.cascade_diff": "∀ {n m : Nat} (σ : Fin n → Real) (i : Fin n),   Eq (CESFisher.cascadeVector n m σ i)     (CESFisher.descending fun j =>       instHSub.hSub (CESFisher.level (CESFisher.otherRatios σ i) (instMinNat.min n m) j.val)         (CESFisher.level (CESFisher.otherRatios σ i) (instMinNat.min n m) (instHAdd.hAdd j.val 1)))",
+      "CESFisher.cascade_pos_mass": "∀ {n m : Nat} {σ : Fin n → Real},   (∀ (u : Fin n), And (Real.instLT.lt 0 (σ u)) (Real.instLT.lt (σ u) 1)) →     instLTNat.lt 0 m →       ∀ (i : Fin n),         Eq ((CESFisher.positiveSet (CESFisher.cascadeVector n m σ i)).sum fun j => CESFisher.cascadeVector n m σ i j)           (instHAdd.hAdd 1 (CESFisher.cascadeSum m σ i))",
+      "CESFisher.cascade_unit": "∀ {n m : Nat},   instLTNat.lt 0 m → ∀ (σ : Fin n → Real) (i : Fin n), Eq (Finset.univ.sum fun j => CESFisher.cascadeVector n m σ i j) 1",
+      "CESFisher.cascade_variation": "∀ {n m : Nat} {σ : Fin n → Real},   (∀ (u : Fin n), And (Real.instLT.lt 0 (σ u)) (Real.instLT.lt (σ u) 1)) →     instLTNat.lt 0 m →       ∀ (i : Fin n),         Eq (Finset.univ.sum fun j => abs (CESFisher.cascadeVector n m σ i j))           (instHAdd.hAdd 1 (instHMul.hMul 2 (CESFisher.cascadeSum m σ i)))",
+      "CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability": "∀ (n m : Nat),   instLENat.le 2 n →     instLENat.le 2 m →       ∀ (σ : Fin n → Real),         (∀ (u : Fin n), And (Real.instLT.lt 0 (σ u)) (Real.instLT.lt (σ u) 1)) →           And             (∀ (B : Fin n → Real) (s : Fin m → Real) (a : Fin n → Fin m → Real) (i : Fin n),               (∀ (u : Fin n), Real.instLT.lt 0 (B u)) →                 (∀ (j : Fin m), Real.instLT.lt 0 (s j)) →                   (∀ (u : Fin n) (j : Fin m), Real.instLT.lt 0 (a u j)) →                     CESFisher.StrictHLPMajorized (CESFisher.welfareElasticityRow B s a σ i)                       (CESFisher.cascadeVector n m σ i))             (And               (∀ (i : Fin n) (τ : Fin n → Real),                 (∀ (u : Fin n), Ne u i → Eq (τ u) (σ u)) →                   Eq (CESFisher.cascadeVector n m τ i) (CESFisher.cascadeVector n m σ i))               (And                 (∀ (g : Fin m → Real) (i : Fin n),                   CESFisher.NonUniformPos g →                     CESFisher.StrictBand (CESFisher.ratios σ i (Set.instSingletonSet.singleton g))                       (Finset.univ.prod fun t =>                         instHPow.hPow (g (EquivLike.toFunLike.coe (Tuple.sort g) t))                           (CESFisher.cascadeVector n m σ i t))                       (Finset.univ.prod fun t =>                         instHPow.hPow (CESFisher.descending g t) (CESFisher.cascadeVector n m σ i t)))                 (And                   (∀ (lo hi : Real),                     Real.instLT.lt 0 lo →                       Real.instLE.le lo hi →                         Real.instLT.lt hi 1 →                           have profiles := fun d =>                             Set.ofPred fun τ => ∀ (u : Fin d), And (Real.instLE.le lo (τ u)) (Real.instLE.le (τ u) hi);                           And                             (∀ (q : Nat) (g : Real),                               instLENat.le 1 q →                                 Real.instLT.lt 1 g →                                   Iff (CESFisher.Stable (CESFisher.outcomes profiles (CESFisher.fixedShock q g)))                                     (Real.instLE.le (1 / 2) lo))                             (And                               (∀ (g : Real),                                 Real.instLT.lt 1 g →                                   Iff (CESFisher.Stable (CESFisher.outcomes profiles (CESFisher.subsetShock g)))                                     (Real.instLT.lt (1 / 2) lo))                               (∀ (a b : Real),                                 Real.instLT.lt 0 a →                                   Real.instLT.lt a b →                                     Iff (CESFisher.Stable (CESFisher.outcomes profiles (CESFisher.boxShock a b)))                                       (Real.instLT.lt (1 / 2) lo))))                   (∀ (τ : Nat → Real),                     (∀ (u : Nat), And (Real.instLT.lt 0 (τ u)) (Real.instLT.lt (τ u) 1)) →                       have profiles := fun d => Set.instSingletonSet.singleton fun u => τ u.val;                       have productsBounded :=                         Exists fun K =>                           ∀ (d : Nat),                             instLENat.le 2 d →                               ∀ (t : Nat),                                 instLENat.le 1 t → instLTNat.lt t d → Real.instLE.le (CESFisher.prefixProduct τ d t) K;                       have sumsBounded :=                         Exists fun K =>                           ∀ (d : Nat),                             instLENat.le 2 d →                               Real.instLE.le                                 ((Finset.range (instHSub.hSub d 1)).sum fun t =>                                   CESFisher.prefixProduct τ d (instHAdd.hAdd t 1))                                 K;                       And                         (∀ (q : Nat) (g : Real),                           instLENat.le 1 q →                             Real.instLT.lt 1 g →                               Iff (CESFisher.Stable (CESFisher.outcomes profiles (CESFisher.fixedShock q g)))                                 productsBounded)                         (And                           (Iff productsBounded                             (And (Exists fun R => ∀ (u : Nat), Real.instLE.le (CESFisher.ratio (τ u)) R)                               (Exists fun K =>                                 ∀ (F : Finset Nat),                                   (∀ (u : Nat), SetLike.instMembership.mem F u → Real.instLT.lt (τ u) (1 / 2)) →                                     Real.instLE.le (F.prod fun u => CESFisher.ratio (τ u)) K)))                           (And                             (∀ (g : Real),                               Real.instLT.lt 1 g →                                 Iff (CESFisher.Stable (CESFisher.outcomes profiles (CESFisher.subsetShock g)))                                   sumsBounded)                             (And                               (∀ (a b : Real),                                 Real.instLT.lt 0 a →                                   Real.instLT.lt a b →                                     Iff (CESFisher.Stable (CESFisher.outcomes profiles (CESFisher.boxShock a b)))                                       sumsBounded)                               ((Exists fun θ =>                                   And (Real.instLT.lt θ 1)                                     (Filter.Eventually (fun u => Real.instLE.le (CESFisher.ratio (τ u)) θ)                                       Filter.atTop)) →                                 sumsBounded))))))))",
+      "CESFisher.chain_derivative": "∀ {n m : Nat} [Nonempty (Fin n)] [Nonempty (Fin m)] {σ : Fin n → Real} {i : Fin n} {e : Equiv.Perm (Fin m)}   {B : Nat → Fin n → Real} {s : Nat → Fin m → Real} {a : Nat → Fin n → Fin m → Real},   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     instLENat.le 2 m →       (∀ (v : Nat), CESFisher.PositiveMarket (B v) (s v) (a v)) →         (∀ (v : Nat), Eq (CESFisher.spend (B v) (s v) (a v) σ) (CESFisher.chain σ i e v)) →           Filter.Tendsto             (fun v => Function.comp (CESFisher.welfareElasticityRow (B v) (s v) (a v) σ i) (EquivLike.toFunLike.coe e))             Filter.atTop (nhds (CESFisher.raw m σ i))",
+      "CESFisher.chain_pos": "∀ {n m : Nat} (σ : Fin n → Real) (i : Fin n) (e : Equiv.Perm (Fin m)) (v : Nat) (u : Fin n) (j : Fin m),   Real.instLT.lt 0 (CESFisher.chain σ i e v u j)",
+      "CESFisher.chain_shock": "∀ {n m : Nat} [Nonempty (Fin n)] [Nonempty (Fin m)] {σ : Fin n → Real} {i : Fin n} {e : Equiv.Perm (Fin m)}   {B : Nat → Fin n → Real} {s : Nat → Fin m → Real} {a : Nat → Fin n → Fin m → Real},   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     instLENat.le 2 m →       (∀ (v : Nat), CESFisher.PositiveMarket (B v) (s v) (a v)) →         (∀ (v : Nat), Eq (CESFisher.spend (B v) (s v) (a v) σ) (CESFisher.chain σ i e v)) →           ∀ {g : Fin m → Real},             (∀ (j : Fin m), Real.instLT.lt 0 (g j)) →               Filter.Tendsto (fun v => CESFisher.shockRatio (B v) (s v) (a v) σ i g) Filter.atTop                 (nhds                   (Finset.univ.prod fun j => instHPow.hPow (g (EquivLike.toFunLike.coe e j)) (CESFisher.raw m σ i j)))",
+      "CESFisher.changeQty_strict": "∀ {n m : Nat} [Nonempty (Fin n)] [Nonempty (Fin m)] {p v : Fin m → Real} {B σ : Fin n → Real}   {a : Fin n → Fin m → Real},   (∀ (i : Fin n), Real.instLT.lt 0 (B i)) →     (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →       (∀ (i : Fin n) (j : Fin m), Real.instLT.lt 0 (a i j)) →         (∀ (j : Fin m), Real.instLT.lt 0 (p j)) →           Ne v 0 → Real.instLT.lt (CESFisher.bill (CESFisher.changeQty B σ a p v) v) 0",
+      "CESFisher.clears_exists": "∀ {n m : Nat} [Nonempty (Fin n)] [Nonempty (Fin m)] {B σ : Fin n → Real} {a : Fin n → Fin m → Real} {s : Fin m → Real},   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     CESFisher.PositiveMarket B s a → Exists fun p => CESFisher.Clears B s a σ p",
+      "CESFisher.constant_cap": "∀ {n m : Nat} {d x : Fin m → Real} {R : Fin n → Real} {C : Fin n → Fin m → Real} {z : Fin m → Real} {i : Fin n}   {S : Finset (Fin m)} {a b : Real} {w : Nat → Real},   CESFisher.Admissible d C R →     CESFisher.Active C S →       instLTNat.lt 0 S.card →         (∀ (j : Fin m), Or (Eq (z j) 0) (Eq (z j) 1)) →           CESFisher.Responds d C R z x →             Not (CESFisher.Mixed S z) →               CESFisher.Envelope a S.card C (CESFisher.cut i R) w →                 CESFisher.Cap w S.card (CESFisher.countOn S z) b →                   Real.instLE.le (instHMul.hMul a (CESFisher.bill (C i) x)) (instHMul.hMul b (CESFisher.mass (C i)))",
+      "CESFisher.constant_top": "∀ (a : Real) {d t : Nat},   instLTNat.lt t d →     Eq (CESFisher.topProduct (Function.comp CESFisher.ratio fun x => a) t) (instHPow.hPow (CESFisher.ratio a) t)",
+      "CESFisher.coordinate_bound": "∀ {n m : Nat} [Nonempty (Fin n)] [Nonempty (Fin m)] {σ : Fin n → Real},   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     instLENat.le 2 m →       ∀ {B : Fin n → Real} {s : Fin m → Real} {a : Fin n → Fin m → Real},         CESFisher.PositiveMarket B s a →           ∀ (i : Fin n) (j : Fin m),             Real.instLE.le (abs (CESFisher.welfareElasticityRow B s a σ i j))               (instHAdd.hAdd (abs ((CESFisher.first m 1).sum fun k => CESFisher.cascadeVector n m σ i k))                 (abs ((CESFisher.first m (instHSub.hSub m 1)).sum fun k => CESFisher.cascadeVector n m σ i k)))",
+      "CESFisher.corner_band": "∀ {n m : Nat} [Nonempty (Fin n)] [Nonempty (Fin m)] {σ : Fin n → Real},   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     instLENat.le 2 n →       instLENat.le 2 m →         ∀ (i : Fin n) {a b : Real},           Real.instLT.lt 0 a →             Real.instLT.lt a b →               ∀ {G : Set (Fin m → Real)},                 Set.instLE.le G (CESFisher.boxShock a b m) →                   (∀ (S : Finset (Fin m)),                       instLTNat.lt 0 S.card → instLTNat.lt S.card m → Set.instMembership.mem G (CESFisher.two a b S)) →                     CESFisher.StrictBand (CESFisher.ratios σ i G)                       (instHMul.hMul a                         (instHPow.hPow (instHDiv.hDiv b a) (Real.instNeg.neg (CESFisher.cascadeSum m σ i))))                       (instHMul.hMul b (instHPow.hPow (instHDiv.hDiv b a) (CESFisher.cascadeSum m σ i)))",
+      "CESFisher.countOn_erase": "∀ {m : Nat} {z : Fin m → Real} {S : Finset (Fin m)} {j : Fin m},   SetLike.instMembership.mem S j →     Or (Eq (z j) 0) (Eq (z j) 1) →       Or (And (Eq (z j) 0) (instLENat.le (CESFisher.countOn (S.erase j) z) (CESFisher.countOn S z)))         (And (Eq (z j) 1) (instLENat.le (instHAdd.hAdd (CESFisher.countOn (S.erase j) z) 1) (CESFisher.countOn S z)))",
+      "CESFisher.cross_sq": "∀ {m : Nat} {d : Fin m → Real},   (∀ (j : Fin m), Real.instLE.le 0 (d j)) →     ∀ (x y : Fin m → Real),       Real.instLE.le (instHPow.hPow (CESFisher.cross d x y) 2)         (instHMul.hMul (CESFisher.energy d x) (CESFisher.energy d y))",
+      "CESFisher.cut_bill": "∀ {m : Nat} (i : Fin m) (x y : Fin m → Real),   Eq (CESFisher.bill (CESFisher.cut i x) y) (instHSub.hSub (CESFisher.bill x y) (instHMul.hMul (x i) (y i)))",
+      "CESFisher.cut_le": "∀ {n : Nat} {R : Fin n → Real} {i : Fin n},   (∀ (u : Fin n), Real.instLE.le 0 (R u)) → ∀ (u : Fin n), Real.instLE.le (CESFisher.cut i R u) (R u)",
+      "CESFisher.cut_nonneg": "∀ {n : Nat} {R : Fin n → Real} {i : Fin n},   (∀ (u : Fin n), Real.instLE.le 0 (R u)) → ∀ (u : Fin n), Real.instLE.le 0 (CESFisher.cut i R u)",
+      "CESFisher.degree_col": "∀ {k r c : Nat},   instLTNat.lt c k →     Ne r (instMinNat.min (instHAdd.hAdd c 1) (instHSub.hSub k 1)) →       instLTNat.lt (CESFisher.degree k (instMinNat.min (instHAdd.hAdd c 1) (instHSub.hSub k 1)) c)         (CESFisher.degree k r c)",
+      "CESFisher.degree_row": "∀ {k r c : Nat}, instLTNat.lt r k → Ne c r → instLTNat.lt (CESFisher.degree k r r) (CESFisher.degree k r c)",
+      "CESFisher.deleted_le": "∀ {n : Nat} {σ : Fin n → Real},   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     ∀ (i : Fin n) {t : Nat},       instLTNat.lt t n →         Real.instLE.le (CESFisher.topProduct (CESFisher.otherRatios σ i) t)           (CESFisher.topProduct (Function.comp CESFisher.ratio σ) t)",
+      "CESFisher.demand_deriv": "∀ {m : Nat} [Nonempty (Fin m)] {b : Real} {w v : Fin m → Real} {P : Real → Fin m → Real} {t : Real},   Real.instLT.lt 0 b →     (∀ (j : Fin m), Real.instLT.lt 0 (w j)) →       (∀ (j : Fin m), Real.instLT.lt 0 (P t j)) →         HasDerivAt P v t →           ∀ (r : Real) (j : Fin m),             HasDerivAt (fun z => CESFisher.demand b r w (P z) j) (CESFisher.response b r w (P t) v j) t",
+      "CESFisher.demand_optimal": "∀ {m : Nat} {B σ : Real} {a p : Fin m → Real} [Nonempty (Fin m)],   Real.instLT.lt 0 B →     And (Real.instLT.lt 0 σ) (Real.instLT.lt σ 1) →       (∀ (j : Fin m), Real.instLT.lt 0 (a j)) →         (∀ (j : Fin m), Real.instLT.lt 0 (p j)) →           ∀ (y : Fin m → Real),             Real.instLE.le (Finset.univ.sum fun j => instHMul.hMul (p j) (y j)) B →               Ne y (CESFisher.demand B σ a p) →                 Real.instLT.lt (CESFisher.utility σ a y) (CESFisher.utility σ a (CESFisher.demand B σ a p))",
+      "CESFisher.demand_pos": "∀ {m : Nat} {B : Real} {a p : Fin m → Real} [Nonempty (Fin m)] (σ : Real),   Real.instLT.lt 0 B →     (∀ (j : Fin m), Real.instLT.lt 0 (a j)) →       (∀ (j : Fin m), Real.instLT.lt 0 (p j)) → ∀ (j : Fin m), Real.instLT.lt 0 (CESFisher.demand B σ a p j)",
+      "CESFisher.demand_power": "∀ {m : Nat} {B σ : Real} {a p : Fin m → Real} [Nonempty (Fin m)],   Real.instLT.lt 0 B →     And (Real.instLT.lt 0 σ) (Real.instLT.lt σ 1) →       (∀ (j : Fin m), Real.instLT.lt 0 (a j)) →         (∀ (j : Fin m), Real.instLT.lt 0 (p j)) →           ∀ (j : Fin m),             Eq (instHMul.hMul (a j) (instHPow.hPow (CESFisher.demand B σ a p j) (instHSub.hSub 1 (instHDiv.hDiv 1 σ))))               (instHMul.hMul (instHPow.hPow (instHDiv.hDiv (CESFisher.den σ a p) B) (instHDiv.hDiv 1 σ))                 (instHMul.hMul (p j) (CESFisher.demand B σ a p j)))",
+      "CESFisher.demand_power_sum": "∀ {m : Nat} {B σ : Real} {a p : Fin m → Real} [Nonempty (Fin m)],   Real.instLT.lt 0 B →     And (Real.instLT.lt 0 σ) (Real.instLT.lt σ 1) →       (∀ (j : Fin m), Real.instLT.lt 0 (a j)) →         (∀ (j : Fin m), Real.instLT.lt 0 (p j)) →           Eq             (Finset.univ.sum fun j =>               instHMul.hMul (a j) (instHPow.hPow (CESFisher.demand B σ a p j) (instHSub.hSub 1 (instHDiv.hDiv 1 σ))))             (instHMul.hMul (instHPow.hPow (instHDiv.hDiv (CESFisher.den σ a p) B) (instHDiv.hDiv 1 σ)) B)",
+      "CESFisher.demand_scale": "∀ {m : Nat} [Nonempty (Fin m)] {p : Fin m → Real} {c : Real},   Real.instLT.lt 0 c →     ∀ (b r : Real) {w : Fin m → Real},       (∀ (j : Fin m), Real.instLT.lt 0 (w j)) →         (∀ (j : Fin m), Real.instLT.lt 0 (p j)) →           ∀ (j : Fin m),             Eq (CESFisher.demand b r w (fun k => instHDiv.hDiv (p k) c) j)               (instHMul.hMul c (CESFisher.demand b r w p j))",
+      "CESFisher.den_deriv": "∀ {m : Nat} [Nonempty (Fin m)] {b : Real} {w v : Fin m → Real} {P : Real → Fin m → Real} {t : Real},   Real.instLT.lt 0 b →     (∀ (j : Fin m), Real.instLT.lt 0 (w j)) →       (∀ (j : Fin m), Real.instLT.lt 0 (P t j)) →         HasDerivAt P v t →           ∀ (r : Real),             HasDerivAt (fun z => CESFisher.den r w (P z))               (instHMul.hMul (instHDiv.hDiv (instHMul.hMul (instHSub.hSub 1 r) (CESFisher.den r w (P t))) b)                 (CESFisher.bill (CESFisher.demand b r w (P t)) v))               t",
+      "CESFisher.den_pos": "∀ {m : Nat} {a p : Fin m → Real} [Nonempty (Fin m)] (σ : Real),   (∀ (j : Fin m), Real.instLT.lt 0 (a j)) →     (∀ (j : Fin m), Real.instLT.lt 0 (p j)) → Real.instLT.lt 0 (CESFisher.den σ a p)",
+      "CESFisher.den_scale": "∀ {m : Nat} {p : Fin m → Real} {c : Real},   Real.instLT.lt 0 c →     ∀ (r : Real) {w : Fin m → Real},       (∀ (j : Fin m), Real.instLT.lt 0 (p j)) →         Eq (CESFisher.den r w fun j => instHDiv.hDiv (p j) c)           (instHDiv.hDiv (CESFisher.den r w p) (instHPow.hPow c (instHSub.hSub 1 r)))",
+      "CESFisher.den_smooth": "∀ {m : Nat} {p w : Fin m → Real} (r : Real),   (∀ (j : Fin m), Real.instLT.lt 0 (p j)) → ContDiffAt Real (WithTop.some instTopENat.top) (CESFisher.den r w) p",
+      "CESFisher.depth_exists": "∀ {n : Nat} {σ : Fin n → Real},   (∀ (u : Fin n), And (Real.instLT.lt 0 (σ u)) (Real.instLT.lt (σ u) 1)) →     ∀ (i : Fin n) {t : Nat}, instLTNat.lt t n → Exists fun u => Eq (CESFisher.depth σ i u) t",
+      "CESFisher.depth_inj": "∀ {n : Nat} (σ : Fin n → Real) (i : Fin n), Function.Injective (CESFisher.depth σ i)",
+      "CESFisher.depth_order": "∀ {n : Nat} {σ : Fin n → Real},   (∀ (u : Fin n), And (Real.instLT.lt 0 (σ u)) (Real.instLT.lt (σ u) 1)) →     ∀ (i j : Fin n),       instLTNat.lt (instHAdd.hAdd j.val 1) n →         And           (Eq (CESFisher.depth σ i (EquivLike.toFunLike.coe (CESFisher.order (CESFisher.otherRatios σ i)) j))             (instHAdd.hAdd j.val 1))           (Eq (CESFisher.descending (CESFisher.otherRatios σ i) j)             (CESFisher.ratio (σ (EquivLike.toFunLike.coe (CESFisher.order (CESFisher.otherRatios σ i)) j))))",
+      "CESFisher.derivative_injective": "∀ {n m : Nat} [Nonempty (Fin n)] [Nonempty (Fin m)] {p : Fin m → Real} {B σ : Fin n → Real} {a : Fin n → Fin m → Real},   (∀ (i : Fin n), Real.instLT.lt 0 (B i)) →     (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →       (∀ (i : Fin n) (j : Fin m), Real.instLT.lt 0 (a i j)) →         (∀ (j : Fin m), Real.instLT.lt 0 (p j)) →           Function.Injective (ContinuousLinearMap.funLike.coe (fderiv Real (CESFisher.aggregate B σ a) p))",
+      "CESFisher.desc_anti": "∀ {m : Nat} (v : Fin m → Real), Antitone (CESFisher.descending v)",
+      "CESFisher.desc_eq": "∀ {m : Nat} {v : Fin m → Real}, Antitone v → Eq (CESFisher.descending v) v",
+      "CESFisher.desc_perm": "∀ {m : Nat} (v : Fin m → Real) (e : Equiv.Perm (Fin m)),   Eq (CESFisher.descending (Function.comp v (EquivLike.toFunLike.coe e))) (CESFisher.descending v)",
+      "CESFisher.dominant_power": "∀ {m : Nat} {d : Fin m → Nat} {j : Fin m},   (∀ (l : Fin m), Ne l j → instLTNat.lt (d j) (d l)) →     CESFisher.Dominant (fun v k => instHPow.hPow (instHPow.hPow (1 / 2) v) (d k)) j",
+      "CESFisher.drop_mass": "∀ {n m : Nat} {d : Fin m → Real} {R : Fin n → Real} {C : Fin n → Fin m → Real},   CESFisher.Admissible d C R →     ∀ (j : Fin m) (i : Fin n), Real.instLE.le (CESFisher.mass (CESFisher.dropGood j C i)) (CESFisher.mass (C i))",
+      "CESFisher.dual_cont": "∀ {n m : Nat} [Nonempty (Fin m)] {a : Fin n → Fin m → Real} {p : Fin m → Real} (B σ : Fin n → Real),   (∀ (i : Fin n) (j : Fin m), Real.instLT.lt 0 (a i j)) →     ∀ (s : Fin m → Real), (∀ (j : Fin m), Real.instLT.lt 0 (p j)) → ContinuousAt (CESFisher.dual B σ a s) p",
+      "CESFisher.dual_deriv": "∀ {n m : Nat} [Nonempty (Fin m)] {B σ : Fin n → Real} {a : Fin n → Fin m → Real} {p : Fin m → Real},   (∀ (i : Fin n), Real.instLT.lt 0 (B i)) →     (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →       (∀ (i : Fin n) (j : Fin m), Real.instLT.lt 0 (a i j)) →         ∀ (s : Fin m → Real),           (∀ (j : Fin m), Real.instLT.lt 0 (p j)) →             ∀ (k : Fin m),               HasDerivAt                 (fun t => CESFisher.dual B σ a s (instHAdd.hAdd p (instHSMul.hSMul t fun j => ite (Eq j k) 1 0)))                 (instHSub.hSub (s k) (CESFisher.aggregate B σ a p k)) 0",
+      "CESFisher.endpoint_bounds": "∀ {n m : Nat} {P G : (d : Nat) → Set (Fin d → Real)} {L U l u : Real},   (∀ (x : Real), Set.instMembership.mem (CESFisher.outcomes P G) x → And (Real.instLE.le L x) (Real.instLE.le x U)) →     ∀ {σ : Fin n → Real},       instLENat.le 2 n →         instLENat.le 2 m →           Set.instMembership.mem (P n) σ →             ∀ {i : Fin n},               CESFisher.StrictBand (CESFisher.ratios σ i (G m)) l u → And (Real.instLE.le L l) (Real.instLE.le u U)",
+      "CESFisher.energy_nonneg": "∀ {m : Nat} {d : Fin m → Real},   (∀ (j : Fin m), Real.instLE.le 0 (d j)) → ∀ (x : Fin m → Real), Real.instLE.le 0 (CESFisher.energy d x)",
+      "CESFisher.eventually_pos": "∀ {m : Nat} {p : Fin m → Real} {α : Type} {l : Filter α} {f : α → Fin m → Real},   Filter.Tendsto f l (nhds p) →     (∀ (j : Fin m), Real.instLT.lt 0 (p j)) → Filter.Eventually (fun x => ∀ (j : Fin m), Real.instLT.lt 0 (f x j)) l",
+      "CESFisher.finite_balance": "∀ {n m : Nat} [Nonempty (Fin n)] [Nonempty (Fin m)] {B σ : Fin n → Real} {a : Fin n → Fin m → Real} {s : Fin m → Real},   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     CESFisher.PositiveMarket B s a →       ∀ {g : Fin m → Real},         (∀ (j : Fin m), Real.instLT.lt 0 (g j)) →           Exists fun x =>             CESFisher.Balance Bool.true (CESFisher.spend B s a σ) σ (Function.comp Real.log g) x fun i =>               Real.log (CESFisher.shockRatio B s a σ i g)",
+      "CESFisher.finite_criterion": "∀ {τ : Nat → Real},   (∀ (u : Nat), And (Real.instLT.lt 0 (τ u)) (Real.instLT.lt (τ u) 1)) →     Iff (CESFisher.Products (CESFisher.prefixes τ))       (And (Exists fun R => ∀ (u : Nat), Real.instLE.le (CESFisher.ratio (τ u)) R)         (Exists fun K =>           ∀ (F : Finset Nat),             (∀ (u : Nat), SetLike.instMembership.mem F u → Real.instLT.lt (τ u) (1 / 2)) →               Real.instLE.le (F.prod fun u => CESFisher.ratio (τ u)) K))",
+      "CESFisher.finite_products": "∀ {τ : Nat → Real},   (∀ (u : Nat), And (Real.instLT.lt 0 (τ u)) (Real.instLT.lt (τ u) 1)) →     CESFisher.Products (CESFisher.prefixes τ) →       Exists fun K => ∀ (F : Finset Nat), Real.instLE.le (F.prod fun u => CESFisher.ratio (τ u)) K",
+      "CESFisher.first_self": "∀ (m : Nat), Eq (CESFisher.first m m) Finset.univ",
+      "CESFisher.first_succ": "∀ {m q : Nat} (hq : instLTNat.lt q m),   Eq (CESFisher.first m (instHAdd.hAdd q 1)) (Finset.instInsert.insert ⟨q, hq⟩ (CESFisher.first m q))",
+      "CESFisher.first_zero": "∀ (m : Nat), Eq (CESFisher.first m 0) Finset.instEmptyCollection.emptyCollection",
+      "CESFisher.fixed_band": "∀ {n m : Nat} [Nonempty (Fin n)] [Nonempty (Fin m)] {σ : Fin n → Real},   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     instLENat.le 2 m →       ∀ (i : Fin n) {q : Nat},         instLENat.le 1 q →           instLTNat.lt q m →             ∀ {g : Real},               Real.instLT.lt 1 g →                 CESFisher.StrictBand (CESFisher.ratios σ i (CESFisher.fixedShock q g m))                   (instHPow.hPow g                     ((Finset.filter (fun j => instLENat.le (instHSub.hSub m q) j.val) Finset.univ).sum fun j =>                       CESFisher.cascadeVector n m σ i j))                   (instHPow.hPow g ((CESFisher.first m q).sum fun j => CESFisher.cascadeVector n m σ i j))",
+      "CESFisher.fixed_necessary": "∀ {P : (d : Nat) → Set (Fin d → Real)} {q : Nat} {g : Real},   CESFisher.Valid P →     instLENat.le 1 q →       Real.instLT.lt 1 g → CESFisher.Stable (CESFisher.outcomes P (CESFisher.fixedShock q g)) → CESFisher.Products P",
+      "CESFisher.fixed_stable": "∀ {P : (d : Nat) → Set (Fin d → Real)} {q : Nat} {g : Real},   CESFisher.Valid P →     instLENat.le 1 q →       Real.instLT.lt 1 g →         Iff (CESFisher.Stable (CESFisher.outcomes P (CESFisher.fixedShock q g))) (CESFisher.Products P)",
+      "CESFisher.flag_binary": "∀ {m : Nat} (S : Finset (Fin m)) (j : Fin m), Or (Eq (CESFisher.flag S j) 0) (Eq (CESFisher.flag S j) 1)",
+      "CESFisher.flag_count": "∀ {m : Nat} (S : Finset (Fin m)), Eq (CESFisher.countOn Finset.univ (CESFisher.flag S)) S.card",
+      "CESFisher.flag_mixed": "∀ {m : Nat} {S : Finset (Fin m)},   instLTNat.lt 0 S.card → instLTNat.lt S.card m → CESFisher.Mixed Finset.univ (CESFisher.flag S)",
+      "CESFisher.flow_subset": "∀ {n m : Nat} [Nonempty (Fin n)] [Nonempty (Fin m)] {σ : Fin n → Real} {E : Fin n → Fin m → Real} {S : Finset (Fin m)}   {x : Fin m → Real} {y : Fin n → Real},   CESFisher.Flow E σ (CESFisher.flag S) x y →     (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLE.le (σ i) 1)) →       (∀ (i : Fin n) (j : Fin m), Real.instLT.lt 0 (E i j)) →         ∀ (i : Fin n),           instLTNat.lt 0 S.card →             instLTNat.lt S.card m →               Real.instLT.lt (y i) ((CESFisher.first m S.card).sum fun j => CESFisher.cascadeVector n m σ i j)",
+      "CESFisher.geometric_bound": "∀ {r C : Real},   Real.instLE.le 0 r →     Real.instLT.lt r 1 →       Real.instLE.le 0 C →         ∀ (d : Nat),           Real.instLE.le ((Finset.range d).sum fun t => instHMul.hMul C (instHPow.hPow r (instHAdd.hAdd t 1)))             (instHMul.hMul C (instHDiv.hDiv 1 (instHSub.hSub 1 r)))",
+      "CESFisher.good_identity": "∀ {n m : Nat} {d x y : Fin m → Real} {R : Fin n → Real} {C : Fin n → Fin m → Real} {j : Fin m} {z v : Fin m → Real},   CESFisher.Responds d C R z x →     CESFisher.Responds d (CESFisher.dropGood j C) R z v →       Eq (CESFisher.act d (CESFisher.dropGood j C) R y) (CESFisher.link (CESFisher.dropGood j C) R fun u => C u j) →         have b := fun u => C u j;         have h := CESFisher.link (CESFisher.dropGood j C) R b;         have γ := instHSub.hSub (CESFisher.energy R b) (CESFisher.bill h y);         Eq (instHMul.hMul (instHAdd.hAdd (d j) γ) (x j))           (instHAdd.hAdd             (instHAdd.hAdd (instHMul.hMul (instHAdd.hAdd (d j) γ) (z j))               (Finset.univ.sum fun u =>                 instHMul.hMul (instHMul.hMul (C u j) (R u))                   (instHSub.hSub (instHMul.hMul (CESFisher.mass (CESFisher.dropGood j C u)) (z j))                     (CESFisher.bill (CESFisher.dropGood j C u) v))))             (CESFisher.bill h (instHMul.hMul (fun l => instHSub.hSub (z j) (z l)) y)))",
+      "CESFisher.intermediate": "∀ {n m : Nat} {B σ : Fin n → Real} {a : Fin n → Fin m → Real} {s : Fin m → Real} [Nonempty (Fin n)] [Nonempty (Fin m)],   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     CESFisher.PositiveMarket B s a →       ∀ (i : Fin n) {g : Fin m → Real},         (∀ (j : Fin m), Real.instLT.lt 0 (g j)) →           Exists fun t =>             And (Set.instMembership.mem (Set.Ioo 0 1) t)               (Eq (Real.log (CESFisher.shockRatio B s a σ i g))                 (CESFisher.bill (CESFisher.welfareElasticityRow B (CESFisher.path s (Function.comp Real.log g) t) a σ i)                   (Function.comp Real.log g)))",
+      "CESFisher.interval_le": "∀ {n : Nat} {a b : Real},   Real.instLT.lt 0 a →     Real.instLT.lt b 1 →       ∀ {σ : Fin n → Real},         Set.instMembership.mem (CESFisher.intervals a b n) σ →           ∀ {t : Nat},             instLTNat.lt t n →               Real.instLE.le (CESFisher.topProduct (Function.comp CESFisher.ratio σ) t)                 (instHPow.hPow (CESFisher.ratio a) t)",
+      "CESFisher.interval_products": "∀ {a b : Real},   Real.instLT.lt 0 a →     Real.instLE.le a b →       Real.instLT.lt b 1 → Iff (CESFisher.Products (CESFisher.intervals a b)) (Real.instLE.le (1 / 2) a)",
+      "CESFisher.interval_sums": "∀ {a b : Real},   Real.instLT.lt 0 a →     Real.instLE.le a b → Real.instLT.lt b 1 → Iff (CESFisher.Sums (CESFisher.intervals a b)) (Real.instLT.lt (1 / 2) a)",
+      "CESFisher.interval_valid": "∀ {a b : Real}, Real.instLT.lt 0 a → Real.instLT.lt b 1 → CESFisher.Valid (CESFisher.intervals a b)",
+      "CESFisher.isolate": "∀ {n : Nat} {σ : Fin n → Real},   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     ∀ (i : Fin n) {q t : Nat},       instLENat.le 1 q →         instLTNat.lt t n →           Exists fun F =>             And (Eq F.card q)               (Real.instLE.le (CESFisher.topProduct (CESFisher.otherRatios σ i) t)                 (abs                   (F.sum fun j =>                     CESFisher.jumps (instHAdd.hAdd n q) (CESFisher.level (CESFisher.otherRatios σ i) n) j)))",
+      "CESFisher.joint_sharpness": "∀ (n m : Nat),   instLENat.le 2 n →     instLENat.le 2 m →       ∀ (σ : Fin n → Real),         (∀ (u : Fin n), And (Real.instLT.lt 0 (σ u)) (Real.instLT.lt (σ u) 1)) →           ∀ (i : Fin n) (g : Fin m → Real),             (∀ (j : Fin m), Real.instLT.lt 0 (g j)) →               ∀ (z : Real),                 Or                     (Eq z                       (Finset.univ.prod fun t =>                         instHPow.hPow (g (EquivLike.toFunLike.coe (Tuple.sort g) t))                           (CESFisher.cascadeVector n m σ i t)))                     (Eq z                       (Finset.univ.prod fun t =>                         instHPow.hPow (CESFisher.descending g t) (CESFisher.cascadeVector n m σ i t))) →                   Exists fun B =>                     Exists fun s =>                       Exists fun a =>                         And (∀ (v : Nat), CESFisher.PositiveMarket (B v) (s v) (a v))                           (And                             (Filter.Tendsto                               (fun v => CESFisher.descending (CESFisher.welfareElasticityRow (B v) (s v) (a v) σ i))                               Filter.atTop (nhds (CESFisher.cascadeVector n m σ i)))                             (Filter.Tendsto (fun v => CESFisher.shockRatio (B v) (s v) (a v) σ i g) Filter.atTop                               (nhds z)))",
+      "CESFisher.jump_upper": "∀ {n m : Nat} {σ : Fin n → Real},   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     ∀ (i : Fin n) {K : Real},       (∀ (t : Nat),           instLENat.le 1 t →             instLTNat.lt t n → Real.instLE.le (CESFisher.topProduct (Function.comp CESFisher.ratio σ) t) K) →         ∀ (j : Fin m), Real.instLE.le (abs (CESFisher.cascadeVector n m σ i j)) (instHMul.hMul 2 (Real.instMax.max 1 K))",
+      "CESFisher.last_buyer": "∀ {n : Nat} {σ : Fin n → Real},   instLENat.le 2 n →     (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →       Exists fun i =>         ∀ (t : Nat),           instLTNat.lt t n →             Eq (CESFisher.topProduct (CESFisher.otherRatios σ i) t)               (CESFisher.topProduct (Function.comp CESFisher.ratio σ) t)",
+      "CESFisher.leader_prod": "∀ {m : Nat} (v : Fin m → Real) (q : Nat), Eq ((CESFisher.leaders v q).prod fun j => v j) (CESFisher.topProduct v q)",
+      "CESFisher.leader_sum": "∀ {m : Nat} (v : Fin m → Real) (q : Nat),   Eq ((CESFisher.leaders v q).sum fun j => v j) ((CESFisher.first m q).sum fun j => CESFisher.descending v j)",
+      "CESFisher.level_abs": "∀ {n : Nat} {v : Fin n → Real},   (∀ (u : Fin n), Real.instLE.le 0 (v u)) →     ∀ {k t : Nat}, instLTNat.lt t k → Eq (abs (CESFisher.level v k t)) (CESFisher.topProduct v t)",
+      "CESFisher.line_deriv": "∀ {m : Nat} (p v : Fin m → Real) (t : Real), HasDerivAt (fun z => instHAdd.hAdd p (instHSMul.hSMul z v)) v t",
+      "CESFisher.link_cross": "∀ {n m : Nat} (C : Fin n → Fin m → Real) (R b : Fin n → Real) (x : Fin m → Real),   Eq (CESFisher.bill (CESFisher.link C R b) x) (CESFisher.cross R b fun i => CESFisher.bill (C i) x)",
+      "CESFisher.log_differentiable": "∀ {n m : Nat} [Nonempty (Fin n)] [Nonempty (Fin m)] {B σ : Fin n → Real} {a : Fin n → Fin m → Real} {s : Fin m → Real},   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     CESFisher.PositiveMarket B s a →       ∀ (i : Fin n), DifferentiableAt Real (fun z => Real.log (CESFisher.welfare B z a σ i)) s",
+      "CESFisher.log_path_deriv": "∀ {n m : Nat} {B σ : Fin n → Real} {a : Fin n → Fin m → Real} {s : Fin m → Real} [Nonempty (Fin n)] [Nonempty (Fin m)],   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     CESFisher.PositiveMarket B s a →       ∀ (i : Fin n) (z : Fin m → Real) (t : Real),         HasDerivAt (fun r => Real.log (CESFisher.welfare B (CESFisher.path s z r) a σ i))           (CESFisher.bill (CESFisher.welfareElasticityRow B (CESFisher.path s z t) a σ i) z) t",
+      "CESFisher.log_value": "∀ {m : Nat} {B σ : Real} {a p : Fin m → Real} [Nonempty (Fin m)],   Real.instLT.lt 0 B →     And (Real.instLT.lt 0 σ) (Real.instLT.lt σ 1) →       (∀ (j : Fin m), Real.instLT.lt 0 (a j)) →         (∀ (j : Fin m), Real.instLT.lt 0 (p j)) →           Eq (Real.log (CESFisher.utility σ a (CESFisher.demand B σ a p)))             (instHSub.hSub (Real.log B) (instHDiv.hDiv (Real.log (CESFisher.den σ a p)) (instHSub.hSub 1 σ)))",
+      "CESFisher.log_welfare": "∀ {n m : Nat} [Nonempty (Fin n)] [Nonempty (Fin m)] {B σ : Fin n → Real} {a : Fin n → Fin m → Real} {s : Fin m → Real},   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     CESFisher.PositiveMarket B s a →       ∀ (i : Fin n),         Eq (Real.log (CESFisher.welfare B s a σ i))           (instHSub.hSub (Real.log (B i))             (instHDiv.hDiv (Real.log (CESFisher.den (σ i) (a i) (CESFisher.price B s a σ))) (instHSub.hSub 1 (σ i))))",
+      "CESFisher.majorization": "∀ {n m : Nat} [Nonempty (Fin n)] [Nonempty (Fin m)] {B σ : Fin n → Real} {a : Fin n → Fin m → Real} {s : Fin m → Real},   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     CESFisher.PositiveMarket B s a →       ∀ (i : Fin n),         CESFisher.StrictHLPMajorized (CESFisher.welfareElasticityRow B s a σ i) (CESFisher.cascadeVector n m σ i)",
+      "CESFisher.make_envelope": "∀ {n m : Nat} {R : Fin n → Real} {C : Fin n → Fin m → Real} {i : Fin n} {v : Fin n → Real},   (∀ (u : Fin n), Real.instLE.le 0 (v u)) →     (∀ (u : Fin n), Eq (instHMul.hMul (CESFisher.cut i R u) (CESFisher.mass (C u))) (v u)) →       CESFisher.Envelope 1 m C (CESFisher.cut i R) (CESFisher.level v (instMinNat.min n m))",
+      "CESFisher.market_flow": "∀ {n m : Nat} [Nonempty (Fin n)] [Nonempty (Fin m)] {B σ : Fin n → Real} {a : Fin n → Fin m → Real} {s : Fin m → Real},   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     CESFisher.PositiveMarket B s a →       ∀ (z : Fin m → Real),         Exists fun x =>           CESFisher.Flow (CESFisher.spend B s a σ) σ z x fun i =>             CESFisher.bill (CESFisher.welfareElasticityRow B s a σ i) z",
+      "CESFisher.market_foundations": "∀ (n m : Nat),   instLENat.le 2 n →     instLENat.le 2 m →       ∀ (σ : Fin n → Real),         (∀ (u : Fin n), And (Real.instLT.lt 0 (σ u)) (Real.instLT.lt (σ u) 1)) →           ∀ (B : Fin n → Real) (s : Fin m → Real) (a : Fin n → Fin m → Real),             CESFisher.PositiveMarket B s a →               And                 (∀ (p : Fin m → Real),                   (∀ (j : Fin m), Real.instLT.lt 0 (p j)) →                     ∀ (i : Fin n),                       have x := CESFisher.demand (B i) (σ i) (a i) p;                       And (∀ (j : Fin m), Real.instLT.lt 0 (x j))                         (And (Eq (Finset.univ.sum fun j => instHMul.hMul (p j) (x j)) (B i))                           (∀ (y : Fin m → Real),                             (∀ (j : Fin m), Real.instLE.le 0 (y j)) →                               Real.instLE.le (Finset.univ.sum fun j => instHMul.hMul (p j) (y j)) (B i) →                                 Ne y x →                                   Real.instLT.lt (CESFisher.utility (σ i) (a i) y) (CESFisher.utility (σ i) (a i) x))))                 (And (CESFisher.Clears B s a σ (CESFisher.price B s a σ))                   (And (∀ (p : Fin m → Real), CESFisher.Clears B s a σ p → Eq p (CESFisher.price B s a σ))                     (And (ContDiffAt Real (WithTop.some instTopENat.top) (fun z => CESFisher.price B z a σ) s)                       (∀ (i : Fin n),                         And (Real.instLT.lt 0 (CESFisher.welfare B s a σ i))                           (∀ (j : Fin m),                             HasDerivAt                               (fun t =>                                 Real.log                                   (CESFisher.welfare B (fun l => ite (Eq l j) (instHMul.hMul (s l) (Real.exp t)) (s l))                                     a σ i))                               (CESFisher.welfareElasticityRow B s a σ i j) 0)))))",
+      "CESFisher.masked_le": "∀ {m : Nat} {d y z : Fin m → Real},   (∀ (j : Fin m), Real.instLE.le (abs (z j)) 1) →     (∀ (j : Fin m), Real.instLE.le 0 (d j)) →       Real.instLE.le (CESFisher.energy d (instHMul.hMul z y)) (CESFisher.energy d y)",
+      "CESFisher.mem_first": "∀ {m q : Nat} {j : Fin m}, Iff (SetLike.instMembership.mem (CESFisher.first m q) j) (instLTNat.lt j.val q)",
+      "CESFisher.others_nonneg": "∀ {n : Nat} {σ : Fin n → Real},   (∀ (u : Fin n), And (Real.instLT.lt 0 (σ u)) (Real.instLE.le (σ u) 1)) →     ∀ (i u : Fin n), Real.instLE.le 0 (CESFisher.otherRatios σ i u)",
+      "CESFisher.own_independent": "∀ {n m : Nat} (σ τ : Fin n → Real) (i : Fin n),   (∀ (u : Fin n), Ne u i → Eq (τ u) (σ u)) → Eq (CESFisher.cascadeVector n m τ i) (CESFisher.cascadeVector n m σ i)",
+      "CESFisher.path_deriv": "∀ {m : Nat} (s z : Fin m → Real) (t : Real), HasDerivAt (CESFisher.path s z) (instHMul.hMul (CESFisher.path s z t) z) t",
+      "CESFisher.path_initial": "∀ {m : Nat} (s z : Fin m → Real), HasDerivAt (CESFisher.path s z) (instHMul.hMul s z) 0",
+      "CESFisher.path_pos": "∀ {n m : Nat} {B : Fin n → Real} {a : Fin n → Fin m → Real} {s : Fin m → Real},   CESFisher.PositiveMarket B s a → ∀ (z : Fin m → Real) (t : Real), CESFisher.PositiveMarket B (CESFisher.path s z t) a",
+      "CESFisher.path_zero": "∀ {m : Nat} (s z : Fin m → Real), Eq (CESFisher.path s z 0) s",
+      "CESFisher.perm_weight": "∀ {m : Nat} {x w : Fin m → Real},   Eq (Finset.univ.sum fun j => x j) 1 →     Eq (Finset.univ.sum fun j => w j) 1 →       (∀ (S : Finset (Fin m)),           instLTNat.lt 0 S.card →             instLTNat.lt S.card m → Real.instLT.lt (S.sum fun j => x j) ((CESFisher.first m S.card).sum fun j => w j)) →         ∀ (e : Equiv.Perm (Fin m)) (z : Fin m → Real),           Antitone (Function.comp z (EquivLike.toFunLike.coe e)) →             (Exists fun j => Exists fun l => Ne (z j) (z l)) →               Real.instLT.lt (CESFisher.bill x z) (CESFisher.bill w (Function.comp z (EquivLike.toFunLike.coe e)))",
+      "CESFisher.positive_card": "∀ {n m : Nat} {σ : Fin n → Real},   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     instLENat.le 2 n →       instLENat.le 2 m →         ∀ (i : Fin n),           And (instLTNat.lt 0 (CESFisher.positiveSet (CESFisher.cascadeVector n m σ i)).card)             (instLTNat.lt (CESFisher.positiveSet (CESFisher.cascadeVector n m σ i)).card m)",
+      "CESFisher.positive_max": "∀ {m : Nat} (v : Fin m → Real) (S : Finset (Fin m)),   Real.instLE.le (S.sum fun j => v j) ((CESFisher.positiveSet v).sum fun j => v j)",
+      "CESFisher.positive_sum": "∀ {m : Nat} (v : Fin m → Real),   Eq (instHMul.hMul 2 ((CESFisher.positiveSet v).sum fun j => v j))     (instHAdd.hAdd (Finset.univ.sum fun j => abs (v j)) (Finset.univ.sum fun j => v j))",
+      "CESFisher.prefix_products": "∀ {τ : Nat → Real},   Iff (CESFisher.Products (CESFisher.prefixes τ))     (Exists fun K =>       ∀ (d : Nat),         instLENat.le 2 d →           ∀ (t : Nat), instLENat.le 1 t → instLTNat.lt t d → Real.instLE.le (CESFisher.prefixProduct τ d t) K)",
+      "CESFisher.prefix_sums": "∀ {τ : Nat → Real},   Iff (CESFisher.Sums (CESFisher.prefixes τ))     (Exists fun K =>       ∀ (d : Nat),         instLENat.le 2 d →           Real.instLE.le             ((Finset.range (instHSub.hSub d 1)).sum fun t => CESFisher.prefixProduct τ d (instHAdd.hAdd t 1)) K)",
+      "CESFisher.prefix_valid": "∀ {τ : Nat → Real},   (∀ (u : Nat), And (Real.instLT.lt 0 (τ u)) (Real.instLT.lt (τ u) 1)) → CESFisher.Valid (CESFisher.prefixes τ)",
+      "CESFisher.price_clears": "∀ {n m : Nat} [Nonempty (Fin n)] [Nonempty (Fin m)] {B σ : Fin n → Real} {a : Fin n → Fin m → Real} {s : Fin m → Real},   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     CESFisher.PositiveMarket B s a → CESFisher.Clears B s a σ (CESFisher.price B s a σ)",
+      "CESFisher.price_scale": "∀ {n m : Nat} [Nonempty (Fin n)] [Nonempty (Fin m)] {B σ : Fin n → Real} {a : Fin n → Fin m → Real} {s : Fin m → Real},   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     CESFisher.PositiveMarket B s a →       ∀ {c : Real},         Real.instLT.lt 0 c →           Eq (CESFisher.price B (instHMul.hMul (fun x => c) s) a σ) fun j => instHDiv.hDiv (CESFisher.price B s a σ j) c",
+      "CESFisher.price_smooth": "∀ {n m : Nat} [Nonempty (Fin n)] [Nonempty (Fin m)] {B σ : Fin n → Real} {a : Fin n → Fin m → Real} {s : Fin m → Real},   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     CESFisher.PositiveMarket B s a → ContDiffAt Real (WithTop.some instTopENat.top) (fun z => CESFisher.price B z a σ) s",
+      "CESFisher.price_unique": "∀ {n m : Nat} [Nonempty (Fin n)] [Nonempty (Fin m)] {B σ : Fin n → Real} {a : Fin n → Fin m → Real}   {s p : Fin m → Real},   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     CESFisher.PositiveMarket B s a → CESFisher.Clears B s a σ p → Eq p (CESFisher.price B s a σ)",
+      "CESFisher.product_step": "∀ {n : Nat} (v : Fin n → Real) {q : Nat} (h : instLTNat.lt q n),   Eq (CESFisher.topProduct v (instHAdd.hAdd q 1))     (instHMul.hMul (CESFisher.descending v ⟨q, h⟩) (CESFisher.topProduct v q))",
+      "CESFisher.product_zero": "∀ {n : Nat} (v : Fin n → Real), Eq (CESFisher.topProduct v 0) 1",
+      "CESFisher.ranked_subset": "∀ {n m : Nat} {d x : Fin m → Real} {R : Fin n → Real} {C : Fin n → Fin m → Real} {i : Fin n} {S : Finset (Fin m)}   {w : Nat → Real},   CESFisher.Admissible d C R →     CESFisher.Active C Finset.univ →       instLTNat.lt 0 S.card →         instLTNat.lt S.card m →           CESFisher.Responds d C R (CESFisher.flag S) x →             CESFisher.Envelope 1 m C (CESFisher.cut i R) w →               Eq (Finset.univ.sum fun j => CESFisher.jumps m w j) 1 →                 Real.instLT.lt (CESFisher.bill (C i) x)                   (instHMul.hMul ((CESFisher.first m S.card).sum fun j => CESFisher.descending (CESFisher.jumps m w) j)                     (CESFisher.mass (C i)))",
+      "CESFisher.ratio_bound": "∀ {n m : Nat} [Nonempty (Fin n)] [Nonempty (Fin m)] {σ : Fin n → Real},   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     ∀ (i : Fin n) {g : Fin m → Real},       (∀ (j : Fin m), Real.instLT.lt 0 (g j)) →         Exists fun K =>           ∀ {B : Fin n → Real} {s : Fin m → Real} {a : Fin n → Fin m → Real},             CESFisher.PositiveMarket B s a → Real.instLE.le (abs (Real.log (CESFisher.shockRatio B s a σ i g))) K",
+      "CESFisher.ratio_limit": "∀ {n m : Nat} [Nonempty (Fin n)] [Nonempty (Fin m)] {σ : Fin n → Real},   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     instLENat.le 2 m →       ∀ (i : Fin n) {G : Set (Fin m → Real)} {g : Fin m → Real},         (∀ (j : Fin m), Real.instLT.lt 0 (g j)) →           Set.instMembership.mem G g →             ∀ (p : Equiv.Perm (Fin m)),               Exists fun f =>                 And (∀ (v : Nat), Set.instMembership.mem (CESFisher.ratios σ i G) (f v))                   (Filter.Tendsto f Filter.atTop                     (nhds                       (Finset.univ.prod fun j =>                         instHPow.hPow (g (EquivLike.toFunLike.coe p j)) (CESFisher.cascadeVector n m σ i j))))",
+      "CESFisher.ratio_pos": "∀ {a : Real}, And (Real.instLT.lt 0 a) (Real.instLT.lt a 1) → Real.instLT.lt 0 (CESFisher.ratio a)",
+      "CESFisher.raw_sorted": "∀ {n : Nat} (m : Nat) (σ : Fin n → Real) (i : Fin n),   Eq (CESFisher.descending (CESFisher.raw m σ i)) (CESFisher.cascadeVector n m σ i)",
+      "CESFisher.realize": "∀ {n m : Nat} [Nonempty (Fin n)] [Nonempty (Fin m)] {σ : Fin n → Real},   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     ∀ {E : Fin n → Fin m → Real},       (∀ (i : Fin n) (j : Fin m), Real.instLT.lt 0 (E i j)) →         Exists fun B =>           Exists fun s => Exists fun a => And (CESFisher.PositiveMarket B s a) (Eq (CESFisher.spend B s a σ) E)",
+      "CESFisher.realize_order": "∀ {n m : Nat} [Nonempty (Fin n)] [Nonempty (Fin m)] {σ : Fin n → Real},   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     instLENat.le 2 m →       ∀ (i : Fin n) {g : Fin m → Real},         (∀ (j : Fin m), Real.instLT.lt 0 (g j)) →           ∀ (p : Equiv.Perm (Fin m)),             Exists fun B =>               Exists fun s =>                 Exists fun a =>                   And (∀ (v : Nat), CESFisher.PositiveMarket (B v) (s v) (a v))                     (And                       (Filter.Tendsto                         (fun v => CESFisher.descending (CESFisher.welfareElasticityRow (B v) (s v) (a v) σ i))                         Filter.atTop (nhds (CESFisher.cascadeVector n m σ i)))                       (Filter.Tendsto (fun v => CESFisher.shockRatio (B v) (s v) (a v) σ i g) Filter.atTop                         (nhds                           (Finset.univ.prod fun j =>                             instHPow.hPow (g (EquivLike.toFunLike.coe p j)) (CESFisher.cascadeVector n m σ i j)))))",
+      "CESFisher.residual_neg": "∀ {t : Real} (b : Bool), Real.instLT.lt t 0 → Real.instLT.lt (CESFisher.residual b t) 0",
+      "CESFisher.residual_pos": "∀ {t : Real} (b : Bool), Real.instLT.lt 0 t → Real.instLT.lt 0 (CESFisher.residual b t)",
+      "CESFisher.residual_zero": "∀ {t : Real} {b : Bool}, Eq (CESFisher.residual b t) 0 → Eq t 0",
+      "CESFisher.response_strict": "∀ {m : Nat} [Nonempty (Fin m)] {b r : Real} {w p v : Fin m → Real},   Real.instLT.lt 0 b →     And (Real.instLT.lt 0 r) (Real.instLT.lt r 1) →       (∀ (j : Fin m), Real.instLT.lt 0 (w j)) →         (∀ (j : Fin m), Real.instLT.lt 0 (p j)) →           Ne v 0 → Real.instLT.lt (CESFisher.bill (CESFisher.response b r w p v) v) 0",
+      "CESFisher.rho_neg": "∀ {σ : Real}, And (Real.instLT.lt 0 σ) (Real.instLT.lt σ 1) → Real.instLT.lt (instHSub.hSub 1 (instHDiv.hDiv 1 σ)) 0",
+      "CESFisher.row_deriv": "∀ {n m : Nat} [Nonempty (Fin n)] [Nonempty (Fin m)] {B σ : Fin n → Real} {a : Fin n → Fin m → Real} {s : Fin m → Real},   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     CESFisher.PositiveMarket B s a →       ∀ (i : Fin n) (j : Fin m),         HasDerivAt           (fun t =>             Real.log (CESFisher.welfare B (fun l => ite (Eq l j) (instHMul.hMul (s l) (Real.exp t)) (s l)) a σ i))           (CESFisher.welfareElasticityRow B s a σ i j) 0",
+      "CESFisher.row_linear": "∀ {n m : Nat} {B σ : Fin n → Real} {a : Fin n → Fin m → Real} {s : Fin m → Real} [Nonempty (Fin n)] [Nonempty (Fin m)],   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     CESFisher.PositiveMarket B s a →       ∀ (i : Fin n) (z : Fin m → Real),         Eq           (ContinuousLinearMap.funLike.coe (fderiv Real (fun u => Real.log (CESFisher.welfare B u a σ i)) s)             (instHMul.hMul s z))           (CESFisher.bill (CESFisher.welfareElasticityRow B s a σ i) z)",
+      "CESFisher.row_norm_and_attainment": "∀ (n m : Nat),   instLENat.le 2 n →     instLENat.le 2 m →       ∀ (σ : Fin n → Real),         (∀ (u : Fin n), And (Real.instLT.lt 0 (σ u)) (Real.instLT.lt (σ u) 1)) →           ∀ (i : Fin n),             And               (∀ (B : Fin n → Real) (s : Fin m → Real) (a : Fin n → Fin m → Real),                 CESFisher.PositiveMarket B s a →                   Real.instLT.lt (Finset.univ.sum fun j => abs (CESFisher.welfareElasticityRow B s a σ i j))                     (instHAdd.hAdd 1 (instHMul.hMul 2 (CESFisher.cascadeSum m σ i))))               (And                 (IsLUB                   (Set.ofPred fun x =>                     Exists fun B =>                       Exists fun s =>                         Exists fun a =>                           And (CESFisher.PositiveMarket B s a)                             (Eq x (Finset.univ.sum fun j => abs (CESFisher.welfareElasticityRow B s a σ i j))))                   (instHAdd.hAdd 1 (instHMul.hMul 2 (CESFisher.cascadeSum m σ i))))                 (Exists fun B =>                   Exists fun s =>                     Exists fun a =>                       And (∀ (v : Nat), CESFisher.PositiveMarket (B v) (s v) (a v))                         (Filter.Tendsto                           (fun v => CESFisher.descending (CESFisher.welfareElasticityRow (B v) (s v) (a v) σ i))                           Filter.atTop (nhds (CESFisher.cascadeVector n m σ i)))))",
+      "CESFisher.row_subset": "∀ {n m : Nat} [Nonempty (Fin n)] [Nonempty (Fin m)] {B σ : Fin n → Real} {a : Fin n → Fin m → Real} {s : Fin m → Real},   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     CESFisher.PositiveMarket B s a →       ∀ (i : Fin n) {S : Finset (Fin m)},         instLTNat.lt 0 S.card →           instLTNat.lt S.card m →             Real.instLT.lt (S.sum fun j => CESFisher.welfareElasticityRow B s a σ i j)               ((CESFisher.first m S.card).sum fun j => CESFisher.cascadeVector n m σ i j)",
+      "CESFisher.row_unit": "∀ {n m : Nat} [Nonempty (Fin n)] [Nonempty (Fin m)] {B σ : Fin n → Real} {a : Fin n → Fin m → Real} {s : Fin m → Real},   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     CESFisher.PositiveMarket B s a →       ∀ (i : Fin n), Eq (Finset.univ.sum fun j => CESFisher.welfareElasticityRow B s a σ i j) 1",
+      "CESFisher.row_variation": "∀ {n m : Nat} [Nonempty (Fin n)] [Nonempty (Fin m)] {σ : Fin n → Real},   (∀ (u : Fin n), And (Real.instLT.lt 0 (σ u)) (Real.instLT.lt (σ u) 1)) →     instLENat.le 2 n →       instLENat.le 2 m →         ∀ (i : Fin n) {B : Fin n → Real} {s : Fin m → Real} {a : Fin n → Fin m → Real},           CESFisher.PositiveMarket B s a →             Real.instLT.lt (Finset.univ.sum fun j => abs (CESFisher.welfareElasticityRow B s a σ i j))               (instHAdd.hAdd 1 (instHMul.hMul 2 (CESFisher.cascadeSum m σ i)))",
+      "CESFisher.schur_scalar": "∀ {r a b c t : Real},   Real.instLE.le 0 r →     Real.instLE.le 0 a →       Real.instLE.le 0 b →         Real.instLE.le 0 c →           Real.instLE.le c (instHMul.hMul r b) →             Real.instLE.le (instHPow.hPow (instHAdd.hAdd b c) 2) (instHMul.hMul a c) →               Real.instLE.le (instHPow.hPow t 2) (instHMul.hMul a (instHMul.hMul r b)) →                 And (Real.instLE.le 0 (instHSub.hSub a (instHAdd.hAdd b c)))                   (Real.instLE.le t (instHMul.hMul r (instHSub.hSub a (instHAdd.hAdd b c))))",
+      "CESFisher.select_sum": "∀ {m : Nat} {v : Fin m → Real} {S F : Finset (Fin m)} {c : Real},   (∀ (j : Fin m), SetLike.instMembership.mem S j → Real.instLE.le c (v j)) →     (∀ (j : Fin m), Not (SetLike.instMembership.mem S j) → Real.instLE.le (v j) c) →       Or (Eq F.card S.card) (And (instLENat.le F.card S.card) (Real.instLE.le 0 c)) →         Real.instLE.le (F.sum fun j => v j) (S.sum fun j => v j)",
+      "CESFisher.separation": "∀ {m : Nat} (v : Fin m → Real) {q : Nat} (h : instLTNat.lt q m),   And     (∀ (j : Fin m),       SetLike.instMembership.mem (CESFisher.leaders v q) j → Real.instLE.le (CESFisher.descending v ⟨q, h⟩) (v j))     (∀ (j : Fin m),       Not (SetLike.instMembership.mem (CESFisher.leaders v q) j) → Real.instLE.le (v j) (CESFisher.descending v ⟨q, h⟩))",
+      "CESFisher.shifted_abs": "∀ {n m : Nat} {v : Fin n → Real},   (∀ (u : Fin n), Real.instLE.le 0 (v u)) →     ∀ {k : Nat},       instLENat.le k m →         Eq (Finset.univ.sum fun j => abs (CESFisher.level v k (instHAdd.hAdd j.val 1)))           ((Finset.range (instHSub.hSub k 1)).sum fun t => CESFisher.topProduct v (instHAdd.hAdd t 1))",
+      "CESFisher.shock_band": "∀ {n m : Nat} [Nonempty (Fin n)] [Nonempty (Fin m)] {σ : Fin n → Real},   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     instLENat.le 2 m →       ∀ (i : Fin n) {g : Fin m → Real},         CESFisher.NonUniformPos g →           CESFisher.StrictBand (CESFisher.ratios σ i (Set.instSingletonSet.singleton g))             (Finset.univ.prod fun t =>               instHPow.hPow (g (EquivLike.toFunLike.coe (Tuple.sort g) t)) (CESFisher.cascadeVector n m σ i t))             (Finset.univ.prod fun t => instHPow.hPow (CESFisher.descending g t) (CESFisher.cascadeVector n m σ i t))",
+      "CESFisher.shock_family_bands": "∀ (n m : Nat),   instLENat.le 2 n →     instLENat.le 2 m →       ∀ (σ : Fin n → Real),         (∀ (u : Fin n), And (Real.instLT.lt 0 (σ u)) (Real.instLT.lt (σ u) 1)) →           ∀ (i : Fin n),             And               (∀ (q : Nat) (g : Real),                 instLENat.le 1 q →                   instLTNat.lt q m →                     Real.instLT.lt 1 g →                       CESFisher.StrictBand (CESFisher.ratios σ i (CESFisher.fixedShock q g m))                         (instHPow.hPow g                           ((Finset.filter (fun j => instLENat.le (instHSub.hSub m q) j.val) Finset.univ).sum fun j =>                             CESFisher.cascadeVector n m σ i j))                         (instHPow.hPow g                           ((Finset.filter (fun j => instLTNat.lt j.val q) Finset.univ).sum fun j =>                             CESFisher.cascadeVector n m σ i j)))               (And                 (∀ (g : Real),                   Real.instLT.lt 1 g →                     CESFisher.StrictBand (CESFisher.ratios σ i (CESFisher.subsetShock g m))                       (instHPow.hPow g (Real.instNeg.neg (CESFisher.cascadeSum m σ i)))                       (instHPow.hPow g (instHAdd.hAdd 1 (CESFisher.cascadeSum m σ i))))                 (∀ (a b : Real),                   Real.instLT.lt 0 a →                     Real.instLT.lt a b →                       CESFisher.StrictBand (CESFisher.ratios σ i (CESFisher.boxShock a b m))                         (instHMul.hMul a                           (instHPow.hPow (instHDiv.hDiv b a) (Real.instNeg.neg (CESFisher.cascadeSum m σ i))))                         (instHMul.hMul b (instHPow.hPow (instHDiv.hDiv b a) (CESFisher.cascadeSum m σ i)))))",
+      "CESFisher.shock_pos": "∀ {n m : Nat} {B σ : Fin n → Real} {a : Fin n → Fin m → Real} {s : Fin m → Real} [Nonempty (Fin n)] [Nonempty (Fin m)],   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     CESFisher.PositiveMarket B s a →       ∀ (i : Fin n) {g : Fin m → Real},         (∀ (j : Fin m), Real.instLT.lt 0 (g j)) → Real.instLT.lt 0 (CESFisher.shockRatio B s a σ i g)",
+      "CESFisher.shock_scale": "∀ {n m : Nat} [Nonempty (Fin n)] [Nonempty (Fin m)] {B σ : Fin n → Real} {a : Fin n → Fin m → Real} {s : Fin m → Real},   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     CESFisher.PositiveMarket B s a →       ∀ (i : Fin n) {c : Real}, Real.instLT.lt 0 c → Eq (CESFisher.shockRatio B s a σ i fun x => c) c",
+      "CESFisher.spend_change": "∀ {n m : Nat} [Nonempty (Fin n)] [Nonempty (Fin m)] {B σ : Fin n → Real} {a : Fin n → Fin m → Real} {s : Fin m → Real},   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     CESFisher.PositiveMarket B s a →       ∀ {g : Fin m → Real},         (∀ (j : Fin m), Real.instLT.lt 0 (g j)) →           ∀ (i : Fin n) (j : Fin m),             Eq               (instHSub.hSub (Real.log (CESFisher.spend B (instHMul.hMul g s) a σ i j))                 (Real.log (CESFisher.spend B s a σ i j)))               (instHMul.hMul (instHSub.hSub 1 (σ i))                 (instHSub.hSub (Real.log (CESFisher.shockRatio B s a σ i g))                   (instHSub.hSub (Real.log (CESFisher.price B s a σ j))                     (Real.log (CESFisher.price B (instHMul.hMul g s) a σ j)))))",
+      "CESFisher.spend_mass": "∀ {n m : Nat} [Nonempty (Fin n)] [Nonempty (Fin m)] {B σ : Fin n → Real} {a : Fin n → Fin m → Real} {s : Fin m → Real},   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     CESFisher.PositiveMarket B s a → ∀ (i : Fin n), Eq (CESFisher.mass (CESFisher.spend B s a σ i)) (B i)",
+      "CESFisher.spend_pos": "∀ {n m : Nat} [Nonempty (Fin n)] [Nonempty (Fin m)] {B σ : Fin n → Real} {a : Fin n → Fin m → Real} {s : Fin m → Real},   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     CESFisher.PositiveMarket B s a → ∀ (i : Fin n) (j : Fin m), Real.instLT.lt 0 (CESFisher.spend B s a σ i j)",
+      "CESFisher.strict_shock": "∀ {n m : Nat} [Nonempty (Fin n)] [Nonempty (Fin m)] {B σ : Fin n → Real} {a : Fin n → Fin m → Real} {s : Fin m → Real},   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     CESFisher.PositiveMarket B s a →       ∀ (i : Fin n) {g : Fin m → Real},         CESFisher.NonUniformPos g →           And             (Real.instLT.lt               (Finset.univ.prod fun j =>                 instHPow.hPow (g (EquivLike.toFunLike.coe (Tuple.sort g) j)) (CESFisher.cascadeVector n m σ i j))               (CESFisher.shockRatio B s a σ i g))             (Real.instLT.lt (CESFisher.shockRatio B s a σ i g)               (Finset.univ.prod fun j => instHPow.hPow (CESFisher.descending g j) (CESFisher.cascadeVector n m σ i j)))",
+      "CESFisher.strict_subset": "∀ {n m : Nat} {d x : Fin m → Real} {R : Fin n → Real} {C : Fin n → Fin m → Real} {z : Fin m → Real} {i : Fin n}   {S : Finset (Fin m)} {a b : Real} {w : Nat → Real},   (∀ (j : Fin m), Or (Eq (z j) 0) (Eq (z j) 1)) →     CESFisher.Admissible d C R →       CESFisher.Active C S →         instLTNat.lt 0 S.card →           CESFisher.Responds d C R z x →             CESFisher.Envelope a S.card C (CESFisher.cut i R) w →               CESFisher.Cap w S.card (CESFisher.countOn S z) b →                 And (Real.instLE.le (instHMul.hMul a (CESFisher.bill (C i) x)) (instHMul.hMul b (CESFisher.mass (C i))))                   (CESFisher.Mixed S z →                     Ne a 0 →                       Real.instLT.lt (instHMul.hMul a (CESFisher.bill (C i) x))                         (instHMul.hMul b (CESFisher.mass (C i))))",
+      "CESFisher.strict_total": "∀ {n m : Nat} {σ : Fin n → Real},   (∀ (u : Fin n), And (Real.instLT.lt 0 (σ u)) (Real.instLT.lt (σ u) 1)) →     instLENat.le 2 n →       instLENat.le 2 m →         ∀ (i : Fin n) {x : Fin m → Real},           Eq (Finset.univ.sum fun j => x j) 1 →             (∀ (S : Finset (Fin m)),                 instLTNat.lt 0 S.card →                   instLTNat.lt S.card m →                     Real.instLT.lt (S.sum fun j => x j)                       ((CESFisher.first m S.card).sum fun j => CESFisher.cascadeVector n m σ i j)) →               ∀ (S : Finset (Fin m)), Real.instLT.lt (S.sum fun j => x j) (instHAdd.hAdd 1 (CESFisher.cascadeSum m σ i))",
+      "CESFisher.strict_weight": "∀ {m : Nat} {w x z : Fin m → Real},   Eq (Finset.univ.sum fun j => w j) (Finset.univ.sum fun j => x j) →     (∀ (q : Nat),         instLTNat.lt 0 q →           instLTNat.lt q m →             Real.instLT.lt ((CESFisher.first m q).sum fun j => x j) ((CESFisher.first m q).sum fun j => w j)) →       Antitone z →         (Exists fun j => Exists fun l => Ne (z j) (z l)) → Real.instLT.lt (CESFisher.bill x z) (CESFisher.bill w z)",
+      "CESFisher.subset_stable": "∀ {P : (d : Nat) → Set (Fin d → Real)} {g : Real},   CESFisher.Valid P →     Real.instLT.lt 1 g → Iff (CESFisher.Stable (CESFisher.outcomes P (CESFisher.subsetShock g))) (CESFisher.Sums P)",
+      "CESFisher.subset_value": "∀ {n m : Nat} [Nonempty (Fin n)] [Nonempty (Fin m)] {σ : Fin n → Real},   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     ∀ (i : Fin n) {B : Fin n → Real} {s : Fin m → Real} {a : Fin n → Fin m → Real},       CESFisher.PositiveMarket B s a →         ∀ {g : Real},           Real.instLT.lt 0 g →             ∀ (S : Finset (Fin m)),               Exists fun t =>                 Eq (CESFisher.shockRatio B s a σ i (CESFisher.two 1 g S))                   (instHPow.hPow g                     (S.sum fun j =>                       CESFisher.welfareElasticityRow B                         (CESFisher.path s (Function.comp Real.log (CESFisher.two 1 g S)) t) a σ i j))",
+      "CESFisher.sum_cascade_pos": "∀ {n m : Nat} {σ : Fin n → Real},   (∀ (u : Fin n), And (Real.instLT.lt 0 (σ u)) (Real.instLT.lt (σ u) 1)) →     instLENat.le 2 n → instLENat.le 2 m → ∀ (i : Fin n), Real.instLT.lt 0 (CESFisher.cascadeSum m σ i)",
+      "CESFisher.sum_desc": "∀ {m : Nat} (v : Fin m → Real), Eq (Finset.univ.sum fun j => CESFisher.descending v j) (Finset.univ.sum fun j => v j)",
+      "CESFisher.sum_dominates": "∀ {n : Nat} {σ : Fin n → Real},   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     ∀ (i : Fin n) (m : Nat),       Real.instLE.le (CESFisher.cascadeSum m σ i)         ((Finset.range (instHSub.hSub n 1)).sum fun t =>           CESFisher.topProduct (Function.comp CESFisher.ratio σ) (instHAdd.hAdd t 1))",
+      "CESFisher.sum_stable": "∀ {P : (d : Nat) → Set (Fin d → Real)} {g : Real},   CESFisher.Valid P →     ∀ {a b : Real},       Real.instLT.lt 0 a →         Real.instLE.le a b →           Real.instLT.lt 1 g →             ∀ (G : (d : Nat) → Set (Fin d → Real)),               (∀ (d m : Nat),                   instLENat.le 2 d →                     instLENat.le 2 m →                       ∀ (σ : Fin d → Real),                         Set.instMembership.mem (P d) σ →                           ∀ (i : Fin d),                             CESFisher.StrictBand (CESFisher.ratios σ i (G m))                               (instHMul.hMul a (instHPow.hPow g (Real.instNeg.neg (CESFisher.cascadeSum m σ i))))                               (instHMul.hMul b (instHPow.hPow g (CESFisher.cascadeSum m σ i)))) →                 Iff (CESFisher.Stable (CESFisher.outcomes P G)) (CESFisher.Sums P)",
+      "CESFisher.tail_sum": "∀ {m : Nat} {v : Fin m → Real},   Eq (Finset.univ.sum fun j => v j) 1 →     ∀ (q : Nat),       Eq ((Finset.filter (fun j => instLENat.le (instHSub.hSub m q) j.val) Finset.univ).sum fun j => v j)         (instHSub.hSub 1 ((CESFisher.first m (instHSub.hSub m q)).sum fun j => v j))",
+      "CESFisher.tail_sums": "∀ {τ : Nat → Real},   (∀ (u : Nat), And (Real.instLT.lt 0 (τ u)) (Real.instLT.lt (τ u) 1)) →     (Exists fun θ =>         And (Real.instLT.lt θ 1) (Filter.Eventually (fun u => Real.instLE.le (CESFisher.ratio (τ u)) θ) Filter.atTop)) →       CESFisher.Sums (CESFisher.prefixes τ)",
+      "CESFisher.tangent": "∀ {x y r : Real},   Real.instLT.lt 0 x →     Real.instLT.lt 0 y →       Real.instLT.lt r 0 →         Ne y x →           Real.instLT.lt             (instHMul.hMul (instHPow.hPow x r)               (instHAdd.hAdd 1 (instHMul.hMul r (instHSub.hSub (instHDiv.hDiv y x) 1))))             (instHPow.hPow y r)",
+      "CESFisher.tendsto_desc": "∀ {m : Nat} {f : Nat → Fin m → Real} {v : Fin m → Real},   Filter.Tendsto f Filter.atTop (nhds v) →     Filter.Tendsto (fun t => CESFisher.descending (f t)) Filter.atTop (nhds (CESFisher.descending v))",
+      "CESFisher.top_nonneg": "∀ {n : Nat} {v : Fin n → Real},   (∀ (u : Fin n), Real.instLE.le 0 (v u)) → ∀ (q : Nat), Real.instLE.le 0 (CESFisher.topProduct v q)",
+      "CESFisher.top_prod": "∀ {m : Nat} {v : Fin m → Real},   (∀ (j : Fin m), Real.instLE.le 0 (v j)) →     ∀ (F : Finset (Fin m)) {q : Nat},       Eq F.card q → instLTNat.lt q m → Real.instLE.le (F.prod fun j => v j) (CESFisher.topProduct v q)",
+      "CESFisher.top_sum": "∀ {m : Nat} (v : Fin m → Real) (F : Finset (Fin m)) {q : Nat},   Eq F.card q →     instLTNat.lt q m → Real.instLE.le (F.sum fun j => v j) ((CESFisher.first m q).sum fun j => CESFisher.descending v j)",
+      "CESFisher.two_bill": "∀ {m : Nat} {v : Fin m → Real},   Eq (Finset.univ.sum fun j => v j) 1 →     ∀ (a b : Real) (S : Finset (Fin m)),       Eq (CESFisher.bill v (Function.comp Real.log (CESFisher.two a b S)))         (instHAdd.hAdd (Real.log a) (instHMul.hMul (S.sum fun j => v j) (instHSub.hSub (Real.log b) (Real.log a))))",
+      "CESFisher.two_limit": "∀ {n m : Nat} [Nonempty (Fin n)] [Nonempty (Fin m)] {σ : Fin n → Real},   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     instLENat.le 2 m →       ∀ (i : Fin n) {G : Set (Fin m → Real)} {a b r : Real},         Real.instLT.lt 0 a →           Real.instLT.lt 0 b →             ∀ {S : Finset (Fin m)},               Set.instMembership.mem G (CESFisher.two a b S) →                 Real.instLT.lt 0 r →                   Eq                       (instHAdd.hAdd (Real.log a)                         (instHMul.hMul (S.sum fun j => CESFisher.cascadeVector n m σ i j)                           (instHSub.hSub (Real.log b) (Real.log a))))                       (Real.log r) →                     Exists fun f =>                       And (∀ (v : Nat), Set.instMembership.mem (CESFisher.ratios σ i G) (f v))                         (Filter.Tendsto f Filter.atTop (nhds r))",
+      "CESFisher.two_pos": "∀ {m : Nat} {a b : Real},   Real.instLT.lt 0 a → Real.instLT.lt 0 b → ∀ (S : Finset (Fin m)) (j : Fin m), Real.instLT.lt 0 (CESFisher.two a b S j)",
+      "CESFisher.uniform_scaling": "∀ (n m : Nat),   instLENat.le 2 n →     instLENat.le 2 m →       ∀ (σ : Fin n → Real),         (∀ (u : Fin n), And (Real.instLT.lt 0 (σ u)) (Real.instLT.lt (σ u) 1)) →           ∀ (i : Fin n) (B : Fin n → Real) (s : Fin m → Real) (a : Fin n → Fin m → Real),             CESFisher.PositiveMarket B s a →               ∀ (c : Real),                 Real.instLT.lt 0 c →                   have g := fun x => c;                   And (Eq (CESFisher.shockRatio B s a σ i g) c)                     (And                       (Eq                         (Finset.univ.prod fun t =>                           instHPow.hPow (g (EquivLike.toFunLike.coe (Tuple.sort g) t))                             (CESFisher.cascadeVector n m σ i t))                         c)                       (Eq                         (Finset.univ.prod fun t =>                           instHPow.hPow (CESFisher.descending g t) (CESFisher.cascadeVector n m σ i t))                         c))",
+      "CESFisher.value_pos": "∀ {m : Nat} {B σ : Real} {a p : Fin m → Real} [Nonempty (Fin m)],   Real.instLT.lt 0 B →     And (Real.instLT.lt 0 σ) (Real.instLT.lt σ 1) →       (∀ (j : Fin m), Real.instLT.lt 0 (a j)) →         (∀ (j : Fin m), Real.instLT.lt 0 (p j)) → Real.instLT.lt 0 (CESFisher.utility σ a (CESFisher.demand B σ a p))",
+      "CESFisher.weighted_log": "∀ {m : Nat} {v : Fin m → Real},   (∀ (j : Fin m), Real.instLT.lt 0 (v j)) →     ∀ (w : Fin m → Real),       Eq (Real.log (Finset.univ.prod fun j => instHPow.hPow (v j) (w j))) (CESFisher.bill w (Function.comp Real.log v))",
+      "CESFisher.welfare_pos": "∀ {n m : Nat} [Nonempty (Fin n)] [Nonempty (Fin m)] {B σ : Fin n → Real} {a : Fin n → Fin m → Real} {s : Fin m → Real},   (∀ (i : Fin n), And (Real.instLT.lt 0 (σ i)) (Real.instLT.lt (σ i) 1)) →     CESFisher.PositiveMarket B s a → ∀ (i : Fin n), Real.instLT.lt 0 (CESFisher.welfare B s a σ i)"
+    },
+    "trusted_definition_surface": [
+      "CESFisher.Active (HeterogeneousMajorizationSupplyShockWelfareBands.Active)",
+      "CESFisher.Admissible (HeterogeneousMajorizationSupplyShockWelfareBands.Energy)",
+      "CESFisher.Balance (HeterogeneousMajorizationSupplyShockWelfareBands.Balance)",
+      "CESFisher.Cap (HeterogeneousMajorizationSupplyShockWelfareBands.Envelope)",
+      "CESFisher.Clears (HeterogeneousMajorizationSupplyShockWelfareBands.Defs)",
+      "CESFisher.Dominant (HeterogeneousMajorizationSupplyShockWelfareBands.Compact)",
+      "CESFisher.Envelope (HeterogeneousMajorizationSupplyShockWelfareBands.Envelope)",
+      "CESFisher.Flow (HeterogeneousMajorizationSupplyShockWelfareBands.Flows)",
+      "CESFisher.Gate (HeterogeneousMajorizationSupplyShockWelfareBands.Bounds)",
+      "CESFisher.Limiting (HeterogeneousMajorizationSupplyShockWelfareBands.Compact)",
+      "CESFisher.Mixed (HeterogeneousMajorizationSupplyShockWelfareBands.Active)",
+      "CESFisher.NonUniformPos (HeterogeneousMajorizationSupplyShockWelfareBands.Defs)",
+      "CESFisher.PositiveMarket (HeterogeneousMajorizationSupplyShockWelfareBands.Defs)",
+      "CESFisher.Products (HeterogeneousMajorizationSupplyShockWelfareBands.Profiles)",
+      "CESFisher.Responds (HeterogeneousMajorizationSupplyShockWelfareBands.Deletion)",
+      "CESFisher.Stable (HeterogeneousMajorizationSupplyShockWelfareBands.Defs)",
+      "CESFisher.StrictBand (HeterogeneousMajorizationSupplyShockWelfareBands.Defs)",
+      "CESFisher.StrictHLPMajorized (HeterogeneousMajorizationSupplyShockWelfareBands.Defs)",
+      "CESFisher.Sums (HeterogeneousMajorizationSupplyShockWelfareBands.Profiles)",
+      "CESFisher.Valid (HeterogeneousMajorizationSupplyShockWelfareBands.Profiles)",
+      "CESFisher.act (HeterogeneousMajorizationSupplyShockWelfareBands.Energy)",
+      "CESFisher.aggregate (HeterogeneousMajorizationSupplyShockWelfareBands.Response)",
+      "CESFisher.bill (HeterogeneousMajorizationSupplyShockWelfareBands.Response)",
+      "CESFisher.boxShock (HeterogeneousMajorizationSupplyShockWelfareBands.Defs)",
+      "CESFisher.cascadeSum (HeterogeneousMajorizationSupplyShockWelfareBands.Defs)",
+      "CESFisher.cascadeVector (HeterogeneousMajorizationSupplyShockWelfareBands.Defs)",
+      "CESFisher.chain (HeterogeneousMajorizationSupplyShockWelfareBands.Chain)",
+      "CESFisher.chain._proof_1 (HeterogeneousMajorizationSupplyShockWelfareBands.Chain)",
+      "CESFisher.changeQty (HeterogeneousMajorizationSupplyShockWelfareBands.Response)",
+      "CESFisher.countOn (HeterogeneousMajorizationSupplyShockWelfareBands.Active)",
+      "CESFisher.cross (HeterogeneousMajorizationSupplyShockWelfareBands.Coupling)",
+      "CESFisher.cut (HeterogeneousMajorizationSupplyShockWelfareBands.Deletion)",
+      "CESFisher.degree (HeterogeneousMajorizationSupplyShockWelfareBands.Chain)",
+      "CESFisher.demand (HeterogeneousMajorizationSupplyShockWelfareBands.Defs)",
+      "CESFisher.den (HeterogeneousMajorizationSupplyShockWelfareBands.Demand)",
+      "CESFisher.depth (HeterogeneousMajorizationSupplyShockWelfareBands.Chain)",
+      "CESFisher.descending (HeterogeneousMajorizationSupplyShockWelfareBands.Defs)",
+      "CESFisher.dropGood (HeterogeneousMajorizationSupplyShockWelfareBands.Deletion)",
+      "CESFisher.dual (HeterogeneousMajorizationSupplyShockWelfareBands.Clearing)",
+      "CESFisher.energy (HeterogeneousMajorizationSupplyShockWelfareBands.Energy)",
+      "CESFisher.first (HeterogeneousMajorizationSupplyShockWelfareBands.Rank)",
+      "CESFisher.fixedShock (HeterogeneousMajorizationSupplyShockWelfareBands.Defs)",
+      "CESFisher.flag (HeterogeneousMajorizationSupplyShockWelfareBands.RankedBounds)",
+      "CESFisher.intervals (HeterogeneousMajorizationSupplyShockWelfareBands.Interval)",
+      "CESFisher.jumps (HeterogeneousMajorizationSupplyShockWelfareBands.RankedBounds)",
+      "CESFisher.leaders (HeterogeneousMajorizationSupplyShockWelfareBands.Rank)",
+      "CESFisher.level (HeterogeneousMajorizationSupplyShockWelfareBands.Cascade)",
+      "CESFisher.link (HeterogeneousMajorizationSupplyShockWelfareBands.Coupling)",
+      "CESFisher.mass (HeterogeneousMajorizationSupplyShockWelfareBands.Energy)",
+      "CESFisher.order (HeterogeneousMajorizationSupplyShockWelfareBands.Cascade)",
+      "CESFisher.otherRatios (HeterogeneousMajorizationSupplyShockWelfareBands.Defs)",
+      "CESFisher.outcomes (HeterogeneousMajorizationSupplyShockWelfareBands.Defs)",
+      "CESFisher.path (HeterogeneousMajorizationSupplyShockWelfareBands.Paths)",
+      "CESFisher.positiveSet (HeterogeneousMajorizationSupplyShockWelfareBands.Variation)",
+      "CESFisher.prefixProduct (HeterogeneousMajorizationSupplyShockWelfareBands.Defs)",
+      "CESFisher.prefixes (HeterogeneousMajorizationSupplyShockWelfareBands.Sequence)",
+      "CESFisher.price (HeterogeneousMajorizationSupplyShockWelfareBands.Defs)",
+      "CESFisher.price._proof_1 (HeterogeneousMajorizationSupplyShockWelfareBands.Defs)",
+      "CESFisher.ratio (HeterogeneousMajorizationSupplyShockWelfareBands.Defs)",
+      "CESFisher.ratios (HeterogeneousMajorizationSupplyShockWelfareBands.Defs)",
+      "CESFisher.raw (HeterogeneousMajorizationSupplyShockWelfareBands.Telescope)",
+      "CESFisher.residual (HeterogeneousMajorizationSupplyShockWelfareBands.Balance)",
+      "CESFisher.response (HeterogeneousMajorizationSupplyShockWelfareBands.Response)",
+      "CESFisher.shockRatio (HeterogeneousMajorizationSupplyShockWelfareBands.Defs)",
+      "CESFisher.spend (HeterogeneousMajorizationSupplyShockWelfareBands.Flows)",
+      "CESFisher.subsetShock (HeterogeneousMajorizationSupplyShockWelfareBands.Defs)",
+      "CESFisher.topProduct (HeterogeneousMajorizationSupplyShockWelfareBands.Defs)",
+      "CESFisher.two (HeterogeneousMajorizationSupplyShockWelfareBands.TwoLevel)",
+      "CESFisher.utility (HeterogeneousMajorizationSupplyShockWelfareBands.Defs)",
+      "CESFisher.welfare (HeterogeneousMajorizationSupplyShockWelfareBands.Defs)",
+      "CESFisher.welfareElasticityRow (HeterogeneousMajorizationSupplyShockWelfareBands.Defs)"
+    ],
+    "verify_axiom_queries_count": 278
+  },
+  "kernel_fidelity": {
+    "binders": {
+      "CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability": 6,
+      "CESFisher.joint_sharpness": 11,
+      "CESFisher.market_foundations": 10,
+      "CESFisher.row_norm_and_attainment": 7,
+      "CESFisher.shock_family_bands": 7,
+      "CESFisher.uniform_scaling": 13
+    },
+    "definition_tests": {
+      "affirmative": [
+        "CESFisher.Sanity.band_yes",
+        "CESFisher.Sanity.box_shock_yes",
+        "CESFisher.Sanity.cascade_sum_yes",
+        "CESFisher.Sanity.cascade_yes",
+        "CESFisher.Sanity.clears_yes",
+        "CESFisher.Sanity.demand_yes",
+        "CESFisher.Sanity.descending_first",
+        "CESFisher.Sanity.descending_yes",
+        "CESFisher.Sanity.elasticity_yes",
+        "CESFisher.Sanity.fixed_shock_yes",
+        "CESFisher.Sanity.nonuniform_yes",
+        "CESFisher.Sanity.other_ratios_yes",
+        "CESFisher.Sanity.outcomes_yes",
+        "CESFisher.Sanity.positive_market_yes",
+        "CESFisher.Sanity.prefix_product_yes",
+        "CESFisher.Sanity.price_yes",
+        "CESFisher.Sanity.ratio_yes",
+        "CESFisher.Sanity.ratios_yes",
+        "CESFisher.Sanity.shock_parameters_nonvacuous",
+        "CESFisher.Sanity.shock_ratio_yes",
+        "CESFisher.Sanity.stable_yes",
+        "CESFisher.Sanity.strict_hlp_yes",
+        "CESFisher.Sanity.subset_shock_yes",
+        "CESFisher.Sanity.top_product_yes",
+        "CESFisher.Sanity.utility_yes",
+        "CESFisher.Sanity.welfare_yes"
+      ],
+      "negative": [
+        "CESFisher.Sanity.band_no",
+        "CESFisher.Sanity.box_shock_no",
+        "CESFisher.Sanity.cascade_no",
+        "CESFisher.Sanity.cascade_sum_no",
+        "CESFisher.Sanity.clears_no",
+        "CESFisher.Sanity.demand_no",
+        "CESFisher.Sanity.descending_no",
+        "CESFisher.Sanity.elasticity_no",
+        "CESFisher.Sanity.fixed_shock_no",
+        "CESFisher.Sanity.nonuniform_no",
+        "CESFisher.Sanity.other_ratios_no",
+        "CESFisher.Sanity.outcomes_no",
+        "CESFisher.Sanity.positive_market_no",
+        "CESFisher.Sanity.prefix_product_no",
+        "CESFisher.Sanity.price_no",
+        "CESFisher.Sanity.ratio_no",
+        "CESFisher.Sanity.ratios_no",
+        "CESFisher.Sanity.shock_ratio_no",
+        "CESFisher.Sanity.stable_no",
+        "CESFisher.Sanity.strict_hlp_no",
+        "CESFisher.Sanity.subset_shock_no",
+        "CESFisher.Sanity.top_product_no",
+        "CESFisher.Sanity.utility_no",
+        "CESFisher.Sanity.welfare_no"
+      ]
+    },
+    "domain_model_surface": [
+      "CESFisher.welfareElasticityRow",
+      "CESFisher.welfare",
+      "CESFisher.price",
+      "CESFisher.Clears",
+      "CESFisher.demand",
+      "CESFisher.utility",
+      "CESFisher.PositiveMarket",
+      "CESFisher.ratio",
+      "CESFisher.prefixProduct",
+      "CESFisher.topProduct",
+      "CESFisher.descending",
+      "CESFisher.boxShock",
+      "CESFisher.subsetShock",
+      "CESFisher.fixedShock",
+      "CESFisher.outcomes",
+      "CESFisher.ratios",
+      "CESFisher.shockRatio",
+      "CESFisher.Stable",
+      "CESFisher.StrictBand",
+      "CESFisher.NonUniformPos",
+      "CESFisher.cascadeVector",
+      "CESFisher.otherRatios",
+      "CESFisher.StrictHLPMajorized",
+      "CESFisher.cascadeSum"
+    ],
+    "errors": [],
+    "footguns": [
+      {
+        "declaration": "CESFisher.cascadeSum",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "file": "Challenge",
+        "kind": "nat_truncating_sub",
+        "line": null,
+        "source": "kernel"
+      },
+      {
+        "declaration": "CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
+        "source": "kernel"
+      },
+      {
+        "declaration": "CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "file": "Challenge",
+        "kind": "nat_truncating_sub",
+        "line": null,
+        "source": "kernel"
+      },
+      {
+        "declaration": "CESFisher.demand",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
+        "source": "kernel"
+      },
+      {
+        "declaration": "CESFisher.market_foundations",
+        "details": [
+          "Real.log"
+        ],
+        "file": "Challenge",
+        "kind": "junk_value_api",
+        "line": null,
+        "source": "kernel"
+      },
+      {
+        "declaration": "CESFisher.price",
+        "details": [
+          "Classical.epsilon"
+        ],
+        "file": "Challenge",
+        "kind": "junk_value_api",
+        "line": null,
+        "source": "kernel"
+      },
+      {
+        "declaration": "CESFisher.ratio",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
+        "source": "kernel"
+      },
+      {
+        "declaration": "CESFisher.shockRatio",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
+        "source": "kernel"
+      },
+      {
+        "declaration": "CESFisher.shock_family_bands",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
+        "source": "kernel"
+      },
+      {
+        "declaration": "CESFisher.shock_family_bands",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "file": "Challenge",
+        "kind": "nat_truncating_sub",
+        "line": null,
+        "source": "kernel"
+      },
+      {
+        "declaration": "CESFisher.utility",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "file": "Challenge",
+        "kind": "division_operator",
+        "line": null,
+        "source": "kernel"
+      },
+      {
+        "declaration": "CESFisher.welfareElasticityRow",
+        "details": [
+          "Real.log",
+          "deriv"
+        ],
+        "file": "Challenge",
+        "kind": "junk_value_api",
+        "line": null,
+        "source": "kernel"
+      }
+    ],
+    "nonvacuity": {
+      "CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability": "∃ (n : ℕ) (m : ℕ) (_ : 2 ≤ n) (_ : 2 ≤ m) (σ : Fin n → ℝ) (_ : ∀ (u : Fin n), 0 < σ u ∧ σ u < 1), True",
+      "CESFisher.joint_sharpness": "∃ (n : ℕ) (m : ℕ) (_ : 2 ≤ n) (_ : 2 ≤ m) (σ : Fin n → ℝ) (_ : ∀ (u : Fin n), 0 < σ u ∧ σ u < 1) (i : Fin n) (g : Fin m → ℝ) (_ : ∀ (j : Fin m), 0 < g j) (z : ℝ) (_ : z = ∏ t : Fin m, g ((Tuple.sort g) t) ^ CESFisher.cascadeVector n m σ i t ∨ z = ∏ t : Fin m, CESFisher.descending g t ^ CESFisher.cascadeVector n m σ i t), True",
+      "CESFisher.market_foundations": "∃ (n : ℕ) (m : ℕ) (_ : 2 ≤ n) (_ : 2 ≤ m) (σ : Fin n → ℝ) (_ : ∀ (u : Fin n), 0 < σ u ∧ σ u < 1) (B : Fin n → ℝ) (s : Fin m → ℝ) (a : Fin n → Fin m → ℝ) (_ : CESFisher.PositiveMarket B s a), True",
+      "CESFisher.row_norm_and_attainment": "∃ (n : ℕ) (m : ℕ) (_ : 2 ≤ n) (_ : 2 ≤ m) (σ : Fin n → ℝ) (_ : ∀ (u : Fin n), 0 < σ u ∧ σ u < 1) (i : Fin n), True",
+      "CESFisher.shock_family_bands": "∃ (n : ℕ) (m : ℕ) (_ : 2 ≤ n) (_ : 2 ≤ m) (σ : Fin n → ℝ) (_ : ∀ (u : Fin n), 0 < σ u ∧ σ u < 1) (i : Fin n), True",
+      "CESFisher.uniform_scaling": "∃ (n : ℕ) (m : ℕ) (_ : 2 ≤ n) (_ : 2 ≤ m) (σ : Fin n → ℝ) (_ : ∀ (u : Fin n), 0 < σ u ∧ σ u < 1) (i : Fin n) (B : Fin n → ℝ) (s : Fin m → ℝ) (a : Fin n → Fin m → ℝ) (_ : CESFisher.PositiveMarket B s a) (c : ℝ) (_ : 0 < c), True"
+    },
+    "ok": true,
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CESFisher.PositiveMarket"
+        ],
+        "name": "CESFisher.Sanity.market_foundations_nonvacuous",
+        "statement": "∃ (n : ℕ) (m : ℕ) (_ : 2 ≤ n) (_ : 2 ≤ m) (σ : Fin n → ℝ) (_ : ∀ (u : Fin n), 0 < σ u ∧ σ u < 1) (B : Fin n → ℝ) (s : Fin m → ℝ) (a : Fin n → Fin m → ℝ) (_ : CESFisher.PositiveMarket B s a), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CESFisher.Clears"
+        ],
+        "name": "CESFisher.Sanity.clears_yes",
+        "statement": "∀ (s : ℝ), 0 < s → CESFisher.Clears (fun (x : Fin 1) => 1) (fun (x : Fin 1) => s) (fun (x x_1 : Fin 1) => 1) (fun (x : Fin 1) => 1 / 2) fun (x : Fin 1) => s⁻¹"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CESFisher.subsetShock"
+        ],
+        "name": "CESFisher.Sanity.subset_shock_no",
+        "statement": "(fun (x : Fin 1) => 2) ∉ CESFisher.subsetShock 2 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CESFisher.PositiveMarket"
+        ],
+        "name": "CESFisher.Sanity.positive_market_yes",
+        "statement": "CESFisher.PositiveMarket (fun (x : Fin 2) => 1) (fun (x : Fin 2) => 1) fun (x x_1 : Fin 2) => 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CESFisher.StrictHLPMajorized"
+        ],
+        "name": "CESFisher.Sanity.strict_hlp_yes",
+        "statement": "CESFisher.StrictHLPMajorized (fun (j : Fin 2) => if j = 0 then 0 else 1) fun (j : Fin 2) => if j = 0 then -1 else 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CESFisher.PositiveMarket"
+        ],
+        "name": "CESFisher.Sanity.uniform_scaling_nonvacuous",
+        "statement": "∃ (n : ℕ) (m : ℕ) (_ : 2 ≤ n) (_ : 2 ≤ m) (σ : Fin n → ℝ) (_ : ∀ (u : Fin n), 0 < σ u ∧ σ u < 1) (i : Fin n) (B : Fin n → ℝ) (s : Fin m → ℝ) (a : Fin n → Fin m → ℝ) (_ : CESFisher.PositiveMarket B s a) (c : ℝ) (_ : 0 < c), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CESFisher.ratio"
+        ],
+        "name": "CESFisher.Sanity.ratio_no",
+        "statement": "CESFisher.ratio (1 / 4) ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CESFisher.cascadeVector"
+        ],
+        "name": "CESFisher.Sanity.cascade_no",
+        "statement": "CESFisher.cascadeVector 2 2 (fun (x : Fin 2) => 1 / 4) 0 0 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CESFisher.welfareElasticityRow"
+        ],
+        "name": "CESFisher.Sanity.elasticity_yes",
+        "statement": "CESFisher.welfareElasticityRow (fun (x : Fin 1) => 1) (fun (x : Fin 1) => 1) (fun (x x_1 : Fin 1) => 1) (fun (x : Fin 1) => 1 / 2) 0 0 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CESFisher.fixedShock"
+        ],
+        "name": "CESFisher.Sanity.fixed_shock_no",
+        "statement": "(fun (x : Fin 2) => 2) ∉ CESFisher.fixedShock 2 2 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CESFisher.demand"
+        ],
+        "name": "CESFisher.Sanity.demand_no",
+        "statement": "CESFisher.demand 1 (1 / 2) (fun (x : Fin 1) => 1) (fun (x : Fin 1) => 1) 0 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "CESFisher.Sanity.shock_family_bands_nonvacuous",
+        "statement": "∃ (n : ℕ) (m : ℕ) (_ : 2 ≤ n) (_ : 2 ≤ m) (σ : Fin n → ℝ) (_ : ∀ (u : Fin n), 0 < σ u ∧ σ u < 1) (i : Fin n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CESFisher.otherRatios"
+        ],
+        "name": "CESFisher.Sanity.other_ratios_no",
+        "statement": "CESFisher.otherRatios (fun (x : Fin 2) => 1 / 4) 0 0 ≠ 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CESFisher.boxShock"
+        ],
+        "name": "CESFisher.Sanity.box_shock_yes",
+        "statement": "(fun (x : Fin 2) => 2) ∈ CESFisher.boxShock 1 2 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CESFisher.outcomes",
+          "CESFisher.fixedShock"
+        ],
+        "name": "CESFisher.Sanity.outcomes_no",
+        "statement": "1 ∉ CESFisher.outcomes (fun (x : ℕ) => ∅) (CESFisher.fixedShock 1 2)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CESFisher.topProduct",
+          "CESFisher.otherRatios"
+        ],
+        "name": "CESFisher.Sanity.top_product_no",
+        "statement": "CESFisher.topProduct (CESFisher.otherRatios (fun (x : Fin 2) => 1 / 4) 0) 1 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CESFisher.ratios"
+        ],
+        "name": "CESFisher.Sanity.ratios_yes",
+        "statement": "2 ∈ CESFisher.ratios (fun (x : Fin 1) => 1 / 2) 0 {fun (x : Fin 1) => 2}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CESFisher.utility"
+        ],
+        "name": "CESFisher.Sanity.utility_yes",
+        "statement": "∀ (s : ℝ), 0 < s → (CESFisher.utility (1 / 2) (fun (x : Fin 1) => 1) fun (x : Fin 1) => s) = s"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CESFisher.shockRatio"
+        ],
+        "name": "CESFisher.Sanity.shock_ratio_no",
+        "statement": "(CESFisher.shockRatio (fun (x : Fin 1) => 1) (fun (x : Fin 1) => 1) (fun (x x_1 : Fin 1) => 1) (fun (x : Fin 1) => 1 / 2) 0 fun (x : Fin 1) => 2) ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CESFisher.subsetShock"
+        ],
+        "name": "CESFisher.Sanity.subset_shock_yes",
+        "statement": "(fun (j : Fin 2) => if j = 0 then 2 else 1) ∈ CESFisher.subsetShock 2 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CESFisher.welfare"
+        ],
+        "name": "CESFisher.Sanity.welfare_yes",
+        "statement": "∀ (s : ℝ), 0 < s → CESFisher.welfare (fun (x : Fin 1) => 1) (fun (x : Fin 1) => s) (fun (x x_1 : Fin 1) => 1) (fun (x : Fin 1) => 1 / 2) 0 = s"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CESFisher.fixedShock"
+        ],
+        "name": "CESFisher.Sanity.fixed_shock_yes",
+        "statement": "(fun (j : Fin 2) => if j = 0 then 2 else 1) ∈ CESFisher.fixedShock 1 2 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CESFisher.cascadeVector"
+        ],
+        "name": "CESFisher.Sanity.cascade_yes",
+        "statement": "CESFisher.cascadeVector 2 2 (fun (x : Fin 2) => 1 / 4) 0 0 = 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CESFisher.StrictBand"
+        ],
+        "name": "CESFisher.Sanity.band_yes",
+        "statement": "CESFisher.StrictBand (Set.Ioo 1 2) 1 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CESFisher.price"
+        ],
+        "name": "CESFisher.Sanity.price_no",
+        "statement": "CESFisher.price (fun (x : Fin 1) => 1) (fun (x : Fin 1) => 1) (fun (x x_1 : Fin 1) => 1) (fun (x : Fin 1) => 1 / 2) 0 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CESFisher.prefixProduct"
+        ],
+        "name": "CESFisher.Sanity.prefix_product_no",
+        "statement": "CESFisher.prefixProduct (fun (x : ℕ) => 1 / 4) 2 2 ≠ 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CESFisher.ratios"
+        ],
+        "name": "CESFisher.Sanity.ratios_no",
+        "statement": "2 ∉ CESFisher.ratios (fun (x : Fin 2) => 1 / 2) 0 ∅"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CESFisher.PositiveMarket"
+        ],
+        "name": "CESFisher.Sanity.positive_market_no",
+        "statement": "¬CESFisher.PositiveMarket (fun (x : Fin 2) => 1) (fun (x : Fin 2) => 0) fun (x x_1 : Fin 2) => 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CESFisher.StrictBand"
+        ],
+        "name": "CESFisher.Sanity.band_no",
+        "statement": "¬CESFisher.StrictBand (Set.Icc 1 2) 1 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CESFisher.topProduct",
+          "CESFisher.otherRatios"
+        ],
+        "name": "CESFisher.Sanity.top_product_yes",
+        "statement": "CESFisher.topProduct (CESFisher.otherRatios (fun (x : Fin 2) => 1 / 4) 0) 1 = 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "CESFisher.Sanity.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability_nonvacuous",
+        "statement": "∃ (n : ℕ) (m : ℕ) (_ : 2 ≤ n) (_ : 2 ≤ m) (σ : Fin n → ℝ) (_ : ∀ (u : Fin n), 0 < σ u ∧ σ u < 1), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CESFisher.descending"
+        ],
+        "name": "CESFisher.Sanity.descending_no",
+        "statement": "CESFisher.descending (fun (j : Fin 2) => if j = 0 then 0 else 1) 0 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CESFisher.ratio"
+        ],
+        "name": "CESFisher.Sanity.shock_parameters_nonvacuous",
+        "statement": "∃ (q : ℕ) (g : ℝ) (lo : ℝ) (hi : ℝ) (a : ℝ) (b : ℝ) (τ : ℕ → ℝ), 1 ≤ q ∧ q < 2 ∧ 1 < g ∧ 0 < lo ∧ lo ≤ hi ∧ hi < 1 ∧ 0 < a ∧ a < b ∧ ∀ (u : ℕ), 0 < τ u ∧ τ u < 1 ∧ CESFisher.ratio (τ u) < 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CESFisher.shockRatio"
+        ],
+        "name": "CESFisher.Sanity.shock_ratio_yes",
+        "statement": "(CESFisher.shockRatio (fun (x : Fin 1) => 1) (fun (x : Fin 1) => 1) (fun (x x_1 : Fin 1) => 1) (fun (x : Fin 1) => 1 / 2) 0 fun (x : Fin 1) => 2) = 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CESFisher.Stable"
+        ],
+        "name": "CESFisher.Sanity.stable_yes",
+        "statement": "CESFisher.Stable (Set.Icc 1 2)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CESFisher.NonUniformPos"
+        ],
+        "name": "CESFisher.Sanity.nonuniform_yes",
+        "statement": "CESFisher.NonUniformPos fun (j : Fin 2) => if j = 0 then 2 else 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CESFisher.otherRatios"
+        ],
+        "name": "CESFisher.Sanity.other_ratios_yes",
+        "statement": "CESFisher.otherRatios (fun (x : Fin 2) => 1 / 4) 0 1 = 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CESFisher.outcomes",
+          "CESFisher.fixedShock",
+          "CESFisher.shockRatio"
+        ],
+        "name": "CESFisher.Sanity.outcomes_yes",
+        "statement": "(CESFisher.shockRatio (fun (x : Fin 2) => 1) (fun (x : Fin 2) => 1) (fun (x x_1 : Fin 2) => 1) (fun (x : Fin 2) => 1 / 2) 0 fun (j : Fin 2) => if j = 0 then 2 else 1) ∈ CESFisher.outcomes (fun (x : ℕ) => {fun (x : Fin x) => 1 / 2}) (CESFisher.fixedShock 1 2)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CESFisher.cascadeVector",
+          "CESFisher.descending"
+        ],
+        "name": "CESFisher.Sanity.joint_sharpness_nonvacuous",
+        "statement": "∃ (n : ℕ) (m : ℕ) (_ : 2 ≤ n) (_ : 2 ≤ m) (σ : Fin n → ℝ) (_ : ∀ (u : Fin n), 0 < σ u ∧ σ u < 1) (i : Fin n) (g : Fin m → ℝ) (_ : ∀ (j : Fin m), 0 < g j) (z : ℝ) (_ : z = ∏ t : Fin m, g ((Tuple.sort g) t) ^ CESFisher.cascadeVector n m σ i t ∨ z = ∏ t : Fin m, CESFisher.descending g t ^ CESFisher.cascadeVector n m σ i t), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CESFisher.ratio"
+        ],
+        "name": "CESFisher.Sanity.ratio_yes",
+        "statement": "CESFisher.ratio (1 / 4) = 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CESFisher.prefixProduct"
+        ],
+        "name": "CESFisher.Sanity.prefix_product_yes",
+        "statement": "CESFisher.prefixProduct (fun (x : ℕ) => 1 / 4) 2 2 = 9"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "CESFisher.Sanity.row_norm_and_attainment_nonvacuous",
+        "statement": "∃ (n : ℕ) (m : ℕ) (_ : 2 ≤ n) (_ : 2 ≤ m) (σ : Fin n → ℝ) (_ : ∀ (u : Fin n), 0 < σ u ∧ σ u < 1) (i : Fin n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CESFisher.cascadeSum"
+        ],
+        "name": "CESFisher.Sanity.cascade_sum_yes",
+        "statement": "CESFisher.cascadeSum 2 (fun (x : Fin 2) => 1 / 4) 0 = 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CESFisher.Clears"
+        ],
+        "name": "CESFisher.Sanity.clears_no",
+        "statement": "¬CESFisher.Clears (fun (x : Fin 1) => 1) (fun (x : Fin 1) => 2) (fun (x x_1 : Fin 1) => 1) (fun (x : Fin 1) => 1 / 2) fun (x : Fin 1) => 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CESFisher.Stable"
+        ],
+        "name": "CESFisher.Sanity.stable_no",
+        "statement": "¬CESFisher.Stable (Set.Ioc 0 1)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CESFisher.price"
+        ],
+        "name": "CESFisher.Sanity.price_yes",
+        "statement": "∀ (s : ℝ), 0 < s → (CESFisher.price (fun (x : Fin 1) => 1) (fun (x : Fin 1) => s) (fun (x x_1 : Fin 1) => 1) fun (x : Fin 1) => 1 / 2) = fun (x : Fin 1) => s⁻¹"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CESFisher.boxShock"
+        ],
+        "name": "CESFisher.Sanity.box_shock_no",
+        "statement": "(fun (x : Fin 2) => 0) ∉ CESFisher.boxShock 1 2 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CESFisher.demand"
+        ],
+        "name": "CESFisher.Sanity.demand_yes",
+        "statement": "∀ (p : Fin 1 → ℝ), 0 < p 0 → CESFisher.demand 1 (1 / 2) (fun (x : Fin 1) => 1) p 0 = (p 0)⁻¹"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CESFisher.cascadeSum"
+        ],
+        "name": "CESFisher.Sanity.cascade_sum_no",
+        "statement": "CESFisher.cascadeSum 2 (fun (x : Fin 2) => 1 / 4) 0 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CESFisher.descending"
+        ],
+        "name": "CESFisher.Sanity.descending_yes",
+        "statement": "∀ (v : Fin 2 → ℝ), v 0 ≤ v 1 → CESFisher.descending v 0 = v 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CESFisher.StrictHLPMajorized"
+        ],
+        "name": "CESFisher.Sanity.strict_hlp_no",
+        "statement": "¬CESFisher.StrictHLPMajorized (fun (x : Fin 2) => 1 / 2) fun (x : Fin 2) => 1 / 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CESFisher.welfare"
+        ],
+        "name": "CESFisher.Sanity.welfare_no",
+        "statement": "CESFisher.welfare (fun (x : Fin 1) => 1) (fun (x : Fin 1) => 1) (fun (x x_1 : Fin 1) => 1) (fun (x : Fin 1) => 1 / 2) 0 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CESFisher.utility"
+        ],
+        "name": "CESFisher.Sanity.utility_no",
+        "statement": "(CESFisher.utility (1 / 2) (fun (x : Fin 2) => 1) fun (x : Fin 2) => 0) ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "CESFisher.descending"
+        ],
+        "name": "CESFisher.Sanity.descending_first",
+        "statement": "∀ (v : Fin 2 → ℝ), v 1 ≤ v 0 → CESFisher.descending v 0 = v 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CESFisher.NonUniformPos"
+        ],
+        "name": "CESFisher.Sanity.nonuniform_no",
+        "statement": "¬CESFisher.NonUniformPos fun (x : Fin 2) => 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "CESFisher.welfareElasticityRow"
+        ],
+        "name": "CESFisher.Sanity.elasticity_no",
+        "statement": "CESFisher.welfareElasticityRow (fun (x : Fin 1) => 1) (fun (x : Fin 1) => 1) (fun (x x_1 : Fin 1) => 1) (fun (x : Fin 1) => 1 / 2) 0 0 ≠ 0"
+      }
+    ],
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability": "f29740fc24b7169de3b360a33f14aefc38f0e881ef60a951d90fc071b739c833",
+      "CESFisher.joint_sharpness": "41c67d0777e42a935065fe30a0d6903b0b379d58710ee30aa3531bf1af5f8d60",
+      "CESFisher.market_foundations": "53fe6e273ecfce5674077ee4cd47734714e049c1065944f37298fa7b597ec165",
+      "CESFisher.row_norm_and_attainment": "f441464b231b5f3352244fe1b34c0120fd3f7ec62f52358f5b03868cbec06e48",
+      "CESFisher.shock_family_bands": "cdae4d1d8721958ac6cff85ee027107e6cc0a66cd3c2c69b3b0899ed4e01cc47",
+      "CESFisher.uniform_scaling": "25fbfff39298ddebe5a1dd589b3747344f5b599d3676fc1dfde56555cc12d980"
+    },
+    "statements": {
+      "CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability": "∀ (n m : ℕ),\n  2 ≤ n →\n    2 ≤ m →\n      ∀ (σ : Fin n → ℝ),\n        (∀ (u : Fin n), 0 < σ u ∧ σ u < 1) →\n          (∀ (B : Fin n → ℝ) (s : Fin m → ℝ) (a : Fin n → Fin m → ℝ) (i : Fin n), (∀ (u : Fin n), 0 < B u) → (∀ (j : Fin m), 0 < s j) → (∀ (u : Fin n) (j : Fin m), 0 < a u j) → CESFisher.StrictHLPMajorized (CESFisher.welfareElasticityRow B s a σ i) (CESFisher.cascadeVector n m σ i)) ∧\n            (∀ (i : Fin n) (τ : Fin n → ℝ), (∀ (u : Fin n), u ≠ i → τ u = σ u) → CESFisher.cascadeVector n m τ i = CESFisher.cascadeVector n m σ i) ∧\n              (∀ (g : Fin m → ℝ) (i : Fin n), CESFisher.NonUniformPos g → CESFisher.StrictBand (CESFisher.ratios σ i {g}) (∏ t : Fin m, g ((Tuple.sort g) t) ^ CESFisher.cascadeVector n m σ i t) (∏ t : Fin m, CESFisher.descending g t ^ CESFisher.cascadeVector n m σ i t)) ∧\n                (∀ (lo hi : ℝ),\n                    0 < lo →\n                      lo ≤ hi →\n                        hi < 1 →\n                          have profiles := fun (d : ℕ) => {τ : Fin d → ℝ | ∀ (u : Fin d), lo ≤ τ u ∧ τ u ≤ hi};\n                          (∀ (q : ℕ) (g : ℝ), 1 ≤ q → 1 < g → (CESFisher.Stable (CESFisher.outcomes profiles (CESFisher.fixedShock q g)) ↔ 1 / 2 ≤ lo)) ∧ (∀ (g : ℝ), 1 < g → (CESFisher.Stable (CESFisher.outcomes profiles (CESFisher.subsetShock g)) ↔ 1 / 2 < lo)) ∧ ∀ (a b : ℝ), 0 < a → a < b → (CESFisher.Stable (CESFisher.outcomes profiles (CESFisher.boxShock a b)) ↔ 1 / 2 < lo)) ∧\n                  ∀ (τ : ℕ → ℝ),\n                    (∀ (u : ℕ), 0 < τ u ∧ τ u < 1) →\n                      have profiles := fun (d : ℕ) => {fun (u : Fin d) => τ ↑u};\n                      have productsBounded := ∃ (K : ℝ), ∀ (d : ℕ), 2 ≤ d → ∀ (t : ℕ), 1 ≤ t → t < d → CESFisher.prefixProduct τ d t ≤ K;\n                      have sumsBounded := ∃ (K : ℝ), ∀ (d : ℕ), 2 ≤ d → ∑ t ∈ Finset.range (d - 1), CESFisher.prefixProduct τ d (t + 1) ≤ K;\n                      (∀ (q : ℕ) (g : ℝ), 1 ≤ q → 1 < g → (CESFisher.Stable (CESFisher.outcomes profiles (CESFisher.fixedShock q g)) ↔ productsBounded)) ∧ (productsBounded ↔ (∃ (R : ℝ), ∀ (u : ℕ), CESFisher.ratio (τ u) ≤ R) ∧ ∃ (K : ℝ), ∀ (F : Finset ℕ), (∀ u ∈ F, τ u < 1 / 2) → ∏ u ∈ F, CESFisher.ratio (τ u) ≤ K) ∧ (∀ (g : ℝ), 1 < g → (CESFisher.Stable (CESFisher.outcomes profiles (CESFisher.subsetShock g)) ↔ sumsBounded)) ∧ (∀ (a b : ℝ), 0 < a → a < b → (CESFisher.Stable (CESFisher.outcomes profiles (CESFisher.boxShock a b)) ↔ sumsBounded)) ∧ ((∃ θ < 1, ∀ᶠ (u : ℕ) in Filter.atTop, CESFisher.ratio (τ u) ≤ θ) → sumsBounded)",
+      "CESFisher.joint_sharpness": "∀ (n m : ℕ), 2 ≤ n → 2 ≤ m → ∀ (σ : Fin n → ℝ), (∀ (u : Fin n), 0 < σ u ∧ σ u < 1) → ∀ (i : Fin n) (g : Fin m → ℝ), (∀ (j : Fin m), 0 < g j) → ∀ (z : ℝ), z = ∏ t : Fin m, g ((Tuple.sort g) t) ^ CESFisher.cascadeVector n m σ i t ∨ z = ∏ t : Fin m, CESFisher.descending g t ^ CESFisher.cascadeVector n m σ i t → ∃ (B : ℕ → Fin n → ℝ) (s : ℕ → Fin m → ℝ) (a : ℕ → Fin n → Fin m → ℝ), (∀ (v : ℕ), CESFisher.PositiveMarket (B v) (s v) (a v)) ∧ Filter.Tendsto (fun (v : ℕ) => CESFisher.descending (CESFisher.welfareElasticityRow (B v) (s v) (a v) σ i)) Filter.atTop (nhds (CESFisher.cascadeVector n m σ i)) ∧ Filter.Tendsto (fun (v : ℕ) => CESFisher.shockRatio (B v) (s v) (a v) σ i g) Filter.atTop (nhds z)",
+      "CESFisher.market_foundations": "∀ (n m : ℕ),\n  2 ≤ n →\n    2 ≤ m →\n      ∀ (σ : Fin n → ℝ),\n        (∀ (u : Fin n), 0 < σ u ∧ σ u < 1) →\n          ∀ (B : Fin n → ℝ) (s : Fin m → ℝ) (a : Fin n → Fin m → ℝ),\n            CESFisher.PositiveMarket B s a →\n              (∀ (p : Fin m → ℝ),\n                  (∀ (j : Fin m), 0 < p j) →\n                    ∀ (i : Fin n),\n                      have x := CESFisher.demand (B i) (σ i) (a i) p;\n                      (∀ (j : Fin m), 0 < x j) ∧ ∑ j : Fin m, p j * x j = B i ∧ ∀ (y : Fin m → ℝ), (∀ (j : Fin m), 0 ≤ y j) → ∑ j : Fin m, p j * y j ≤ B i → y ≠ x → CESFisher.utility (σ i) (a i) y < CESFisher.utility (σ i) (a i) x) ∧\n                CESFisher.Clears B s a σ (CESFisher.price B s a σ) ∧ (∀ (p : Fin m → ℝ), CESFisher.Clears B s a σ p → p = CESFisher.price B s a σ) ∧ ContDiffAt ℝ (↑⊤) (fun (z : Fin m → ℝ) => CESFisher.price B z a σ) s ∧ ∀ (i : Fin n), 0 < CESFisher.welfare B s a σ i ∧ ∀ (j : Fin m), HasDerivAt (fun (t : ℝ) => Real.log (CESFisher.welfare B (fun (l : Fin m) => if l = j then s l * Real.exp t else s l) a σ i)) (CESFisher.welfareElasticityRow B s a σ i j) 0",
+      "CESFisher.row_norm_and_attainment": "∀ (n m : ℕ), 2 ≤ n → 2 ≤ m → ∀ (σ : Fin n → ℝ), (∀ (u : Fin n), 0 < σ u ∧ σ u < 1) → ∀ (i : Fin n), (∀ (B : Fin n → ℝ) (s : Fin m → ℝ) (a : Fin n → Fin m → ℝ), CESFisher.PositiveMarket B s a → ∑ j : Fin m, |CESFisher.welfareElasticityRow B s a σ i j| < 1 + 2 * CESFisher.cascadeSum m σ i) ∧ IsLUB {x : ℝ | ∃ (B : Fin n → ℝ) (s : Fin m → ℝ) (a : Fin n → Fin m → ℝ), CESFisher.PositiveMarket B s a ∧ x = ∑ j : Fin m, |CESFisher.welfareElasticityRow B s a σ i j|} (1 + 2 * CESFisher.cascadeSum m σ i) ∧ ∃ (B : ℕ → Fin n → ℝ) (s : ℕ → Fin m → ℝ) (a : ℕ → Fin n → Fin m → ℝ), (∀ (v : ℕ), CESFisher.PositiveMarket (B v) (s v) (a v)) ∧ Filter.Tendsto (fun (v : ℕ) => CESFisher.descending (CESFisher.welfareElasticityRow (B v) (s v) (a v) σ i)) Filter.atTop (nhds (CESFisher.cascadeVector n m σ i))",
+      "CESFisher.shock_family_bands": "∀ (n m : ℕ), 2 ≤ n → 2 ≤ m → ∀ (σ : Fin n → ℝ), (∀ (u : Fin n), 0 < σ u ∧ σ u < 1) → ∀ (i : Fin n), (∀ (q : ℕ) (g : ℝ), 1 ≤ q → q < m → 1 < g → CESFisher.StrictBand (CESFisher.ratios σ i (CESFisher.fixedShock q g m)) (g ^ ∑ j : Fin m with m - q ≤ ↑j, CESFisher.cascadeVector n m σ i j) (g ^ ∑ j : Fin m with ↑j < q, CESFisher.cascadeVector n m σ i j)) ∧ (∀ (g : ℝ), 1 < g → CESFisher.StrictBand (CESFisher.ratios σ i (CESFisher.subsetShock g m)) (g ^ (-CESFisher.cascadeSum m σ i)) (g ^ (1 + CESFisher.cascadeSum m σ i))) ∧ ∀ (a b : ℝ), 0 < a → a < b → CESFisher.StrictBand (CESFisher.ratios σ i (CESFisher.boxShock a b m)) (a * (b / a) ^ (-CESFisher.cascadeSum m σ i)) (b * (b / a) ^ CESFisher.cascadeSum m σ i)",
+      "CESFisher.uniform_scaling": "∀ (n m : ℕ),\n  2 ≤ n →\n    2 ≤ m →\n      ∀ (σ : Fin n → ℝ),\n        (∀ (u : Fin n), 0 < σ u ∧ σ u < 1) →\n          ∀ (i : Fin n) (B : Fin n → ℝ) (s : Fin m → ℝ) (a : Fin n → Fin m → ℝ),\n            CESFisher.PositiveMarket B s a →\n              ∀ (c : ℝ),\n                0 < c →\n                  have g := fun (x : Fin m) => c;\n                  CESFisher.shockRatio B s a σ i g = c ∧ ∏ t : Fin m, g ((Tuple.sort g) t) ^ CESFisher.cascadeVector n m σ i t = c ∧ ∏ t : Fin m, CESFisher.descending g t ^ CESFisher.cascadeVector n m σ i t = c"
+    },
+    "surface": [
+      "CESFisher.welfareElasticityRow",
+      "CESFisher.welfare",
+      "CESFisher.price",
+      "CESFisher.Clears",
+      "CESFisher.demand",
+      "CESFisher.utility",
+      "CESFisher.PositiveMarket",
+      "CESFisher.ratio",
+      "CESFisher.prefixProduct",
+      "CESFisher.topProduct",
+      "CESFisher.descending",
+      "CESFisher.boxShock",
+      "CESFisher.subsetShock",
+      "CESFisher.fixedShock",
+      "CESFisher.outcomes",
+      "CESFisher.ratios",
+      "CESFisher.shockRatio",
+      "CESFisher.Stable",
+      "CESFisher.StrictBand",
+      "CESFisher.NonUniformPos",
+      "CESFisher.cascadeVector",
+      "CESFisher.otherRatios",
+      "CESFisher.StrictHLPMajorized",
+      "CESFisher.cascadeSum"
+    ],
+    "witness_coverage": {
+      "CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability": "required",
+      "CESFisher.joint_sharpness": "required",
+      "CESFisher.market_foundations": "required",
+      "CESFisher.row_norm_and_attainment": "required",
+      "CESFisher.shock_family_bands": "required",
+      "CESFisher.uniform_scaling": "required"
+    },
+    "witnesses": {
+      "CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability": [
+        "CESFisher.Sanity.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability_nonvacuous"
+      ],
+      "CESFisher.joint_sharpness": [
+        "CESFisher.Sanity.joint_sharpness_nonvacuous"
+      ],
+      "CESFisher.market_foundations": [
+        "CESFisher.Sanity.market_foundations_nonvacuous"
+      ],
+      "CESFisher.row_norm_and_attainment": [
+        "CESFisher.Sanity.row_norm_and_attainment_nonvacuous",
+        "CESFisher.Sanity.shock_family_bands_nonvacuous"
+      ],
+      "CESFisher.shock_family_bands": [
+        "CESFisher.Sanity.row_norm_and_attainment_nonvacuous",
+        "CESFisher.Sanity.shock_family_bands_nonvacuous"
+      ],
+      "CESFisher.uniform_scaling": [
+        "CESFisher.Sanity.uniform_scaling_nonvacuous"
+      ]
+    }
+  }
+}

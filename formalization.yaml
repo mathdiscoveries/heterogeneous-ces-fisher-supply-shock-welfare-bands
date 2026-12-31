@@ -1,0 +1,281 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Heterogeneous CES Fisher Supply-Shock Welfare Bands"
+  description: "For at least two buyers and two goods, positive budgets, supplies and weights, and buyer elasticities strictly between zero and one, the Lean library proves strict majorization of each supply welfare-elasticity row by a cascade depending only on the other elasticities. It gives sharp welfare bands for positive supply multipliers and characterizes size-uniform stability for interval profiles and prefixes of infinite profiles. Generated and checked by AI systems. No human mathematician has yet refereed the proof. See https://mathdiscoveries.org/results/heterogeneous-ces-fisher-supply-shock-welfare-bands"
+  authors: ["Tyler B. Hughes"]
+  license: "Apache-2.0"
+  responsible_maintainers: ["Tyler B. Hughes"]
+
+classification:
+  arxiv: ["econ.TH", "cs.GT"]
+  msc2020: ["91B50", "26D15"]
+
+sources:
+  - title: "Heterogeneous CES Fisher Supply-Shock Welfare Bands"
+    authors: ["Tyler B. Hughes"]
+    id: "https://doi.org/10.5281/zenodo.25819050"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.25819050"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion paper. The library includes demand and equilibrium foundations and the joint limiting construction. Companion page: https://mathdiscoveries.org/results/heterogeneous-ces-fisher-supply-shock-welfare-bands."
+  - title: "Tracing Equilibrium in Dynamic Markets via Distributed Adaptation"
+    authors: ["Yun Kuen Cheung", "Martin Hoefer", "Paresh Nakhe"]
+    type: paper
+    id: "https://arxiv.org/abs/1804.08017"
+    location: "arXiv:1804.08017"
+    relationship: independently-proves
+    author_endorsement: n/a
+    note: "Price adjustment in Fisher markets with CES utilities when supplies, budgets and utilities change over time. A remark in Section 3 states as well known that all prices rise by the factor 1/c if all supplies are multiplied by c < 1. The library proves this step itself, in price_scale for every c > 0, and derives uniform_scaling from it."
+  - title: "Bounding High Dimensional Comparative Statics"
+    authors: ["Jordan J. Norris"]
+    id: "https://www.qmul.ac.uk/sef/media/econ/events/Bounding-High-Dimensional-Comparative-Statics_compressed.pdf"
+    type: paper
+    location: "Working paper, New York University Abu Dhabi, June 2025"
+    relationship: background
+    author_endorsement: n/a
+    note: "Sharp bounds for comparative statics under diagonal dominance. If all elasticities have a fixed common lower bound strictly above one half, diagonal dominance gives bounds independent of market size. The proofs here do not use it."
+  - title: "Aggregation of Utility Functions"
+    authors: ["Edmund Eisenberg"]
+    type: paper
+    id: "https://doi.org/10.1287/mnsc.7.4.337"
+    location: "Management Science 7(4), 1961, 337–350"
+    relationship: background
+    author_endorsement: n/a
+    note: "Uniqueness of equilibrium satisfactions for homogeneous utilities under the usual regularity conditions. Only the abstract was read. The library proves existence and uniqueness of the clearing prices directly."
+  - title: "Tatonnement in Ongoing Markets of Complementary Goods"
+    authors:
+      - "Yun Kuen Cheung"
+      - "Richard Cole"
+      - "Ashish Rastogi"
+    id: "arXiv:1211.2268"
+    type: paper
+    location: "https://arxiv.org/abs/1211.2268"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Convergence of price adjustment in ongoing markets, for CES utilities with elasticity above one half and at most one."
+  - title: "Convergence of Tâtonnement in Fisher Markets"
+    authors:
+      - "Noa Avigdor-Elgrabli"
+      - "Yuval Rabani"
+      - "Gala Yadgar"
+    id: "arXiv:1401.6637"
+    type: paper
+    location: "https://arxiv.org/abs/1401.6637"
+    relationship: adapts
+    author_endorsement: not-contacted
+    note: "Convergence of price adjustment. The paper displays the Hessian of the dual objective function for nested utilities with one common CES parameter. The same calculation gives it for different parameters. The row sum, uniform scaling, the bounds for min(n,m) = 2, stability for a fixed number of shocked goods if all elasticities are at least one half, and stability for all proper subsets and for bounded shocks if they are at least some number above one half, can be derived from this version with extra arguments, which the paper does not give. The written proof makes the calculation for different parameters, one for each buyer, and CES utilities without nesting. The library does not state the Hessian. In a positive market with elasticities in (0,1), dual_deriv gives the partial derivatives of the dual objective function at positive prices, and aggregate_deriv gives the derivative of aggregate demand there in a given direction, which is minus the Hessian applied to that direction. market_foundations uses both. The library assumes no result of the paper. It has its own proofs of row_unit, of uniform_scaling and of the bands and stability criteria in its compared theorems."
+  - title: "Dividing goods or bads under additive utilities"
+    authors:
+      - "Anna Bogomolnaia"
+      - "Herve Moulin"
+      - "Fedor Sandomirskiy"
+      - "Elena Yanovskaya"
+    id: "arXiv:1608.01540"
+    type: paper
+    location: "https://arxiv.org/abs/1608.01540"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "If common goods are divided by the competitive rule under additive utilities, no agent loses when the goods grow."
+  - title: "Dynamics of Distributed Updating in Fisher Markets"
+    authors:
+      - "Yun Kuen Cheung"
+      - "Richard Cole"
+      - "Yixin Tao"
+    id: "arXiv:1806.04746"
+    type: paper
+    location: "https://arxiv.org/abs/1806.04746"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Rates of convergence of damped proportional response for CES utilities, linear if no buyer has a linear or Leontief utility."
+  - title: "Recent Advances on Uniqueness of Competitive Equilibrium"
+    authors:
+      - "Alexis Akira Toda"
+      - "Kieran James Walsh"
+    id: "arXiv:2402.00998"
+    type: paper
+    location: "https://arxiv.org/abs/2402.00998"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Survey on uniqueness of equilibrium. Source for a result of Chipman with the threshold one half."
+  - title: "Hilbert Elasticity"
+    authors:
+      - "Zhigang Cao"
+      - "Sijie Wang"
+    id: "arXiv:2612.40982"
+    type: paper
+    location: "https://arxiv.org/abs/2612.40982"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "A sufficient condition for uniqueness and convergence in CES exchange economies with a common elasticity σ and a positive taste matrix B (Proposition 2). With proportional endowments it is σ > τ(B)²/(1 + τ(B)²), where τ(B) < 1 is the Birkhoff contraction coefficient of B. Every σ above one half satisfies it for all positive tastes. For a fixed positive taste matrix the cutoff is smaller than one half."
+  - title: "Intersectoral demand linkages: Good shocks, bad outcomes?"
+    authors:
+      - "Kristian Behrens"
+      - "Sergei Kichko"
+      - "Philip Ushchev"
+    id: "doi:10.1016/j.jinteco.2026.104226"
+    type: paper
+    location: "https://doi.org/10.1016/j.jinteco.2026.104226"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Welfare effects of a positive sectoral shock with monopolistic competition. Only the abstract was read."
+  - title: "On the Equilibrium Properties of Spatial Models"
+    authors: ["Treb Allen", "Costas Arkolakis", "Xiangliang Li"]
+    id: "https://doi.org/10.1257/aeri.20230495"
+    type: paper
+    location: "American Economic Review: Insights 6(4), 2024, 472–489"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Uniqueness of the solution of a class of spatial models by a spectral radius. The author version of January 2024 was read."
+  - title: "Comparative-Static Heuristics in Spatial Models"
+    authors: ["Mark Bamba"]
+    id: "https://markbamba.github.io/files/Heuristics.pdf"
+    type: paper
+    location: "Working paper, November 2025"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Compares direct and indirect effects in spatial models by a spectral radius and matrix norms."
+  - title: "Common Property Resources: Can Everyone Benefit from Growth?"
+    authors: ["Herve Moulin"]
+    id: "https://hdl.handle.net/10535/5752"
+    type: paper
+    location: "Paper presented at the International Conference on Game Theory and Applications, Columbus, Ohio, June 1987"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Examples in which an agent loses when resources grow."
+  - title: "Can Everyone Benefit from Growth? Three Difficulties"
+    authors: ["Herve Moulin", "William Thomson"]
+    id: "https://www.sas.rochester.edu/eco/rcer/papers/rcer_87.pdf"
+    type: paper
+    location: "Rochester Center for Economic Research, Working Paper 87, May 1987"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "For some convex homothetic preferences, Pareto optimality, resource monotonicity and individual rationality from equal division are incompatible."
+  - title: "Can everyone benefit from growth? Two difficulties"
+    authors: ["Herve Moulin", "William Thomson"]
+    id: "https://doi.org/10.1016/0304-4068(88)90016-X"
+    type: paper
+    location: "Journal of Mathematical Economics 17(4), 1988, 339–345"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Article version of the working paper. Only the abstract was read."
+  - title: "A note on Gale's example"
+    authors: ["Robert J. Aumann", "Bezalel Peleg"]
+    id: "https://doi.org/10.1016/0304-4068(74)90012-3"
+    type: paper
+    location: "Journal of Mathematical Economics 1, 1974, 209–211"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "A trader in an exchange economy gains by discarding a part of the own endowment."
+  - title: "Eisenberg-Gale markets: Algorithms and game-theoretic properties"
+    authors: ["Kamal Jain", "Vijay V. Vazirani"]
+    id: "https://doi.org/10.1016/j.geb.2008.11.011"
+    type: paper
+    location: "Games and Economic Behavior 70, 2010, 84–106"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "The class of markets to which the Fisher markets here belong. Only the abstract was read."
+  - title: "Can everyone benefit from innovation?"
+    authors: ["Christopher P. Chambers", "Takashi Hayashi"]
+    id: "https://doi.org/10.1016/j.jmateco.2020.02.001"
+    type: paper
+    location: "Journal of Mathematical Economics 88, 2020, 187–191"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Impossibility results on gains from technical progress for everyone. Only the abstract was read."
+  - title: "Inverses of symmetric, diagonally dominant positive matrices and applications"
+    authors:
+      - "Christopher J. Hillar"
+      - "Shaowei Lin"
+      - "Andre Wibisono"
+    id: "arXiv:1203.6812"
+    type: paper
+    location: "https://arxiv.org/abs/1203.6812"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Quotes the classical bound of Varah (1975) for the inverse of a strictly diagonally dominant matrix and sharpens it for symmetric matrices with positive entries bounded below. The classical bound gives another route to bounds that do not depend on the size of the market if all elasticities are at least some number above one half. The proofs here do not use it."
+  - title: "Tâtonnement in Homothetic Fisher Markets"
+    authors:
+      - "Denizalp Goktas"
+      - "Jiayi Zhao"
+      - "Amy Greenwald"
+    id: "arXiv:2306.04890"
+    type: paper
+    location: "https://arxiv.org/abs/2306.04890"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Convergence of price adjustment, described by the elasticity of the Hicksian demand."
+  - title: "Fisher Meets Lindahl: A Unified Duality Framework for Market Equilibrium"
+    authors:
+      - "Yixin Tao"
+      - "Weiqiang Zheng"
+    id: "arXiv:2511.04572"
+    type: paper
+    location: "https://arxiv.org/abs/2511.04572"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Extends proportional response dynamics to markets with total complements utilities. Only the abstract was read."
+
+lean:
+  version: "leanprover/lean4:v4.35.0"
+  mathlib_version: "v4.35.0"
+  target: "HeterogeneousMajorizationSupplyShockWelfareBands"
+  challenge_file: "Challenge.lean"
+  solution_file: "Solution.lean"
+  comparator_config: "comparator.json"
+  verify_file: "HeterogeneousMajorizationSupplyShockWelfareBands/Verify.lean"
+  sanity_file: "HeterogeneousMajorizationSupplyShockWelfareBands/Sanity.lean"
+
+verification:
+  status: "verified"
+  compared_theorems: 6
+  exact_claims: 10
+  total_claims: 10
+  sorry_count: 0
+  native_decide_count: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  human_refereed: false
+  disclosure: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+
+related_formalizations: []
+
+status:
+  scope: "All six compared statements under their stated hypotheses."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "Lean 4 and Mathlib"
+      tool_setup: "Lake elaboration and Lean kernel checking with declaration-specific axiom queries."
+      prompting_notes: "Formalize the market statements and prove them under the stated mathematical assumptions."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "The proof uses scalar energy inequalities, a positive rectangular chain, and the mean value theorem. The infinite product condition uses bounded finite subproducts."
+
+review:
+  status: unchecked
+  reviewers: []
+
+alignment:
+  namespace: "CESFisher"
+  theorems:
+    - name: "market_foundations"
+      informal: "For n,m ≥ 2, elasticities in (0,1) and positive budgets, supplies and weights, demand at positive prices uniquely maximizes utility. Clearing prices exist uniquely and vary smoothly with supply. Welfare is positive and the log derivatives exist."
+    - name: "ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability"
+      informal: "For n,m ≥ 2 and elasticities in (0,1), positive markets have strict row majorization by an own-elasticity-independent cascade and sharp strict bands for nonconstant positive shocks. The statement includes interval and sequence stability criteria."
+    - name: "row_norm_and_attainment"
+      informal: "For n,m ≥ 2 and elasticities in (0,1), over positive markets the row norm has the stated unattained supremum and the sorted row approaches the cascade along one sequence for the chosen buyer."
+    - name: "uniform_scaling"
+      informal: "For n,m ≥ 2, elasticities in (0,1) and positive market data, a constant positive multiplier equals the welfare ratio and both ordered products."
+    - name: "joint_sharpness"
+      informal: "For n,m ≥ 2, elasticities in (0,1), a fixed buyer and positive shock, each endpoint admits a sequence of positive markets approaching it and the sorted cascade simultaneously."
+    - name: "shock_family_bands"
+      informal: "For n,m ≥ 2, elasticities in (0,1) and a fixed buyer, sharp strict bounds over positive markets cover shocks by a fixed factor above one on subsets of size q (1 ≤ q < m) or on arbitrary nonempty proper subsets, and shocks in positive boxes with distinct endpoints."

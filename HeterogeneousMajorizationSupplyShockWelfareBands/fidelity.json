@@ -1,0 +1,435 @@
+{
+  "schema_version": 2,
+  "discipline": "econ-finance",
+  "sources_sha256": "645411201252747372a5ae0e4dd09d8e9d5a71b3dc6c4b7950d128092de96eb7",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "scope": {
+    "axiom_reports": 278,
+    "compared_theorems": 6,
+    "supporting": 272,
+    "note": "HeterogeneousMajorizationSupplyShockWelfareBands/Verify.lean runs #print axioms on 278 declarations: the 6 library theorems that prove the statements compared in Challenge.lean and 272 other declarations. Verify.lean queries no other declaration, and a program wrote these counts from Lean's own list after the audit."
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "label": "Market and welfare conclusions",
+      "is_main": true,
+      "informal_statement": "> In a Fisher market (fixed-budget buyers sharing divisible goods at clearing prices) with heterogeneous complementary CES utilities (0 < sigma_i < 1), each buyer's supply welfare-elasticity row is strictly majorized by an explicit cascade vector independent of their own elasticity. This gives exact, sharp multi-good supply-shock welfare bands and classifies size-uniform stability via products and sums of r_u = (1 - sigma_u)/sigma_u, separating sigma_min >= 1/2 from > 1/2.\n>\n> Every buyer's supply welfare-elasticity vector in a heterogeneous complementary CES Fisher market is strictly majorized by an explicit other-buyer cascade vector independent of that buyer's own elasticity, yielding [...] sharp multi-good supply-shock welfare bands and exact product and sum criteria for size-uniform stability. [Theorem context: For n,m ≥ 2 and elasticities in (0,1), positive markets have strict row majorization by an own-elasticity-independent cascade and sharp strict bands for nonconstant positive shocks. The statement includes interval and sequence stability criteria.]",
+      "lean_theorem": "CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability",
+      "lean_statement_sha256": "f29740fc24b7169de3b360a33f14aefc38f0e881ef60a951d90fc071b739c833",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "CESFisher.Sanity.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability_nonvacuous",
+      "justification": "CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability proves all overview conclusions quoted in C1 over all n ≥ 2, m ≥ 2, and σ ∈ (0, 1)^n: strict Hardy–Littlewood–Pólya majorization (CESFisher.StrictHLPMajorized) of CESFisher.welfareElasticityRow by CESFisher.cascadeVector, independence of CESFisher.cascadeVector from buyer i's own elasticity, the sharp strict two-sided band (CESFisher.StrictBand) for every non-uniform positive multiplier vector (CESFisher.NonUniformPos), the interval stability thresholds separating 1/2 ≤ lo from 1/2 < lo, and the sequence product and sum stability criteria."
+    },
+    {
+      "id": "C2",
+      "label": "Demand and equilibrium",
+      "is_main": false,
+      "informal_statement": "For n,m ≥ 2, elasticities in (0,1) and positive budgets, supplies and weights, demand at positive prices uniquely maximizes utility. Clearing prices exist uniquely and vary smoothly with supply. Welfare is positive and the log derivatives exist.",
+      "lean_theorem": "CESFisher.market_foundations",
+      "lean_statement_sha256": "53fe6e273ecfce5674077ee4cd47734714e049c1065944f37298fa7b597ec165",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "CESFisher.Sanity.market_foundations_nonvacuous",
+      "justification": "CESFisher.market_foundations proves for all n ≥ 2, m ≥ 2, σ ∈ (0, 1)^n, and CESFisher.PositiveMarket B s a that CESFisher.demand is strictly positive, exhausts budget B i, and strictly maximizes CESFisher.utility over all other budget-feasible nonnegative bundles; that CESFisher.price satisfies CESFisher.Clears and is the unique clearing price vector; that supply-to-price dependence is C^∞ (ContDiffAt ℝ ∞) at every positive s; and that CESFisher.welfare is strictly positive with HasDerivAt matching CESFisher.welfareElasticityRow along coordinatewise exponential supply scaling at t = 0."
+    },
+    {
+      "id": "C3",
+      "label": "Theorem 1, strict partial sums and independence",
+      "is_main": true,
+      "informal_statement": "> For every $n, m \\ge 2$, every $\\sigma \\in (0, 1)^n$, every strictly positive heterogeneous CES Fisher market $(B, s, a) \\in \\mathbb{R}_{++}^n \\times \\mathbb{R}_{++}^m \\times \\mathbb{R}_{++}^{n \\times m}$, and every buyer $i \\in [n]$:\n>\n> 1. **Strict Hardy–Littlewood–Pólya Majorization and Self-Elasticity Decoupling.** The elasticity row $M_{i, \\cdot}(s)$ satisfies\n>    $$\n>    \\sum_{j=1}^m M_{ij}(s) = \\sum_{t=1}^m w_t^{*(i)} = 1\n>    \\qquad \\text{and} \\qquad\n>    \\sum_{t=1}^q M_{i, (t)}(s) < \\sum_{t=1}^q w_t^{*(i)}\n>    \\quad \\text{for every } q \\in \\{1, \\dots, m - 1\\}.\n>    $$\n>    In particular, the majorizing vector $w^{(n, m; i)}(\\sigma)$ is completely independent of buyer $i$'s own elasticity $\\sigma_i$ [...]. [Theorem context: For n,m ≥ 2 and elasticities in (0,1), positive markets have strict row majorization by an own-elasticity-independent cascade and sharp strict bands for nonconstant positive shocks. The statement includes interval and sequence stability criteria.]",
+      "lean_theorem": "CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability",
+      "lean_statement_sha256": "f29740fc24b7169de3b360a33f14aefc38f0e881ef60a951d90fc071b739c833",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "CESFisher.Sanity.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability_nonvacuous",
+      "justification": "Conjuncts 1 and 2 of CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability prove CESFisher.StrictHLPMajorized (CESFisher.welfareElasticityRow B s a σ i) (CESFisher.cascadeVector n m σ i) — asserting unit sums for both vectors and strict upper partial-sum inequalities at every 1 ≤ q < m — and prove CESFisher.cascadeVector n m τ i = CESFisher.cascadeVector n m σ i whenever τ agrees with σ at all u ≠ i."
+    },
+    {
+      "id": "C4",
+      "label": "Theorem 1, strict norm bound, simultaneous row limit and exact supremum",
+      "is_main": true,
+      "informal_statement": "For n,m ≥ 2 and elasticities in (0,1), over positive markets the row norm has the stated unattained supremum and the sorted row approaches the cascade along one sequence for the chosen buyer.",
+      "lean_theorem": "CESFisher.row_norm_and_attainment",
+      "lean_statement_sha256": "f441464b231b5f3352244fe1b34c0120fd3f7ec62f52358f5b03868cbec06e48",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "CESFisher.Sanity.row_norm_and_attainment_nonvacuous",
+      "justification": "CESFisher.row_norm_and_attainment proves for all n ≥ 2, m ≥ 2, σ ∈ (0, 1)^n, and buyer i: the strict l^1 bound ∑ j, |CESFisher.welfareElasticityRow B s a σ i j| < 1 + 2 * CESFisher.cascadeSum m σ i on every CESFisher.PositiveMarket B s a; that 1 + 2 * CESFisher.cascadeSum m σ i is the exact supremum (IsLUB) over all positive markets; and the existence of a sequence of positive markets along which CESFisher.descending of CESFisher.welfareElasticityRow converges in Fin m → ℝ to CESFisher.cascadeVector n m σ i."
+    },
+    {
+      "id": "C5",
+      "label": "Theorem 2, constant multipliers",
+      "is_main": true,
+      "informal_statement": "For n,m ≥ 2, elasticities in (0,1) and positive market data, a constant positive multiplier equals the welfare ratio and both ordered products.",
+      "lean_theorem": "CESFisher.uniform_scaling",
+      "lean_statement_sha256": "25fbfff39298ddebe5a1dd589b3747344f5b599d3676fc1dfde56555cc12d980",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "CESFisher.Sanity.uniform_scaling_nonvacuous",
+      "justification": "CESFisher.uniform_scaling proves for all n ≥ 2, m ≥ 2, σ ∈ (0, 1)^n, buyer i, CESFisher.PositiveMarket B s a, and constant positive multiplier c > 0 (g = fun _ => c) that CESFisher.shockRatio B s a σ i g = c and both ordered products with CESFisher.cascadeVector n m σ i equal c."
+    },
+    {
+      "id": "C6",
+      "label": "Theorem 2, nonconstant multipliers",
+      "is_main": true,
+      "informal_statement": "> Fix $n, m \\ge 2$, $\\sigma \\in (0, 1)^n$, a buyer $i \\in [n]$, and a supply-multiplier vector $g = (g_1, \\dots, g_m) \\in \\mathbb{R}_{++}^m$ with nondecreasing order statistics $g_{(1)} \\le \\dots \\le g_{(m)}$.\n>\n> 2. **Strict Two-Sided Band and Exact Sharpness for Non-Uniform Shocks.** If $g$ is non-uniform ($g_{(1)} < g_{(m)}$), then for every strictly positive market $(B, s, a) \\in \\mathbb{R}_{++}^n \\times \\mathbb{R}_{++}^m \\times \\mathbb{R}_{++}^{n \\times m}$,\n>    $$\n>    \\prod_{t=1}^m g_{(t)}^{w_t^{*(i)}} < \\frac{V_i(g \\odot s)}{V_i(s)} < \\prod_{t=1}^m g_{(m + 1 - t)}^{w_t^{*(i)}},\n>    $$\n>    and both endpoints are the exact infimum and supremum of $V_i(g \\odot s) / V_i(s)$ over $(B, s, a) \\in \\mathbb{R}_{++}^n \\times \\mathbb{R}_{++}^m \\times \\mathbb{R}_{++}^{n \\times m}$:\n>    $$\n>    \\inf_{B, s, a} \\frac{V_i(g \\odot s)}{V_i(s)} = \\prod_{t=1}^m g_{(t)}^{w_t^{*(i)}}, \\qquad\n>    \\sup_{B, s, a} \\frac{V_i(g \\odot s)}{V_i(s)} = \\prod_{t=1}^m g_{(m + 1 - t)}^{w_t^{*(i)}}.\n>    $$. [Theorem context: For n,m ≥ 2 and elasticities in (0,1), positive markets have strict row majorization by an own-elasticity-independent cascade and sharp strict bands for nonconstant positive shocks. The statement includes interval and sequence stability criteria.]",
+      "lean_theorem": "CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability",
+      "lean_statement_sha256": "f29740fc24b7169de3b360a33f14aefc38f0e881ef60a951d90fc071b739c833",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "CESFisher.Sanity.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability_nonvacuous",
+      "justification": "Conjunct 3 of CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability proves for every CESFisher.NonUniformPos g and buyer i that CESFisher.StrictBand holds for CESFisher.ratios σ i {g} with lower bound ∏ t, g (Tuple.sort g t) ^ CESFisher.cascadeVector n m σ i t and upper bound ∏ t, CESFisher.descending g t ^ CESFisher.cascadeVector n m σ i t, giving strict two-sided containment plus exact IsGLB and IsLUB."
+    },
+    {
+      "id": "C7",
+      "label": "Joint sharpness in Section 6",
+      "is_main": false,
+      "informal_statement": "For n,m ≥ 2, elasticities in (0,1), a fixed buyer and positive shock, each endpoint admits a sequence of positive markets approaching it and the sorted cascade simultaneously.",
+      "lean_theorem": "CESFisher.joint_sharpness",
+      "lean_statement_sha256": "41c67d0777e42a935065fe30a0d6903b0b379d58710ee30aa3531bf1af5f8d60",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "CESFisher.Sanity.joint_sharpness_nonvacuous",
+      "justification": "CESFisher.joint_sharpness proves for every n ≥ 2, m ≥ 2, σ ∈ (0, 1)^n, buyer i, positive shock g, and either ordered endpoint z that there exists a single sequence of CESFisher.PositiveMarket instances along which CESFisher.descending of CESFisher.welfareElasticityRow converges to CESFisher.cascadeVector n m σ i and CESFisher.shockRatio converges to z simultaneously. Convergence of the l^1 norm to 1 + 2 * CESFisher.cascadeSum follows by continuity and CESFisher.cascade_variation, with exact IsLUB proved in CESFisher.row_norm_and_attainment."
+    },
+    {
+      "id": "C8",
+      "label": "Corollary 7.1, fixed-size market bands",
+      "is_main": false,
+      "informal_statement": "For n,m ≥ 2, elasticities in (0,1) and a fixed buyer, sharp strict bounds over positive markets cover shocks by a fixed factor above one on subsets of size q (1 ≤ q < m) or on arbitrary nonempty proper subsets, and shocks in positive boxes with distinct endpoints.",
+      "lean_theorem": "CESFisher.shock_family_bands",
+      "lean_statement_sha256": "cdae4d1d8721958ac6cff85ee027107e6cc0a66cd3c2c69b3b0899ed4e01cc47",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "CESFisher.Sanity.shock_family_bands_nonvacuous",
+      "justification": "CESFisher.shock_family_bands proves CESFisher.StrictBand (strict containment, IsGLB, and IsLUB) for all three fixed-size shock families: CESFisher.fixedShock q g m (1 ≤ q < m, g > 1) with exponents given by the sums of the q smallest and q largest entries of CESFisher.cascadeVector n m σ i; CESFisher.subsetShock g m (g > 1) with bounds g ^ (-CESFisher.cascadeSum m σ i) and g ^ (1 + CESFisher.cascadeSum m σ i); and CESFisher.boxShock a b m (0 < a < b) with bounds a * (b / a) ^ (-CESFisher.cascadeSum m σ i) and b * (b / a) ^ CESFisher.cascadeSum m σ i."
+    },
+    {
+      "id": "C9",
+      "label": "Theorem 3, intervals",
+      "is_main": true,
+      "informal_statement": "> 1. **Interval Thresholds.** Fix any $0 < \\sigma_{\\min} \\le \\sigma_{\\max} < 1$.\n>    - *Fixed-cardinality $q$-good shocks:* Fix an integer $q \\ge 1$ and scalar $g > 1$. There exist constants $0 < L \\le U < \\infty$ such that $L \\le V_i(s^{(S, g)})/V_i(s) \\le U$ for all integers $n, m \\ge 2$ with $m \\ge q + 1$, all elasticity profiles $\\sigma \\in [\\sigma_{\\min}, \\sigma_{\\max}]^n$, all strictly positive markets $(B, s, a)$, all buyers $i \\in [n]$, and all subsets $S \\subset [m]$ with $|S| = q$ **if and only if $\\sigma_{\\min} \\ge \\frac{1}{2}$**.\n>    - *Unconstrained subset shocks and bounded-dispersion shocks:* Fix $g > 1$ (respectively, fixed bounds $0 < g_{\\min} < g_{\\max}$). There exist constants $0 < L \\le U < \\infty$ such that $L \\le V_i(s^{(S, g)})/V_i(s) \\le U$ for all $n, m \\ge 2$, all $\\sigma \\in [\\sigma_{\\min}, \\sigma_{\\max}]^n$, all $(B, s, a)$, all $i \\in [n]$, and all nonempty proper subsets $S \\subsetneq [m]$ (respectively, $L \\le V_i(g \\odot s)/V_i(s) \\le U$ for all $g \\in [g_{\\min}, g_{\\max}]^m$) **if and only if $\\sigma_{\\min} > \\frac{1}{2}$**. [Theorem context: For n,m ≥ 2 and elasticities in (0,1), positive markets have strict row majorization by an own-elasticity-independent cascade and sharp strict bands for nonconstant positive shocks. The statement includes interval and sequence stability criteria.]",
+      "lean_theorem": "CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability",
+      "lean_statement_sha256": "f29740fc24b7169de3b360a33f14aefc38f0e881ef60a951d90fc071b739c833",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "CESFisher.Sanity.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability_nonvacuous",
+      "justification": "Conjunct 4 of CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability proves for all 0 < lo ≤ hi < 1 and profiles d = {τ | ∀ u, lo ≤ τ u ≤ hi} that CESFisher.Stable of CESFisher.outcomes is equivalent to 1 / 2 ≤ lo for CESFisher.fixedShock q g (1 ≤ q, 1 < g, where q < m enforces m ≥ q + 1) and equivalent to 1 / 2 < lo for both CESFisher.subsetShock g (1 < g) and CESFisher.boxShock a b (0 < a < b)."
+    },
+    {
+      "id": "C10",
+      "label": "Theorem 3, sequences",
+      "is_main": true,
+      "informal_statement": "> 2. **Sequence Criteria.** Fix any infinite sequence of buyer elasticities $(\\sigma_u)_{u \\ge 1}$ in $(0, 1)$, and for each $n, m \\ge 2$ consider markets with buyers $1, \\dots, n$ (having elasticity profile $\\sigma^{(n)} = (\\sigma_1, \\dots, \\sigma_n)$) and $m$ goods.\n>    - *Fixed-cardinality $q$-good shocks:* For any fixed integer $q \\ge 1$ and scalar $g > 1$, there exist constants $0 < L \\le U < \\infty$ such that $L \\le V_i(s^{(S, g)})/V_i(s) \\le U$ over all $n, m \\ge 2$ with $m \\ge q + 1$, all $(B, s, a)$, all $i \\in [n]$, and all $|S| = q$ **if and only if**\n>      $$\n>      \\sup_{n \\ge 2,\\; 1 \\le t \\le n - 1} \\prod_{u=1}^t r_{(u)}^{(n)} < \\infty\n>      \\qquad \\Longleftrightarrow \\qquad\n>      \\left(\\sup_{u \\ge 1} r_u < \\infty \\quad \\text{and} \\quad \\prod_{u : \\sigma_u < 1/2} r_u < \\infty\\right).\n>      $$\n>    - *Unconstrained subset shocks and bounded-dispersion shocks:* For any fixed $g > 1$ (respectively, fixed $0 < g_{\\min} < g_{\\max}$), there exist constants $0 < L \\le U < \\infty$ such that $L \\le V_i(s^{(S, g)})/V_i(s) \\le U$ over all $n, m \\ge 2$, all $(B, s, a)$, all $i \\in [n]$, and all nonempty proper $S \\subsetneq [m]$ (respectively, $L \\le V_i(g \\odot s)/V_i(s) \\le U$ over all $g \\in [g_{\\min}, g_{\\max}]^m$) **if and only if**\n>      $$\n>      \\sup_{n \\ge 2} \\sum_{t=1}^{n-1} \\prod_{u=1}^t r_{(u)}^{(n)} < \\infty.\n>      $$\n>      In particular, finitely many buyers with $\\sigma_u \\le \\frac{1}{2}$ do not destroy size-uniform boundedness when $\\limsup_{u \\to \\infty} r_u < 1$. [Theorem context: For n,m ≥ 2 and elasticities in (0,1), positive markets have strict row majorization by an own-elasticity-independent cascade and sharp strict bands for nonconstant positive shocks. The statement includes interval and sequence stability criteria.]",
+      "lean_theorem": "CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability",
+      "lean_statement_sha256": "f29740fc24b7169de3b360a33f14aefc38f0e881ef60a951d90fc071b739c833",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "CESFisher.Sanity.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability_nonvacuous",
+      "justification": "Conjunct 5 of CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability proves for every sequence τ : ℕ → ℝ in (0, 1) with prefix profiles: CESFisher.Stable of CESFisher.outcomes for CESFisher.fixedShock q g iff uniform boundedness of CESFisher.prefixProduct τ d t (1 ≤ t < d, 2 ≤ d), equivalent to boundedness of CESFisher.ratio (τ u) and uniform boundedness of all finite subproducts over {u | τ u < 1 / 2}; CESFisher.Stable for both CESFisher.subsetShock g and CESFisher.boxShock a b iff uniform boundedness of ∑ t ∈ Finset.range (d - 1), CESFisher.prefixProduct τ d (t + 1); and that ∃ θ < 1, ∀ᶠ u in Filter.atTop, CESFisher.ratio (τ u) ≤ θ implies sumsBounded."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "CESFisher.cascadeSum",
+      "kind": "nat_truncating_sub",
+      "justification": "The subtraction min n m - 1 in CESFisher.cascadeSum is guarded in CESFisher.row_norm_and_attainment and CESFisher.shock_family_bands by 2 ≤ n and 2 ≤ m, so min n m ≥ 2 and no natural-number truncation occurs."
+    },
+    {
+      "declaration": "CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability",
+      "kind": "division_operator",
+      "justification": "The real division 1 / 2 in CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability divides by the nonzero constant 2."
+    },
+    {
+      "declaration": "CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability",
+      "kind": "nat_truncating_sub",
+      "justification": "The subtraction d - 1 in Finset.range (d - 1) inside CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability is guarded by ∀ d : ℕ, 2 ≤ d, so d - 1 ≥ 1 with no truncation."
+    },
+    {
+      "declaration": "CESFisher.demand",
+      "kind": "division_operator",
+      "justification": "In CESFisher.demand, every theorem invocation has 2 ≤ m, strictly positive weights a j > 0, and strictly positive prices p j > 0, so both the denominator sum (by CESFisher.den_pos) and p j are strictly positive."
+    },
+    {
+      "declaration": "CESFisher.demand",
+      "kind": "nat_truncating_sub",
+      "justification": "Static-only match on 1 - σ in CESFisher.demand; σ has type ℝ, so this is real subtraction rather than truncating natural subtraction."
+    },
+    {
+      "declaration": "CESFisher.market_foundations",
+      "kind": "junk_value_api",
+      "justification": "In CESFisher.market_foundations, Real.log is applied to CESFisher.welfare along supplies s l * Real.exp t > 0, which are strictly positive for all t ∈ ℝ; CESFisher.welfare_pos guarantees the argument of Real.log is strictly positive."
+    },
+    {
+      "declaration": "CESFisher.price",
+      "kind": "junk_value_api",
+      "justification": "CESFisher.price uses Classical.epsilon (CESFisher.Clears B s a σ); CESFisher.market_foundations proves both existence (CESFisher.price_clears) and uniqueness (CESFisher.price_unique) of a clearing price on every CESFisher.PositiveMarket with 2 ≤ n, 2 ≤ m, and 0 < σ u < 1."
+    },
+    {
+      "declaration": "CESFisher.ratio",
+      "kind": "division_operator",
+      "justification": "In CESFisher.ratio, all compared theorems assume 0 < σ u ∧ σ u < 1 (or 0 < τ u ∧ τ u < 1), so the denominator σ is strictly positive; in conjunct 2 of CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability, CESFisher.otherRatios substitutes 0 at u = i without evaluating CESFisher.ratio (τ i)."
+    },
+    {
+      "declaration": "CESFisher.shockRatio",
+      "kind": "division_operator",
+      "justification": "In CESFisher.shockRatio, the denominator CESFisher.welfare B s a σ i is strictly positive on every CESFisher.PositiveMarket with 2 ≤ n, 2 ≤ m, and 0 < σ u < 1 by CESFisher.welfare_pos and CESFisher.market_foundations."
+    },
+    {
+      "declaration": "CESFisher.shock_family_bands",
+      "kind": "division_operator",
+      "justification": "The real division b / a in CESFisher.shock_family_bands is guarded by 0 < a and a < b, so the denominator a is strictly positive."
+    },
+    {
+      "declaration": "CESFisher.shock_family_bands",
+      "kind": "nat_truncating_sub",
+      "justification": "The natural subtraction m - q in CESFisher.shock_family_bands is guarded by 1 ≤ q and q < m, so 1 ≤ m - q < m with no truncation."
+    },
+    {
+      "declaration": "CESFisher.utility",
+      "kind": "division_operator",
+      "justification": "In CESFisher.utility, all compared theorems assume 0 < σ u ∧ σ u < 1, ensuring σ > 0 and 1 - 1 / σ < 0 (by CESFisher.rho_neg), so neither division in 1 / σ or 1 / (1 - 1 / σ) has a zero denominator."
+    },
+    {
+      "declaration": "CESFisher.utility",
+      "kind": "nat_truncating_sub",
+      "justification": "Static-only match on 1 - 1 / σ in CESFisher.utility; σ has type ℝ, so this is real subtraction rather than truncating natural subtraction."
+    },
+    {
+      "declaration": "CESFisher.welfareElasticityRow",
+      "kind": "junk_value_api",
+      "justification": "CESFisher.welfareElasticityRow uses deriv and Real.log; CESFisher.market_foundations proves strict positivity of CESFisher.welfare (via CESFisher.welfare_pos) and genuine differentiability HasDerivAt at 0 (via CESFisher.row_deriv), so neither deriv nor Real.log returns a junk value on the theorem domain."
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "CESFisher.welfareElasticityRow",
+      "discipline": "econ-finance",
+      "canonical_reference": "Samuelson, P. A., Foundations of Economic Analysis (Harvard University Press, 1947), Chapter III, and Mas-Colell, A., Whinston, M. D., and Green, J. R., Microeconomic Theory (Oxford University Press, 1995), Chapter 3; stated in Setting and Definitions.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines coordinate j of buyer i's row as Lean's deriv at t = 0 of t ↦ Real.log (CESFisher.welfare B (fun l => if l = j then s l * Real.exp t else s l) a σ i). The definition assumes nothing about B, s, a, σ, or m; deriv returns 0 if the function is not differentiable at 0, and Real.log returns 0 at 0. Strict positivity of CESFisher.welfare and genuine differentiability (HasDerivAt) at 0 are proved under 2 ≤ n, 2 ≤ m, 0 < σ u < 1, and CESFisher.PositiveMarket B s a in CESFisher.market_foundations."
+    },
+    {
+      "decl": "CESFisher.welfare",
+      "discipline": "econ-finance",
+      "canonical_reference": "Mas-Colell, A., Whinston, M. D., and Green, J. R., Microeconomic Theory (Oxford University Press, 1995), Chapter 3, Section 3.D (indirect utility); stated in Setting and Definitions.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Evaluates CESFisher.utility (σ i) (a i) at CESFisher.demand (B i) (σ i) (a i) (CESFisher.price B s a σ). The definition assumes nothing about B, s, a, or σ, inheriting the boundary and choice behavior of CESFisher.utility, CESFisher.demand, and CESFisher.price when market hypotheses do not hold; strict positivity of CESFisher.welfare is proved under 2 ≤ n, 2 ≤ m, 0 < σ u < 1, and CESFisher.PositiveMarket B s a in CESFisher.market_foundations."
+    },
+    {
+      "decl": "CESFisher.price",
+      "discipline": "econ-finance",
+      "canonical_reference": "Edmund Eisenberg, Aggregation of Utility Functions, Management Science 7(4) (1961), 337–350, and Yun Kuen Cheung, Martin Hoefer and Paresh Nakhe, Tracing Equilibrium in Dynamic Markets via Distributed Adaptation (2018, arXiv:1804.08017); stated in Setting and Definitions.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Selects a vector in Fin m → ℝ via Classical.epsilon (CESFisher.Clears B s a σ). The definition assumes nothing about B, s, a, or σ; if no vector satisfies CESFisher.Clears B s a σ, Classical.epsilon yields an arbitrary unspecified vector in Fin m → ℝ. Existence and uniqueness of a clearing price vector are proved under 2 ≤ n, 2 ≤ m, 0 < σ u < 1, and CESFisher.PositiveMarket B s a in CESFisher.market_foundations."
+    },
+    {
+      "decl": "CESFisher.Clears",
+      "discipline": "econ-finance",
+      "canonical_reference": "Edmund Eisenberg, Aggregation of Utility Functions, Management Science 7(4) (1961), 337–350, and Yun Kuen Cheung, Martin Hoefer and Paresh Nakhe, Tracing Equilibrium in Dynamic Markets via Distributed Adaptation (2018, arXiv:1804.08017); stated in Setting and Definitions.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Asserts that 0 < p j for every j : Fin m and that ∑ u : Fin n, CESFisher.demand (B u) (σ u) (a u) p j = s j for every j : Fin m. The definition assumes nothing about B, s, a, σ, n, or m (so division by 0 inside CESFisher.demand is not excluded by the definition itself); 2 ≤ n, 2 ≤ m, 0 < σ u < 1, and CESFisher.PositiveMarket B s a are assumed in CESFisher.market_foundations."
+    },
+    {
+      "decl": "CESFisher.demand",
+      "discipline": "econ-finance",
+      "canonical_reference": "Mas-Colell, A., Whinston, M. D., and Green, J. R., Microeconomic Theory (Oxford University Press, 1995), Chapter 3, Section 3.D (Walrasian demand for CES preferences), and Yun Kuen Cheung, Martin Hoefer and Paresh Nakhe, Tracing Equilibrium in Dynamic Markets via Distributed Adaptation (2018, arXiv:1804.08017); stated in Setting and Definitions.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Computes B * (a j ^ σ * p j ^ (1 - σ) / ∑ l : Fin m, a l ^ σ * p l ^ (1 - σ)) / p j using Lean's real power and real division (where x / 0 = 0). The definition assumes nothing about B, σ, a, p, or m, so zero denominators or nonpositive bases are allowed by the definition itself; strict positivity, budget exhaustion, and unique strict optimality are proved under 2 ≤ n, 2 ≤ m, 0 < σ u < 1, CESFisher.PositiveMarket B s a, and ∀ j, 0 < p j in CESFisher.market_foundations."
+    },
+    {
+      "decl": "CESFisher.utility",
+      "discipline": "econ-finance",
+      "canonical_reference": "Arrow, K. J., Chenery, H. B., Minhas, B. S., and Solow, R. M., Capital-Labor Substitution and Economic Efficiency, Review of Economics and Statistics 43(3) (1961), 225–250, and Mas-Colell, A., Whinston, M. D., and Green, J. R., Microeconomic Theory (Oxford University Press, 1995), Chapter 3; stated in Setting and Definitions.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Returns (∑ j : Fin m, a j * x j ^ (1 - 1 / σ)) ^ (1 / (1 - 1 / σ)) when ∀ j : Fin m, 0 < x j, and 0 otherwise, using Lean's real division (where x / 0 = 0) and real power. The definition assumes nothing about σ, a, or m, so cases such as σ = 0, σ = 1, or nonpositive a j are allowed by the definition itself; 2 ≤ m, 0 < σ u < 1, and CESFisher.PositiveMarket B s a are assumed in CESFisher.market_foundations."
+    },
+    {
+      "decl": "CESFisher.PositiveMarket",
+      "discipline": "econ-finance",
+      "canonical_reference": "Edmund Eisenberg, Aggregation of Utility Functions, Management Science 7(4) (1961), 337–350, and Yun Kuen Cheung, Martin Hoefer and Paresh Nakhe, Tracing Equilibrium in Dynamic Markets via Distributed Adaptation (2018, arXiv:1804.08017); stated in Setting and Definitions.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Asserts the conjunction (∀ u : Fin n, 0 < B u) ∧ (∀ j : Fin m, 0 < s j) ∧ (∀ u : Fin n, ∀ j : Fin m, 0 < a u j). The definition assumes no lower bound on n or m: when n = 0 it still requires ∀ j : Fin m, 0 < s j, when m = 0 it still requires ∀ u : Fin n, 0 < B u, and all three conjuncts hold vacuously when both n = 0 and m = 0; 2 ≤ n and 2 ≤ m are assumed in CESFisher.market_foundations."
+    },
+    {
+      "decl": "CESFisher.ratio",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work; stated in Setting and Definitions.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Computes (1 - σ) / σ in ℝ using Lean's real division, where CESFisher.ratio 0 = 0. The definition assumes nothing about σ; the open-interval hypothesis 0 < σ u ∧ σ u < 1 (or 0 < τ u ∧ τ u < 1) is assumed in CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability."
+    },
+    {
+      "decl": "CESFisher.prefixProduct",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work; stated in Setting and Definitions and Theorem 3 (Part 2).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Applies CESFisher.topProduct at length t to the Fin n vector u ↦ CESFisher.ratio (σ u.val) formed from σ : ℕ → ℝ. The definition assumes nothing about σ, n, or t (so division by 0 inside CESFisher.ratio or t > n is allowed by the definition); 0 < τ u ∧ τ u < 1, 2 ≤ d, and 1 ≤ t < d are assumed in CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability."
+    },
+    {
+      "decl": "CESFisher.topProduct",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work; stated in Setting and Definitions.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Computes the finite product ∏ j : Fin n with j.val < t, CESFisher.descending v j. The definition assumes nothing about v, n, or t; the product is empty (equal to 1) when t = 0 or n = 0, and includes all n entries when t ≥ n."
+    },
+    {
+      "decl": "CESFisher.descending",
+      "discipline": "econ-finance",
+      "canonical_reference": "Hardy, G. H., Littlewood, J. E., and Pólya, G., Inequalities (Cambridge University Press, 1934), Chapter X (decreasing rearrangement); stated in Setting and Definitions.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Evaluates v : Fin n → ℝ at Tuple.sort v j.rev, reversing the nondecreasing sorting permutation Tuple.sort v to give nonincreasing order statistics retaining multiplicities. The definition assumes nothing about v or n."
+    },
+    {
+      "decl": "CESFisher.boxShock",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work; stated in Setting and Definitions, Corollary 7.1 (Part 3), and Theorem 3.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines {h : Fin m → ℝ | ∀ j : Fin m, lo ≤ h j ∧ h j ≤ hi}, including constant vectors. The definition assumes nothing about lo, hi, or m (so the set is empty when hi < lo and m > 0); 2 ≤ m, 0 < a, and a < b are assumed in CESFisher.shock_family_bands and CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability."
+    },
+    {
+      "decl": "CESFisher.subsetShock",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work; stated in Setting and Definitions, Corollary 7.1 (Part 2), and Theorem 3.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines {h : Fin m → ℝ | ∃ q, 1 ≤ q ∧ h ∈ CESFisher.fixedShock q g m}, combining 1 ≤ q with q < m from CESFisher.fixedShock. The definition assumes nothing about g or m (so the set is empty when m ≤ 1); 2 ≤ m and 1 < g are assumed in CESFisher.shock_family_bands and CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability."
+    },
+    {
+      "decl": "CESFisher.fixedShock",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work; stated in Setting and Definitions, Corollary 7.1 (Part 1), and Theorem 3.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines {h : Fin m → ℝ | q < m ∧ ∃ S : Finset (Fin m), S.card = q ∧ h = fun j => if j ∈ S then g else 1}. The definition assumes nothing about q, g, or m (so q = 0 or g ≤ 1 is permitted, and the set is empty when m ≤ q); 1 ≤ q, q < m (or 2 ≤ m), and 1 < g are assumed in CESFisher.shock_family_bands and CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability."
+    },
+    {
+      "decl": "CESFisher.outcomes",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work; stated in Theorem 3.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines the set of real values x belonging to CESFisher.ratios σ i (shocks m) for some natural numbers n, m with 2 ≤ n and 2 ≤ m, some σ ∈ profiles n, and some i : Fin n. The definition assumes nothing about profiles or shocks (so the resulting set can be empty when profiles n or shocks m is empty)."
+    },
+    {
+      "decl": "CESFisher.ratios",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work; stated in Theorem 2 (Part 2) and Corollary 7.1.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Defines the set of values CESFisher.shockRatio B s a σ i g over all B, s, a satisfying CESFisher.PositiveMarket B s a and all g ∈ G. The definition assumes nothing about n, m, σ, or G (so the set is empty if G is empty, and division by 0 inside CESFisher.shockRatio is not excluded by the definition itself); 2 ≤ n, 2 ≤ m, and 0 < σ u < 1 are assumed in CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability and CESFisher.shock_family_bands."
+    },
+    {
+      "decl": "CESFisher.shockRatio",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work; stated in Setting and Definitions and Theorem 2.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Computes CESFisher.welfare B (g * s) a σ i / CESFisher.welfare B s a σ i using pointwise multiplication g * s and Lean's real division (returning 0 when the denominator is 0). The definition assumes nothing about B, s, a, σ, or g; strict positivity of CESFisher.welfare B s a σ i is proved under 2 ≤ n, 2 ≤ m, 0 < σ u < 1, and CESFisher.PositiveMarket B s a in CESFisher.market_foundations."
+    },
+    {
+      "decl": "CESFisher.Stable",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work; stated in Theorem 3.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Asserts ∃ L U : ℝ, 0 < L ∧ L ≤ U ∧ ∀ x ∈ R, L ≤ x ∧ x ≤ U. The definition places no nonemptiness hypothesis on R, so CESFisher.Stable ∅ holds vacuously."
+    },
+    {
+      "decl": "CESFisher.StrictBand",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work; stated in Theorem 2 (Part 2) and Corollary 7.1.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Asserts (∀ x ∈ R, lo < x ∧ x < hi) ∧ IsGLB R lo ∧ IsLUB R hi. The definition assumes no order relation between lo and hi and places no nonemptiness hypothesis on R directly."
+    },
+    {
+      "decl": "CESFisher.NonUniformPos",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work; stated in Theorem 2 (Part 2).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Asserts (∀ j : Fin m, 0 < g j) ∧ ∃ j l : Fin m, g j < g l. The definition places no lower bound on m (being unsatisfiable when m ≤ 1); 2 ≤ m is assumed in CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability."
+    },
+    {
+      "decl": "CESFisher.cascadeVector",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work; stated in Setting and Definitions.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Applies CESFisher.descending to the Fin m vector whose entry at d : Fin m is (-1) ^ d.val * (P d.val + (if d.val + 1 < min n m then P (d.val + 1) else 0)) for d.val < min n m and 0 otherwise, where P = CESFisher.topProduct (CESFisher.otherRatios σ i). The definition assumes nothing about n, m, or σ (so nonpositive ratios or division by 0 inside CESFisher.otherRatios are allowed by the definition); 2 ≤ n, 2 ≤ m, and 0 < σ u < 1 are assumed in CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability."
+    },
+    {
+      "decl": "CESFisher.otherRatios",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work; stated in Setting and Definitions.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Maps u : Fin n to 0 when u = i and to CESFisher.ratio (σ u) when u ≠ i. The definition assumes nothing about n or σ (so CESFisher.ratio (σ u) may be nonpositive or divide by 0 for arbitrary σ); 2 ≤ n and 0 < σ u < 1 are assumed in CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability."
+    },
+    {
+      "decl": "CESFisher.StrictHLPMajorized",
+      "discipline": "econ-finance",
+      "canonical_reference": "Hardy, G. H., Littlewood, J. E., and Pólya, G., Inequalities (Cambridge University Press, 1934), Chapter II (majorization); stated in Theorem 1 (Part 1).",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Asserts ∑ j : Fin m, x j = 1, ∑ j : Fin m, w j = 1, and for every natural number q with 1 ≤ q and q < m, ∑ j : Fin m with j.val < q, CESFisher.descending x j < ∑ j : Fin m with j.val < q, CESFisher.descending w j. The definition assumes nothing about m (for m ≤ 1 the universal quantifier over 1 ≤ q < m is vacuous); 2 ≤ m is assumed in CESFisher.ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability."
+    },
+    {
+      "decl": "CESFisher.cascadeSum",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work; stated in Setting and Definitions.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "Computes ∑ d ∈ Finset.range (min n m - 1), CESFisher.topProduct (CESFisher.otherRatios σ i) (d + 1), using Lean's truncated natural subtraction min n m - 1 (which equals 0 when min n m ≤ 1, yielding the empty sum 0). The definition assumes nothing about n, m, or σ; 2 ≤ n, 2 ≤ m, and 0 < σ u < 1 are assumed in CESFisher.row_norm_and_attainment and CESFisher.shock_family_bands."
+    }
+  ]
+}
