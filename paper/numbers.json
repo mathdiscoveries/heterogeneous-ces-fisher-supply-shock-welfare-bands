@@ -1,0 +1,61 @@
+{
+  "checks": [
+    {
+      "detail": "smallest slack in the strict inequalities",
+      "name": "random markets keep the bounds",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {
+    "example": "$1$ & $3/4$ & $(4,3,-6)$ & $13$ & $13.000$ & $10$ & $9.997$\\\\\n$2$ & $1/4$ & $(2,1/3,-4/3)$ & $11/3$ & $3.667$ & $10/3$ & $3.333$\\\\\n$3$ & $1/2$ & $(4,1,-4)$ & $9$ & $9.000$ & $8$ & $7.999$\\\\"
+  },
+  "values": {
+    "exact_cases": {
+      "auxiliary": false,
+      "key": "exact_cases",
+      "note": "pairs of a profile and a buyer",
+      "ratio": null,
+      "raw": "21",
+      "tex": "21",
+      "word": "twenty-one"
+    },
+    "figure_count": {
+      "auxiliary": false,
+      "key": "figure_count",
+      "note": "random markets in the figure",
+      "ratio": null,
+      "raw": "60",
+      "tex": "60",
+      "word": "sixty"
+    },
+    "figure_seed": {
+      "auxiliary": false,
+      "key": "figure_seed",
+      "note": "seed for the figure",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "limit_product": {
+      "auxiliary": false,
+      "key": "limit_product",
+      "note": "sinh(pi)/pi",
+      "ratio": null,
+      "raw": "3.676077910374978",
+      "tex": "3.6761",
+      "word": null
+    },
+    "random_count": {
+      "auxiliary": false,
+      "key": "random_count",
+      "note": "random positive markets",
+      "ratio": null,
+      "raw": "400",
+      "tex": "400",
+      "word": "four hundred"
+    }
+  }
+}
