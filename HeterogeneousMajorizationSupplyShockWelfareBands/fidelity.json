@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "discipline": "econ-finance",
-  "sources_sha256": "645411201252747372a5ae0e4dd09d8e9d5a71b3dc6c4b7950d128092de96eb7",
+  "sources_sha256": "a044e8e933250d7132596690b16e54e3c0d86dd38c5d53924294440f9f3f2166",
   "verdict": "PASS",
   "blocking_reds": 0,
   "scope": {
@@ -431,5 +431,6 @@
       "fidelity": "exact",
       "notes": "Computes ∑ d ∈ Finset.range (min n m - 1), CESFisher.topProduct (CESFisher.otherRatios σ i) (d + 1), using Lean's truncated natural subtraction min n m - 1 (which equals 0 when min n m ≤ 1, yielding the empty sum 0). The definition assumes nothing about n, m, or σ; 2 ≤ n, 2 ≤ m, and 0 < σ u < 1 are assumed in CESFisher.row_norm_and_attainment and CESFisher.shock_family_bands."
     }
-  ]
+  ],
+  "shipped_source_files": 40
 }

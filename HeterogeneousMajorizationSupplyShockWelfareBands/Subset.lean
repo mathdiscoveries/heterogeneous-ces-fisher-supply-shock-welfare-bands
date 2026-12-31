@@ -68,7 +68,7 @@ theorem constant_cap (hd : Admissible d C R) (h : Active C S) (hk : 0 < S.card)
   exact mul_nonneg hb.nonneg hp.le
 
 /-- Signed induction on the active goods for Proposition 14 of the paper
-(Proposition 4.1 of `sources/proof.md`). -/
+(generalizing the argument for Proposition 4.1 of `sources/proof.md`). -/
 theorem strict_subset (hz : ∀ j, z j = 0 ∨ z j = 1)
     (hd : Admissible d C R) (h : Active C S) (hk : 0 < S.card)
     (hx : Responds d C R z x) (hw : Envelope a S.card C (cut i R) w)

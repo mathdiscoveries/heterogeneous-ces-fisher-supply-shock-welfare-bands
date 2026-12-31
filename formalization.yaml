@@ -34,9 +34,9 @@ sources:
     id: "https://www.qmul.ac.uk/sef/media/econ/events/Bounding-High-Dimensional-Comparative-Statics_compressed.pdf"
     type: paper
     location: "Working paper, New York University Abu Dhabi, June 2025"
-    relationship: background
+    relationship: independently-proves
     author_endorsement: n/a
-    note: "Sharp bounds for comparative statics under diagonal dominance. If all elasticities have a fixed common lower bound strictly above one half, diagonal dominance gives bounds independent of market size. The proofs here do not use it."
+    note: "Theorem 1 gives sharp bounds for comparative statics under diagonal dominance. If all elasticities have a fixed common lower bound strictly above one half, diagonal dominance gives bounds independent of market size. For shocks by a fixed factor above one to arbitrary nonempty proper subsets, and for shocks in a fixed positive box with distinct endpoints, this is the sufficiency of a lower endpoint strictly above one half in the interval criteria of ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability. The library proves only this consequence, by another argument, from the cascade sums. It does not state Theorem 1, and the proofs here do not use it."
   - title: "Aggregation of Utility Functions"
     authors: ["Edmund Eisenberg"]
     type: paper
@@ -193,9 +193,9 @@ sources:
     id: "arXiv:1203.6812"
     type: paper
     location: "https://arxiv.org/abs/1203.6812"
-    relationship: background
+    relationship: independently-proves
     author_endorsement: not-contacted
-    note: "Quotes the classical bound of Varah (1975) for the inverse of a strictly diagonally dominant matrix and sharpens it for symmetric matrices with positive entries bounded below. The classical bound gives another route to bounds that do not depend on the size of the market if all elasticities are at least some number above one half. The proofs here do not use it."
+    note: "Section 1 quotes the classical bound of Varah (1975) for the inverse of a strictly diagonally dominant matrix. The paper sharpens it for symmetric matrices with positive entries bounded below. The classical bound gives another route to bounds that do not depend on the size of the market if all elasticities are at least some number above one half. For shocks by a fixed factor above one to arbitrary nonempty proper subsets, and for shocks in a fixed positive box with distinct endpoints, this is the sufficiency of a lower endpoint strictly above one half in the interval criteria of ces_fisher_heterogeneous_complementary_welfare_majorization_band_stability. The library proves only this consequence, by another argument, from the cascade sums. It states neither the classical bound nor the sharper one, and the proofs here do not use them."
   - title: "Tâtonnement in Homothetic Fisher Markets"
     authors:
       - "Denizalp Goktas"
